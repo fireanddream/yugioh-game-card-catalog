@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yu-Gi-Oh! Card Catalog for Video Games</title>
+  <style>
+    :root {
+      --paper: #f5f3ec;
+      --panel: #fffefa;
+      --ink: #17252d;
+      --muted: #51626a;
+      --line: #dedbd0;
+      --accent: #245779;
+      --masthead: #18323f;
+      --radius: 0.75rem;
+      --page-width: 58rem;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.45 system-ui, sans-serif; }
+    a { color: var(--accent); }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .wrap { width: min(var(--page-width), calc(100% - 2rem)); margin-inline: auto; }
+    .masthead { background: var(--masthead); color: #fff; border-bottom: 3px solid #ca9b55; }
+    .masthead .wrap { padding-block: 1.1rem; }
+    .brand {
+      display: block;
+      width: fit-content;
+      color: inherit;
+      font-size: 1.35rem;
+      font-weight: 750;
+      text-decoration-color: #9bb7c6;
+      text-underline-offset: 0.2em;
+    }
+    .brand:focus-visible { outline-color: #fff; }
+    .games { color: #d5e1e5; font-size: 0.85rem; }
+    .catalog-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      column-gap: 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .tabs { display: flex; align-self: stretch; gap: 1.5rem; }
+    .tabs a {
+      display: flex;
+      align-items: center;
+      padding: 0.75rem 0.25rem 0.6rem;
+      text-decoration: none;
+      border-bottom: 3px solid transparent;
+    }
+    .tabs a[aria-current] { border-color: var(--accent); font-weight: 750; }
+    .language-order {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding-block: 0.35rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+    main { padding-block: 1.4rem 2.5rem; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.18; }
+    h2 { font-size: 1.15rem; }
+    .muted { color: var(--muted); }
+    .intro { margin: 0.45rem 0 1rem; }
+    .query { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    input, select, button {
+      min-height: 2.75rem;
+      padding: 0.55rem 0.7rem;
+      border: 1px solid #aeb8b9;
+      border-radius: 0.5rem;
+      background: var(--panel);
+      color: var(--ink);
+      font: inherit;
+      font-size: 1rem;
+    }
+    .query input { flex: 1 1 11rem; min-width: 0; }
+    button { cursor: pointer; }
+    .card-query input { flex-basis: 18rem; }
+    .card-query button:disabled { border-color: var(--line); background: #eeede8; color: var(--muted); cursor: default; }
+    .filter-sections { display: grid; gap: 0.55rem; margin-block-start: 0.85rem; }
+    .card-kind-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
+    .card-kind-tabs button { padding-inline: 0.25rem; font-size: 0.875rem; font-weight: 650; }
+    .more-card-filters > summary {
+      width: fit-content;
+      min-height: 2.75rem;
+      padding: 0.55rem 0.8rem;
+      border: 1px solid var(--line);
+      border-radius: 0.5rem;
+      background: var(--panel);
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .more-card-filters[open] > summary { border-color: var(--accent); color: var(--accent); }
+    .more-filter-panel { display: grid; gap: 0.85rem; margin-block-start: 0.5rem; }
+    .filter-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 0.65rem; }
+    .filter-selects label { display: grid; gap: 0.25rem; min-width: 0; color: var(--muted); font-size: 0.875rem; }
+    .filter-selects select { width: 100%; }
+    .filter-fields { display: grid; gap: 0.8rem 1rem; }
+    @media (min-width: 46rem) {
+      .filter-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .filter-field[data-filter="race"] { grid-column: 1 / -1; }
+    }
+    .filter-field { min-width: 0; margin: 0; padding: 0; border: 0; }
+    .filter-field legend { margin-block-end: 0.35rem; padding: 0; color: var(--muted); font-size: 0.85rem; font-weight: 700; }
+    .filter-options { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .filter-option {
+      min-width: 2.75rem;
+      padding: 0.4rem 0.7rem;
+      border-color: #bdc4c3;
+      border-radius: 2rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    .filter-option.is-muted { border-color: var(--line); background: #eeede8; color: var(--muted); }
+    .filter-option[aria-pressed="true"], .card-kind-tabs button[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #fff;
+    }
+    .filter-option:hover, .card-kind-tabs button:hover { border-color: var(--accent); }
+    .results-bar { display: flex; gap: 0.65rem; flex-wrap: wrap; align-items: center; margin: 0.8rem 0 0.55rem; }
+    #card-count:empty { margin: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .tiles {
+      display: grid;
+      gap: 0.65rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+    }
+    .more-cards { margin-top: 0.85rem; }
+    #card-scroll-end { height: 1px; }
+    .pack-tiles {
+      display: grid;
+      gap: 0.35rem;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    }
+    .pack-tiles .empty { grid-column: 1 / -1; }
+    .tile {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      min-width: 0;
+      padding: 0.75rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .tile:hover { border-color: var(--accent); }
+    .tile-copy { flex: 1; min-width: 0; display: grid; gap: 0.25rem; overflow-wrap: anywhere; }
+    .tile-copy strong { line-height: 1.25; }
+    .tile-copy .muted, .count { font-size: 0.85rem; }
+    .pack-tile { gap: 0.5rem; padding: 0.45rem 0.65rem; }
+    .pack-tile .tile-copy { gap: 0.15rem; }
+    .pack-meta { align-items: center; }
+    .arrow { color: var(--accent); font-size: 1.4rem; }
+    .art { display: block; width: 66px; height: 96px; flex: none; border-radius: 0.2rem; object-fit: contain; }
+    .badge {
+      width: fit-content;
+      padding: 0.15rem 0.45rem;
+      border-radius: 0.3rem;
+      background: #ecebe3;
+      color: #44494b;
+      font-size: 0.75rem;
+      font-weight: 650;
+    }
+    .badge[data-game="tf6"] { background: #deecf4; color: #214862; }
+    .badge[data-game="nt"] { background: #f4e8d5; color: #654617; }
+    .badge[data-rarity="Rare"] { background: #e1e8ef; color: #304257; }
+    .badge[data-rarity="Super Rare"] { background: linear-gradient(120deg, #eee0fa, #d9f2f4); color: #4d345f; }
+    .badge[data-rarity="Ultra Rare"] { background: #f6e4a6; color: #694600; }
+    .back { display: inline-block; margin-bottom: 0.85rem; font-weight: 650; }
+    .panel { padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+    .hero { display: flex; align-items: flex-start; gap: 0.9rem; }
+    .hero > div { min-width: 0; overflow-wrap: anywhere; }
+    .hero .tags { margin-top: 0.45rem; }
+    .hero .muted { margin-top: 0.25rem; }
+    .stats { display: flex; gap: 0.7rem; flex-wrap: wrap; margin: 0.6rem 0 0; }
+    .stats div { padding: 0.25rem 0.55rem; background: #edf1f2; border-radius: 0.35rem; }
+    .stats dt { color: var(--muted); font-size: 0.72rem; }
+    .stats dd { margin: 0; font-weight: 750; }
+    .group { margin-top: 1rem; }
+    .group h2, .group h3 { margin: 0 0 0.5rem; }
+    .group h3 { font-size: 0.9rem; }
+    .group .intro { margin-top: 0; }
+    .text-columns { display: grid; gap: 0.65rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+    .text-columns p { white-space: pre-line; overflow-wrap: anywhere; }
+    .pack-title { margin-block: 0.4rem 0.65rem; }
+    .pack-facts { display: grid; gap: 0.4rem; }
+    .pack-unlock h2 { font-size: 1rem; margin-bottom: 0.2rem; }
+    .pack-unlock p { overflow-wrap: anywhere; }
+    .empty { padding: 1.2rem; color: var(--muted); border: 1px dashed #aeb8b9; border-radius: var(--radius); }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="#cards" aria-label="Yu-Gi-Oh! Card Catalog for Video Games home">Yu-Gi-Oh! Card Catalog for Video Games</a>
+      <span id="catalog-games" class="games"></span>
+    </div>
+  </header>
+
+  <div id="catalog-toolbar" class="wrap catalog-toolbar" hidden>
+    <nav class="tabs" aria-label="Catalog">
+      <a href="#cards">Cards</a>
+      <a href="#packs">Packs</a>
+    </nav>
+    <label class="language-order">Language order
+      <select id="language-order">
+        <option value="en">English first</option>
+        <option value="ja">Japanese first</option>
+      </select>
+    </label>
+  </div>
+
+  <main class="wrap">
+    <noscript><p class="empty">Open this catalog in a browser with JavaScript enabled.</p></noscript>
+    <p id="catalog-unavailable" class="empty" hidden>
+      The catalog data could not be loaded. Keep the <code>data</code> folder next to this HTML file.
+    </p>
+    <section id="cards-view" hidden>
+      <h1 tabindex="-1">Cards</h1>
+      <p class="intro muted">Choose filters below or search card names and descriptions in English or Japanese.</p>
+      <div class="query card-query">
+        <input id="card-search" type="search" aria-label="Search card names and descriptions" placeholder="Search names or descriptions…">
+        <button id="reset-card-filters" type="button" disabled>Reset</button>
+      </div>
+      <div id="card-filter-groups" class="filter-sections">
+        <div id="card-kind-tabs" class="card-kind-tabs" role="group" aria-label="Card type"></div>
+        <details class="more-card-filters">
+          <summary>More filters <span id="more-filter-count" class="badge" hidden></span></summary>
+          <div class="panel more-filter-panel">
+            <div class="filter-selects">
+              <label>Game
+                <select id="card-game"><option value="">All games</option></select>
+              </label>
+              <label>Sort by
+                <select id="card-sort"></select>
+              </label>
+            </div>
+            <div id="card-type-filters" hidden></div>
+            <div id="card-extra-filters" class="filter-fields" data-kind="Monster"></div>
+          </div>
+        </details>
+      </div>
+      <output id="card-count" class="results-bar muted count" aria-live="polite"></output>
+      <section id="card-matches" class="group" aria-labelledby="card-matches-heading" hidden>
+        <h2 id="card-matches-heading">Matching cards</h2>
+        <div id="card-results" class="tiles"></div>
+        <div id="card-scroll-end" aria-hidden="true" hidden></div>
+        <button id="more-cards" class="more-cards" type="button" aria-controls="card-results" hidden>Show more cards</button>
+      </section>
+    </section>
+
+    <section id="packs-view" hidden>
+      <h1 tabindex="-1">Packs</h1>
+      <p class="intro muted">Browse shop packs, story awards, and DLC by game.</p>
+      <div class="query">
+        <input id="pack-search" type="search" aria-label="Search packs" placeholder="Search in English or Japanese…">
+        <select id="pack-game" aria-label="Pack game">
+          <option value="">All games</option>
+        </select>
+      </div>
+      <div class="results-bar">
+        <output id="pack-count" class="muted count" aria-live="polite"></output>
+      </div>
+      <div id="pack-results" class="pack-tiles"></div>
+    </section>
+
+    <section id="detail-view" hidden></section>
+  </main>
+
+  <script src="data/catalog.js"></script>
+  <script>
+    const { packs = {}, cards = [], artworkUrls = {}, acquisitions = {} } = window.catalogData ?? {};
+    const gameNames = {
+      tf6: { name: "Tag Force 6", label: "TF6" },
+      nt: { name: "Nightmare Troubadour" },
+    };
+    const catalogGames = [...new Set([...Object.values(packs), ...Object.values(acquisitions)].map(({ game }) => game))];
+    const languageLabels = { en: "English", ja: "Japanese" };
+    const statLabels = { level: "Level", rank: "Rank", atk: "ATK", def: "DEF" };
+    const rarityOrder = ["Common", "Rare", "Super Rare", "Ultra Rare"];
+    const cardsPerBatch = 96;
+    const summoningTypes = ["Ritual", "Fusion", "Synchro", "Dark Synchro", "Xyz"];
+
+    const placeholder = "data:image/svg+xml," + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 96">
+        <rect width="66" height="96" rx="4" fill="#e9e5d9"/>
+        <rect x="5" y="5" width="56" height="86" rx="3" fill="none" stroke="#9e9b90" stroke-dasharray="3 2"/>
+        <path d="m33 23 17 17-17 17-17-17z" fill="none" stroke="#63757b" stroke-width="2"/>
+        <path d="M17 70h32M21 77h24" stroke="#9e9b90" stroke-linecap="round"/>
+      </svg>`);
+    const $ = (id) => document.getElementById(id);
+    const normalize = (text) => text.normalize("NFKC").toLowerCase().replace(/[’'・\s-]/g, "");
+    const normalizeCardSearch = (text) => text.normalize("NFKC").toLowerCase()
+      .replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
+    const markupEntities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+    const escapeMarkup = (text) => String(text).replace(/[&<>"']/g, (char) => markupEntities[char]);
+    const gameName = (game) => gameNames[game]?.name ?? game;
+    const gameLabel = (game) => gameNames[game]?.label ?? gameName(game);
+    const badge = (game) => `<span class="badge" data-game="${game}">${gameLabel(game)}</span>`;
+    const rarity = (label) => `<span class="badge" data-rarity="${escapeMarkup(label)}">${escapeMarkup(label)}</span>`;
+    const filterStats = (card) => card.gameTextDetails?.stats ?? card.stats;
+    const cardLevel = (card) => {
+      const level = filterStats(card)?.level;
+      return typeof level === "number" ? Math.abs(level) : undefined;
+    };
+    const countLabel = (count, noun, plural = `${noun}s`) => `${count.toLocaleString()} ${count === 1 ? noun : plural}`;
+    const backLink = (route, label) => `<a class="back" href="#${route}">← Back to ${label}</a>`;
+    const languageOrder = () => $("language-order").value === "ja" ? ["ja", "en"] : ["en", "ja"];
+    const nameIn = (entry, language) => language === "ja" ? entry.japanese : entry.name;
+    const orderedNames = (entry) => languageOrder().map((lang) => [lang, nameIn(entry, lang)])
+      .filter(([, name]) => name);
+    const inlineNames = (entry) => orderedNames(entry).map(([language, name]) =>
+      `<span lang="${language}">${escapeMarkup(name)}</span>`
+    ).join(" / ");
+    const searchableCards = cards.filter((card) => card.version !== "Alternate art");
+    const cardSearch = new Map(searchableCards.map((card) => {
+      const fields = [card.name, card.japanese, card.enText, card.jaText, card.publishedText?.en, card.publishedText?.ja];
+      return [card.id, fields.filter(Boolean).map(normalizeCardSearch)];
+    }));
+    const traitsById = new Map(searchableCards.map((card) => [card.id, cardTraits(card)]));
+    const cardsById = new Map(cards.flatMap((card) =>
+      [card.id, ...(card.legacyIds ?? [])].map((id) => [id, card])
+    ));
+    const acquisitionsByCard = new Map();
+    for (const [categoryId, category] of Object.entries(acquisitions)) {
+      for (const entry of category.sections.flatMap((section) => section.entries)) {
+        if (!acquisitionsByCard.has(entry.cardId)) acquisitionsByCard.set(entry.cardId, new Set());
+        acquisitionsByCard.get(entry.cardId).add(categoryId);
+      }
+    }
+    function packAppearances(card) {
+      return [
+        ...Object.entries(card.packs).map(([id, label]) => ({ id, label })),
+        ...Object.entries(card.alternateArtPacks ?? {}).map(([id, label]) => ({ id, label, alternateArt: true })),
+      ];
+    }
+
+    function appearanceBadges(appearance) {
+      const label = appearance.alternateArt ? '<span class="badge">Alternate art</span>' : "";
+      return rarity(appearance.label) + label;
+    }
+
+    function gamesFor(card) {
+      const packGames = packAppearances(card).map(({ id }) => packs[id].game);
+      const acquisitionGames = [...(acquisitionsByCard.get(card.id) ?? [])]
+        .map((categoryId) => acquisitions[categoryId].game);
+      return [...new Set([...packGames, ...acquisitionGames])];
+    }
+
+    const cardsByPack = Object.fromEntries(Object.keys(packs).map((id) => [id, []]));
+    for (const card of cards) {
+      for (const appearance of packAppearances(card)) cardsByPack[appearance.id].push({ card, appearance });
+    }
+    for (const entries of Object.values(cardsByPack)) {
+      entries.sort((a, b) => rarityOrder.indexOf(b.appearance.label) - rarityOrder.indexOf(a.appearance.label));
+    }
+
+    function nameLines(entry, heading = false) {
+      const [[first, primary], alternate] = orderedNames(entry);
+      if (heading) {
+        return `<h1 tabindex="-1" lang="${first}">${escapeMarkup(primary)}</h1>
+          ${alternate ? `<p class="muted" lang="${alternate[0]}">${escapeMarkup(alternate[1])}</p>` : ""}`;
+      }
+      return `<strong lang="${first}">${escapeMarkup(primary)}</strong>
+        ${alternate ? `<span class="muted" lang="${alternate[0]}">${escapeMarkup(alternate[1])}</span>` : ""}`;
+    }
+
+    function artwork(card) {
+      const src = card.artwork
+        ? (artworkUrls[card.artwork] ?? `data/artwork/${card.artwork}.webp`)
+        : placeholder;
+      return `<img class="art" src="${escapeMarkup(src)}" alt="" width="66" height="96" loading="lazy" decoding="async">`;
+    }
+
+    const tfOriginalLabel = "TF original";
+    const hasPairedGameText = (card) =>
+      Boolean(card.gameOriginal && !card.version && card.publishedText && (card.enText || card.jaText));
+    const displayType = (card) => card.gameTextDetails?.type ? card.kind : card.type;
+
+    function versionBadges(card) {
+      const original = card.gameOriginal && !hasPairedGameText(card) ? tfOriginalLabel : "";
+      const hideVersion = card.version === "Dark Synchro" || card.version === "OCG/TCG version";
+      return [hideVersion ? "" : card.version, original].filter(Boolean)
+        .map((label) => `<span class="badge">${escapeMarkup(label)}</span>`).join("");
+    }
+
+    function cardTile(card, source, entry, appearance) {
+      const target = source ? `${card.id}/${source}` : card.id;
+      const tags = entry ? badge(acquisitions[source].game)
+        : appearance ? appearanceBadges(appearance) : gamesFor(card).map(badge).join("");
+      const summary = `${displayType(card)}${card.artwork ? "" : " · Artwork missing"}`;
+      return `<a class="tile" href="#card/${target}">
+        ${artwork(card)}
+        <span class="tile-copy">
+          ${nameLines(card)}
+          <span class="muted">${escapeMarkup(summary)}</span>
+          ${entry ? `<span class="muted">${inlineNames(entry)}</span>` : ""}
+          <span class="tags">${tags}${versionBadges(card)}</span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>`;
+    }
+
+    function collectionTile(entry, route, number, summary = "") {
+      return `<a class="tile pack-tile" href="#${route}">
+        <span class="tile-copy">
+          <span class="tags pack-meta">
+            ${badge(entry.game)} ${number ? `<span class="badge">${number}</span>` : ""} ${summary}
+          </span>
+          ${nameLines(entry)}
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>`;
+    }
+
+    function packTile(packId, appearance) {
+      const pack = packs[packId];
+      const description = pack.contentsRule ? "See contents rule" : countLabel(cardsByPack[packId].length, "card");
+      const summary = appearance ? appearanceBadges(appearance) : `<span class="muted">${description}</span>`;
+      return collectionTile(pack, `pack/${packId}`, packId.toUpperCase(), summary);
+    }
+
+    function cardTraits(card) {
+      const typeLabel = card.gameTextDetails?.type ?? card.type;
+      if (card.kind !== "Monster") return { type: typeLabel.replace(/ (Spell|Trap)$/, "") };
+      const [attribute, classification] = typeLabel.split(" · ");
+      if (!classification) return { type: typeLabel.replace(/ Monster$/, "") };
+      const [race, ...properties] = classification.split(" / ");
+      const type = properties.find((property) => summoningTypes.includes(property)) ??
+        properties.find((property) => property === "Normal" || property === "Effect");
+      return { type, attribute, race };
+    }
+
+    function filterField(key, label, choices) {
+      return `<fieldset class="filter-field" data-filter="${key}">
+        <legend>${label}</legend>
+        <div class="filter-options">${choices.map((choice) => `<button class="filter-option" type="button"
+          value="${escapeMarkup(choice)}" aria-pressed="false">${escapeMarkup(choice)}</button>`).join("")}</div>
+      </fieldset>`;
+    }
+
+    function renderFilterGroups() {
+      const traits = [...traitsById.values()];
+      const traitChoices = (key) => [...new Set(traits.map((entry) => entry[key]).filter(Boolean))].sort();
+      const numberChoices = (values) => [...new Set(values.filter(Number.isInteger))].sort((a, b) => a - b);
+      const levels = numberChoices(searchableCards.map(cardLevel));
+      const ranks = numberChoices(searchableCards.map((card) => filterStats(card)?.rank));
+      const typeGroups = [
+        ["Monster", "Monsters", ["Normal", "Effect", ...summoningTypes]],
+        ["Spell", "Spells", ["Normal", "Quick-Play", "Continuous", "Equip", "Field", "Ritual"]],
+        ["Trap", "Traps", ["Normal", "Continuous", "Counter"]],
+      ];
+      $("card-kind-tabs").innerHTML = typeGroups.map(([kind, title]) =>
+        `<button type="button" value="${kind}" aria-pressed="false">${title}</button>`
+      ).join("");
+      $("card-type-filters").innerHTML = typeGroups.map(([kind, , choices]) =>
+        `<div data-kind="${kind}" hidden>${filterField("type", `${kind} subtype`, choices)}</div>`
+      ).join("");
+      $("card-extra-filters").innerHTML = [
+        filterField("minLevel", "Level ≥", levels),
+        filterField("maxLevel", "Level ≤", levels),
+        filterField("attribute", "Attribute", traitChoices("attribute")),
+        filterField("rank", "Rank", ranks),
+        filterField("race", "Race", traitChoices("race")),
+      ].join("");
+    }
+
+    const selectedFilters = new Map();
+    let selectedKind = "";
+    const isLevelFilter = (key) => key === "minLevel" || key === "maxLevel";
+
+    function levelConflict(key, value) {
+      if (!isLevelFilter(key)) return false;
+      const min = key === "minLevel" ? value : selectedFilters.get("minLevel") ?? 0;
+      const max = key === "maxLevel" ? value : selectedFilters.get("maxLevel") ?? Infinity;
+      return Number(min) > Number(max);
+    }
+
+    function refreshCardFilters() {
+      for (const button of $("card-kind-tabs").children) {
+        button.setAttribute("aria-pressed", String(button.value === selectedKind));
+      }
+      const typeFilters = $("card-type-filters");
+      typeFilters.hidden = !selectedKind;
+      for (const group of typeFilters.children) {
+        group.hidden = group.dataset.kind !== selectedKind;
+      }
+      const showMonsterFilters = !selectedKind || selectedKind === "Monster";
+      $("card-extra-filters").hidden = !showMonsterFilters;
+      const sort = $("card-sort");
+      const previousSort = sort.value;
+      const sortOptions = showMonsterFilters ? [
+        new Option("ATK (high to low)", "atk"),
+        new Option("DEF (high to low)", "def"),
+        new Option("Level/Rank (high to low)", "level"),
+      ] : [new Option("Type", "type")];
+      sort.replaceChildren(new Option("Name", "name"), ...sortOptions);
+      if (sortOptions.some((option) => option.value === previousSort)) sort.value = previousSort;
+
+      const hasLevel = selectedFilters.has("minLevel") || selectedFilters.has("maxLevel");
+      for (const button of $("card-filter-groups").querySelectorAll(".filter-option")) {
+        const { filter } = button.closest("[data-filter]").dataset;
+        const { kind } = button.closest("[data-kind]").dataset;
+        const selected = selectedKind === kind && selectedFilters.get(filter) === button.value;
+        const muted = selectedKind && (selectedKind !== kind || selectedFilters.has(filter) ||
+          levelConflict(filter, button.value) ||
+          (isLevelFilter(filter) && selectedFilters.has("rank")) ||
+          (filter === "rank" && hasLevel));
+        button.setAttribute("aria-pressed", String(selected));
+        button.classList.toggle("is-muted", Boolean(muted) && !selected);
+      }
+    }
+
+    function toggleCardKind(event) {
+      const button = event.target.closest("button");
+      if (!button) return;
+      selectedKind = selectedKind === button.value ? "" : button.value;
+      selectedFilters.clear();
+      refreshCardFilters();
+      updateCards();
+    }
+
+    function toggleCardFilter(event) {
+      const button = event.target.closest(".filter-option");
+      if (!button) return;
+      const { filter } = button.closest("[data-filter]").dataset;
+      const { kind } = button.closest("[data-kind]").dataset;
+      if (kind !== selectedKind) selectedFilters.clear();
+      if (selectedFilters.get(filter) === button.value) {
+        selectedFilters.delete(filter);
+      } else {
+        if (levelConflict(filter, button.value)) selectedFilters.delete(filter === "minLevel" ? "maxLevel" : "minLevel");
+        if (isLevelFilter(filter)) selectedFilters.delete("rank");
+        if (filter === "rank") {
+          selectedFilters.delete("minLevel");
+          selectedFilters.delete("maxLevel");
+        }
+        selectedFilters.set(filter, button.value);
+      }
+      selectedKind = kind;
+      refreshCardFilters();
+      updateCards();
+    }
+
+    let visibleCardLimit = cardsPerBatch;
+    let cardMatches = [];
+    const cardScrollObserver = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) appendCards();
+    }, { rootMargin: "360px 0px" }) : null;
+
+    function renderCardCount() {
+      const total = cardMatches.length;
+      const visible = Math.min(total, visibleCardLimit);
+      const hasMore = visible < total;
+      const count = hasMore ? `Showing ${visible.toLocaleString()} of ${countLabel(total, "card")}` : countLabel(total, "card");
+      $("card-count").textContent = $("card-matches").hidden ? "" : count;
+      const scrollEnd = $("card-scroll-end");
+      $("more-cards").hidden = !hasMore || Boolean(cardScrollObserver);
+      scrollEnd.hidden = !hasMore || !cardScrollObserver;
+      cardScrollObserver?.disconnect();
+      if (hasMore) cardScrollObserver?.observe(scrollEnd);
+    }
+
+    function appendCards(focusNewCards = false) {
+      if (visibleCardLimit >= cardMatches.length || $("cards-view").hidden || $("card-matches").hidden) return;
+      const start = visibleCardLimit;
+      visibleCardLimit += cardsPerBatch;
+      const results = $("card-results");
+      results.insertAdjacentHTML("beforeend", cardMatches.slice(start, visibleCardLimit)
+        .map((card) => cardTile(card)).join(""));
+      if (focusNewCards) results.children[start]?.focus({ preventScroll: true });
+      renderCardCount();
+    }
+
+    function renderCards() {
+      const search = $("card-search").value;
+      const query = normalizeCardSearch(search);
+      const game = $("card-game").value;
+      const sort = $("card-sort").value;
+      const hasFilters = Boolean(game || selectedKind);
+      const extraCount = selectedFilters.size + Number(Boolean(game));
+      const filterCount = $("more-filter-count");
+      filterCount.hidden = extraCount === 0;
+      filterCount.textContent = `${extraCount} active`;
+      $("reset-card-filters").disabled = !search && !hasFilters && sort === "name";
+      $("card-matches").hidden = !query && !hasFilters;
+      const results = $("card-results");
+      if ($("card-matches").hidden) {
+        cardMatches = [];
+        results.replaceChildren();
+        renderCardCount();
+        return;
+      }
+
+      const { type, attribute, race, minLevel, maxLevel, rank } = Object.fromEntries(selectedFilters);
+      const levelMinimum = Number(minLevel ?? 0);
+      const levelMaximum = Number(maxLevel ?? Infinity);
+      const [first, second] = languageOrder();
+      const collator = new Intl.Collator(first);
+      const sortName = (card) => nameIn(card, first) ?? nameIn(card, second);
+      const numberStat = (card) => {
+        const stats = filterStats(card);
+        const value = sort === "level" ? (cardLevel(card) ?? stats?.rank) : stats?.[sort];
+        return typeof value === "number" ? value : Number.NEGATIVE_INFINITY;
+      };
+      cardMatches = searchableCards.filter((card) => {
+        const traits = traitsById.get(card.id);
+        const level = cardLevel(card);
+        const matchesType = !type || traits.type === type ||
+          (type === "Synchro" && traits.type === "Dark Synchro");
+        return cardSearch.get(card.id).some((field) => field.includes(query)) &&
+          (!game || gamesFor(card).includes(game)) &&
+          (!selectedKind || card.kind === selectedKind) &&
+          matchesType &&
+          (!attribute || traits.attribute === attribute) &&
+          (!race || traits.race === race) &&
+          (!rank || filterStats(card)?.rank === Number(rank)) &&
+          ((!minLevel && !maxLevel) || (level >= levelMinimum && level <= levelMaximum));
+      });
+      cardMatches.sort((a, b) => {
+        let order = 0;
+        if (sort === "type") {
+          const aType = traitsById.get(a.id).type ?? "";
+          const bType = traitsById.get(b.id).type ?? "";
+          order = collator.compare(aType, bType);
+        } else if (sort !== "name") {
+          order = numberStat(b) - numberStat(a);
+        }
+        return order || collator.compare(sortName(a), sortName(b));
+      });
+      results.innerHTML = cardMatches.slice(0, visibleCardLimit).map((card) => cardTile(card)).join("") ||
+        '<p class="empty">No cards match these filters.</p>';
+      renderCardCount();
+    }
+
+    function updateCards() {
+      visibleCardLimit = cardsPerBatch;
+      renderCards();
+    }
+
+    function renderPacks() {
+      const query = normalize($("pack-search").value);
+      const game = $("pack-game").value;
+      const matchesQuery = ([id, entry]) => (!game || entry.game === game) &&
+        [id, entry.name, entry.japanese].some((name) => normalize(name).includes(query));
+      const matches = Object.entries(packs).filter(matchesQuery);
+      const categories = Object.entries(acquisitions).filter(matchesQuery);
+      $("pack-count").textContent = countLabel(matches.length, "pack") +
+        (categories.length ? ` · ${countLabel(categories.length, "category", "categories")}` : "");
+      const tiles = catalogGames.flatMap((id) => {
+        const shopTiles = matches.filter(([, pack]) => pack.game === id).map(([packId]) => packTile(packId));
+        const categoryTiles = categories.filter(([, category]) => category.game === id).map(([categoryId, category]) => {
+          const count = category.sections.reduce((total, section) => total + section.entries.length, 0);
+          return collectionTile(category, categoryId, "", `<span class="muted">${countLabel(count, "entry", "entries")}</span>`);
+        });
+        return [...shopTiles, ...categoryTiles];
+      });
+      $("pack-results").innerHTML = tiles.join("") ||
+        '<p class="empty">No packs or categories match this search.</p>';
+    }
+
+    function cardTextSection(title, textByLanguage, details = {}) {
+      const metadata = [
+        details.type,
+        ...Object.entries(details.stats ?? {}).map(([label, value]) => `${statLabels[label]} ${value}`),
+      ].filter(Boolean).map(escapeMarkup).join(" · ");
+      const descriptions = languageOrder().map((language) => {
+        const label = languageLabels[language];
+        const text = textByLanguage[language];
+        return `<div class="panel"><h3>${label}</h3>${text
+          ? `<p lang="${language}">${escapeMarkup(text)}</p>`
+          : `<p class="muted">${label} card text is unavailable for this version.</p>`}</div>`;
+      }).join("");
+      return `<section class="group">
+        <h2>${title}</h2>
+        ${metadata ? `<p class="muted">${metadata}</p>` : ""}
+        <div class="text-columns">${descriptions}</div>
+      </section>`;
+    }
+
+    function cardSources(card) {
+      if (!card.gameSource && !card.japaneseTextSource && !card.publishedTextSource &&
+          !card.gameArtworkSource && !card.artworkSource && !card.artworkFrameSource) return "";
+      const wikiMaterial = card.version === "Dark Synchro" && card.englishTextTranslated
+        ? "Anime reference" : "In-game text";
+      const wikiCredit = card.gameTextProvided
+        ? "In-game text supplied for this catalog."
+        : `${wikiMaterial} from Yu-Gi-Oh! Wiki contributors (<a href="https://www.fandom.com/licensing">CC BY-SA</a>; wiki markup removed).`;
+      const japaneseSource = card.japaneseTextVersion
+        ? `Atwiki card page (${card.japaneseTextVersion})`
+        : "Wiki anime page";
+      const imageLabels = {
+        artwork: "Artwork-only reference",
+        ja: "Japanese anime card image",
+        en: "English anime card image",
+        card: "Anime card image",
+      };
+      const animeImages = Object.entries(card.animeImageSources ?? {}).map(([role, image]) =>
+        `<p><a href="${escapeMarkup(image.source)}">${imageLabels[role]}</a>${image.note ? ` — ${escapeMarkup(image.note)}` : ""}</p>`
+      ).join("");
+      return `<details class="group">
+        <summary>Sources</summary>
+        <div class="panel">
+          ${card.gameSource ? `<p>${wikiCredit} <a href="${escapeMarkup(card.gameSource)}">Wiki card page</a></p>` : ""}
+          ${card.publishedTextSource ? `<p>OCG/TCG reference: <a href="${escapeMarkup(card.publishedTextSource)}">Official card database</a></p>` : ""}
+          ${card.japaneseTextSource ? `<p>Japanese text: <a href="${escapeMarkup(card.japaneseTextSource)}">${escapeMarkup(japaneseSource)}</a></p>` : ""}
+          ${card.englishTextTranslated ? "<p>English text: Translated from the Japanese in-game text.</p>" : ""}
+          ${card.japaneseTextNote ? `<p>${escapeMarkup(card.japaneseTextNote)}</p>` : ""}
+          ${card.artworkSource ? `<p><a href="${escapeMarkup(card.artworkSource)}">${card.artwork ? "Artwork used" : "Artwork reference"}</a></p>` : ""}
+          ${card.gameArtworkSource ? `<p><a href="${escapeMarkup(card.gameArtworkSource)}">TF6 artwork reference</a></p>` : ""}
+          ${card.artworkFrameSource ? `<p>Reconstructed using a <a href="${escapeMarkup(card.artworkFrameSource)}">frame reference</a>.</p>` : ""}
+          ${animeImages}
+        </div>
+      </details>`;
+    }
+
+    function cardDetail(card, source) {
+      let back = backLink("cards", "Cards");
+      if (source) {
+        const from = acquisitions[source] ?? packs[source];
+        const route = acquisitions[source] ? source : `pack/${source}`;
+        back = backLink(route, `${inlineNames(from)} ${badge(from.game)}`);
+      }
+      const pairedGameText = hasPairedGameText(card);
+      const gameDetails = card.gameTextDetails ?? {};
+      const publishedDetails = {
+        type: gameDetails.type ? card.type : undefined,
+        stats: gameDetails.stats ? card.stats : undefined,
+      };
+      const sharedStats = gameDetails.stats ? {} : card.stats ?? {};
+      const stats = Object.entries(sharedStats).map(([label, value]) =>
+        `<div><dt>${statLabels[label]}</dt><dd>${escapeMarkup(value)}</dd></div>`
+      ).join("");
+      const statsTitle = card.publishedReference ? ' title="Published OCG/TCG stats"' : "";
+      const dlc = acquisitionsByCard.get(card.id)?.has("dlc") ? acquisitions.dlc : undefined;
+      const groups = gamesFor(card).map((game) => {
+        const tiles = packAppearances(card)
+          .filter(({ id }) => packs[id].game === game)
+          .map((entry) => packTile(entry.id, entry));
+        if (dlc?.game === game) tiles.push(collectionTile(dlc, "dlc"));
+        if (!tiles.length) return "";
+        return `<section class="group">
+          <h3>${gameLabel(game)}</h3>
+          <div class="pack-tiles">${tiles.join("")}</div>
+        </section>`;
+      }).join("");
+      const gameTextHeading = pairedGameText ? `In-game card text · ${tfOriginalLabel}` : "In-game card text";
+      const textHeading = card.gameOriginal ? gameTextHeading
+        : card.version === "OCG/TCG version" ? "OCG/TCG card text" : "Published card text";
+      const text = { en: card.enText, ja: card.jaText };
+      const showCardText = text.en || text.ja || !card.publishedText;
+      const versions = versionBadges(card);
+      return `${back}
+        <div class="panel hero">
+          ${artwork(card)}
+          <div>
+            ${nameLines(card, true)}
+            <p class="muted">${escapeMarkup(displayType(card))}</p>
+            ${versions ? `<div class="tags">${versions}</div>` : ""}
+            ${card.artworkIssue && !card.gameOriginal ? `<p class="muted">${escapeMarkup(card.artworkIssue)}</p>` : ""}
+            ${stats ? `<dl class="stats"${statsTitle}>${stats}</dl>` : ""}
+          </div>
+        </div>
+        ${showCardText ? cardTextSection(textHeading, text, gameDetails) : ""}
+        ${card.publishedText ? cardTextSection("OCG/TCG card text", card.publishedText, publishedDetails) : ""}
+        ${groups ? `<section class="group"><h2>Pack appearances</h2>${groups}</section>` : ""}
+        ${cardSources(card)}`;
+    }
+
+    function acquisitionDetail(categoryId) {
+      const category = acquisitions[categoryId];
+      const sections = category.sections.map((section) => {
+        const count = countLabel(section.entries.length, "entry", "entries");
+        return `<section class="group">
+          <h2>${section.name ? `${inlineNames(section)} · ` : ""}${count}</h2>
+          <div class="tiles">${section.entries.map((entry) =>
+            cardTile(cardsById.get(entry.cardId), categoryId, entry)).join("")}</div>
+        </section>`;
+      }).join("");
+      return `${backLink("packs", "Packs")}
+        <header class="panel">
+          ${badge(category.game)}
+          <div class="pack-title">${nameLines(category, true)}</div>
+          <p><a href="${escapeMarkup(category.source)}">Atwiki source</a></p>
+        </header>
+        ${sections}`;
+    }
+
+    function packDetail(packId) {
+      const pack = packs[packId];
+      const unlock = { en: pack.unlock, ja: pack.unlockJapanese };
+      const unlockLabels = { en: "Unlock requirements", ja: "出現条件" };
+      const requirements = languageOrder().filter((language) => unlock[language]).map((language) =>
+        `<div class="pack-unlock" lang="${language}">
+          <h2>${unlockLabels[language]}</h2>
+          <p>${escapeMarkup(unlock[language])}</p>
+        </div>`
+      ).join("");
+      const cardsInPack = cardsByPack[packId];
+      const rules = { en: pack.contentsRule, ja: pack.contentsRuleJapanese };
+      const contents = pack.contentsRule
+        ? `<h2>Contents rule</h2><div class="panel text-columns">
+            ${languageOrder().filter((lang) => rules[lang])
+              .map((lang) => `<p lang="${lang}">${escapeMarkup(rules[lang])}</p>`).join("")}
+          </div>`
+        : `<h2>${countLabel(cardsInPack.length, "card")}</h2>
+          <div class="tiles">${cardsInPack.map(({ card, appearance }) => cardTile(card, packId, undefined, appearance)).join("")}</div>`;
+      return `${backLink("packs", "Packs")}
+        <header class="panel">
+          <div class="tags">${badge(pack.game)} <span class="badge">${packId.toUpperCase()}</span></div>
+          <div class="pack-title">${nameLines(pack, true)}</div>
+          <div class="pack-facts">
+            ${pack.dp ? `<p><strong>Price:</strong> ${escapeMarkup(pack.dp)} DP</p>` : ""}
+            ${requirements ? `<div class="text-columns">${requirements}</div>` : ""}
+          </div>
+        </header>
+        <section class="group">${contents}</section>`;
+    }
+
+    const scrollPositions = new Map();
+    let currentRoute;
+    history.scrollRestoration = "manual";
+
+    function renderRoute() {
+      const route = location.hash.slice(1) || "cards";
+      const navigated = route !== currentRoute;
+      const [view, id, source] = route.split("/");
+      const card = view === "card" ? cardsById.get(id) : undefined;
+      const fromCategory = acquisitionsByCard.get(card?.id)?.has(source);
+      const fromPack = card && packAppearances(card).some(({ id }) => id === source);
+      const from = fromPack || fromCategory ? source : undefined;
+      const showPack = view === "pack" && Object.hasOwn(packs, id);
+      const showCategory = Object.hasOwn(acquisitions, view);
+      const browsePacks = view === "packs" || showPack || showCategory || Boolean(from);
+      const detail = Boolean(card || showPack || showCategory);
+      if (navigated && currentRoute) scrollPositions.set(currentRoute, window.scrollY);
+      $("cards-view").hidden = browsePacks || detail;
+      $("packs-view").hidden = !browsePacks || detail;
+      $("detail-view").hidden = !detail;
+      if (detail) {
+        $("detail-view").innerHTML = card ? cardDetail(card, from)
+          : showCategory ? acquisitionDetail(view) : packDetail(id);
+      }
+      for (const link of document.querySelectorAll(".tabs a")) {
+        if (link.hash === (browsePacks ? "#packs" : "#cards")) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+      }
+      if (navigated) {
+        window.scrollTo(0, scrollPositions.get(route) ?? 0);
+        if (currentRoute) {
+          const panel = detail ? "detail-view" : (browsePacks ? "packs-view" : "cards-view");
+          $(panel).querySelector("h1").focus({ preventScroll: true });
+        }
+      }
+      currentRoute = route;
+    }
+
+    if (window.catalogData) {
+      for (const game of catalogGames) {
+        $("card-game").add(new Option(gameName(game), game));
+        $("pack-game").add(new Option(gameName(game), game));
+      }
+      $("catalog-games").textContent = catalogGames.map(gameName).join(" · ");
+      renderFilterGroups();
+      refreshCardFilters();
+
+      $("card-kind-tabs").addEventListener("click", toggleCardKind);
+      $("card-filter-groups").addEventListener("click", toggleCardFilter);
+      $("reset-card-filters").addEventListener("click", () => {
+        selectedFilters.clear();
+        selectedKind = "";
+        $("card-search").value = "";
+        $("card-game").value = "";
+        $("card-sort").value = "name";
+        refreshCardFilters();
+        updateCards();
+        $("cards-view").querySelector("h1").focus({ preventScroll: true });
+      });
+      $("card-search").addEventListener("input", updateCards);
+      for (const id of ["card-game", "card-sort"]) $(id).addEventListener("change", updateCards);
+      $("more-cards").addEventListener("click", () => appendCards(true));
+      $("pack-search").addEventListener("input", renderPacks);
+      $("pack-game").addEventListener("change", renderPacks);
+      $("language-order").addEventListener("change", () => {
+        renderCards();
+        renderPacks();
+        renderRoute();
+      });
+      window.addEventListener("hashchange", renderRoute);
+      $("catalog-toolbar").hidden = false;
+      renderCards();
+      renderPacks();
+      renderRoute();
+    } else {
+      $("catalog-unavailable").hidden = false;
+    }
+  </script>
+</body>
+</html>

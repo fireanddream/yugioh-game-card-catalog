@@ -27,6 +27,10 @@ Documented Tag Force-specific effects are labeled **TF original** where availabl
 - Card data and artwork: [YGOPRODeck API](https://ygoprodeck.com/api-guide/), the [card-history dataset](https://github.com/db-ygorganization-com/yugioh-card-history), and [yugioh_cardlist_scraper](https://github.com/Pietracoops/yugioh_cardlist_scraper).
 - Additional game text and artwork references: [Yu-Gi-Oh! Wiki](https://yugioh.fandom.com/) and [Yugipedia](https://yugipedia.com/). Yu-Gi-Oh! Wiki text is credited to its contributors under [CC BY-SA](https://www.fandom.com/licensing). Open **Sources** on individual card pages for references.
 
+## AI disclosure
+
+This project was developed entirely with **GPT-6.2 Sol**, including the code, data collection and processing, translations, and documentation.
+
 ## Disclaimer
 
 Yu-Gi-Oh!, its games, and the related card names, text, artwork, and other assets are the property of KONAMI and their respective rights holders. This is an unofficial fan project and is not affiliated with, endorsed by, or sponsored by KONAMI.

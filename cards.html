@@ -27,7 +27,13 @@
     }
     .wrap { width: min(var(--page-width), calc(100% - 2rem)); margin-inline: auto; }
     .masthead { background: var(--masthead); color: #fff; border-bottom: 3px solid #ca9b55; }
-    .masthead .wrap { padding-block: 1.1rem; }
+    .masthead .wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: start;
+      gap: 0.75rem;
+      padding-block: 1.1rem;
+    }
     .brand {
       display: block;
       width: fit-content;
@@ -39,6 +45,14 @@
     }
     .brand:focus-visible { outline-color: #fff; }
     .games { color: #d5e1e5; font-size: 0.85rem; }
+    .release-version {
+      padding: 0.2rem 0.55rem;
+      border: 1px solid #82959d;
+      border-radius: 1rem;
+      color: #edf4f5;
+      font-size: 0.75rem;
+      white-space: nowrap;
+    }
     .catalog-toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -203,8 +217,11 @@
 <body>
   <header class="masthead">
     <div class="wrap">
-      <a class="brand" href="#cards" aria-label="Yu-Gi-Oh! Card Catalog for Video Games home">Yu-Gi-Oh! Card Catalog for Video Games</a>
-      <span id="catalog-games" class="games"></span>
+      <div>
+        <a class="brand" href="#cards" aria-label="Yu-Gi-Oh! Card Catalog for Video Games home">Yu-Gi-Oh! Card Catalog for Video Games</a>
+        <span id="catalog-games" class="games"></span>
+      </div>
+      <span class="release-version">v0.9</span>
     </div>
   </header>
 

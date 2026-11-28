@@ -80052,7 +80052,7 @@ window.catalogData = {
     {
       "id": "p41-card-112",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p41": "Common"
       },
@@ -80232,7 +80232,7 @@ window.catalogData = {
     {
       "id": "p41-card-123",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p41": "Super Rare"
       },
@@ -80430,7 +80430,7 @@ window.catalogData = {
     {
       "id": "p41-card-135",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p41": "Common"
       },
@@ -84707,7 +84707,7 @@ window.catalogData = {
     {
       "id": "p44-card-88",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p44": "Rare"
       },
@@ -86235,7 +86235,7 @@ window.catalogData = {
     {
       "id": "p45-card-64",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Equip Spell",
       "packs": {
         "p45": "Common"
       },
@@ -86452,7 +86452,7 @@ window.catalogData = {
     {
       "id": "p45-card-76",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Equip Spell",
       "packs": {
         "p45": "Common"
       },
@@ -86520,7 +86520,7 @@ window.catalogData = {
     {
       "id": "p45-card-80",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Equip Spell",
       "packs": {
         "p45": "Common"
       },
@@ -87459,7 +87459,7 @@ window.catalogData = {
     {
       "id": "p46-card-28",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p46": "Common"
       },
@@ -87597,7 +87597,7 @@ window.catalogData = {
     {
       "id": "infernity-zero",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Fiend / Effect",
       "packs": {
         "p47": "Rare"
       },
@@ -87610,6 +87610,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "Cannot be Normal Summoned/Set. Must be Special Summoned by its own effect. When your opponent activates a card or effect that would inflict damage to you while you have 2000 LP or less: You can discard all other cards in your hand; Special Summon this card from your hand.\nWhile you control this face-up card, you do not lose the Duel even if your LP are 0. If you have no cards in your hand, this card cannot be destroyed by battle. Each time you take damage, place 1 Des Counter on this card. If this card has 3 or more Des Counters, destroy it.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:InfernityZero-TFSP-JP-VG-info.png",
       "artwork": "infernity-zero",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -89113,7 +89118,7 @@ window.catalogData = {
     {
       "id": "p48-card-22",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Fiend / Effect",
       "packs": {
         "p48": "Common"
       },
@@ -89126,6 +89131,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "When this face-up Attack Position card is targeted for an attack: Change this card and the attacking monster to Defense Position.\nWhen this card's battle position changes from Attack Position to face-up Defense Position: Inflict 800 damage to your opponent.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 4,
+        "atk": 1600,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:HooktheHiddenKnight-TFSP-JP-VG-info.png",
       "artwork": "p48-card-22",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -89820,7 +89830,7 @@ window.catalogData = {
     {
       "id": "p49-card-6",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Fiend / Effect",
       "packs": {
         "p49": "Common"
       },
@@ -89833,6 +89843,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "You can Special Summon this card from your hand by Tributing 1 \"Ushi Oni\" you control. If this card destroys an opponent's monster by battle, it can make 1 more attack in a row.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 8,
+        "atk": 2600,
+        "def": 2100
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:GiantUshiOni-TFSP-JP-VG-info.png",
       "artwork": "p49-card-6",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -89872,7 +89887,7 @@ window.catalogData = {
     {
       "id": "p49-card-8",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Rock / Effect",
       "packs": {
         "p49": "Common"
       },
@@ -89885,6 +89900,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "Once per turn, when an opponent's monster declares an attack: You can negate the attack. While you control another monster, your opponent cannot target this card for attacks. If a monster you control is destroyed by battle, destroy this face-up card you control.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 4,
+        "atk": 0,
+        "def": 2000
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:GateDefender-TFSP-JP-VG-info.png",
       "artwork": "p49-card-8",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -90041,7 +90061,7 @@ window.catalogData = {
     {
       "id": "p49-card-16",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Fiend / Effect",
       "packs": {
         "p49": "Common"
       },
@@ -90054,6 +90074,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "Once per turn: You can inflict 1000 damage to your opponent for each \"Loan Token\" on the field. While there is a \"Loan Token\" on the field, this card cannot be destroyed by battle. You can only control 1 face-up \"Toichi the Nefarious Debt Collector\".",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 800,
+        "def": 1300
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:ToichitheNefariousDebtCollector-TFSP-JP-VG-info.png",
       "artwork": "p49-card-16",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -90547,7 +90572,7 @@ window.catalogData = {
     {
       "id": "p49-card-39",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Warrior / Effect",
       "packs": {
         "p49": "Common"
       },
@@ -90560,6 +90585,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "During your Standby Phase: You can send this face-up card to the Graveyard; Special Summon 1 \"Masked Knight LV5\" from your hand or Deck. Once per turn, during your Main Phase: You can inflict 400 damage to your opponent. This card cannot attack the turn you activate this effect.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 1500,
+        "def": 800
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:MaskedKnightLV3-TFSP-JP-VG-info.png",
       "artwork": "p49-card-39",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -90567,7 +90597,7 @@ window.catalogData = {
     {
       "id": "p49-card-40",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Warrior / Effect",
       "packs": {
         "p49": "Rare"
       },
@@ -90580,6 +90610,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "During your Standby Phase, except during the turn this card was Normal Summoned, Special Summoned, or flipped face-up: You can send this face-up card to the Graveyard; Special Summon 1 \"Masked Knight LV7\" from your hand or Deck. Once per turn, during your Main Phase: You can inflict 1000 damage to your opponent. This card cannot attack the turn you activate this effect.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 5,
+        "atk": 2300,
+        "def": 1300
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:MaskedKnightLV5-TFSP-JP-VG-info.png",
       "artwork": "p49-card-40",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -90587,7 +90622,7 @@ window.catalogData = {
     {
       "id": "p49-card-41",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Warrior / Effect",
       "packs": {
         "p49": "Super Rare"
       },
@@ -90600,6 +90635,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "Cannot be Normal Summoned/Set. Must be Special Summoned by the effect of \"Masked Knight LV5\". Once per turn, during your Main Phase: You can inflict 1500 damage to your opponent.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 7,
+        "atk": 2900,
+        "def": 1800
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:MaskedKnightLV7-TFSP-JP-VG-info.png",
       "artwork": "p49-card-41",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -90712,7 +90752,7 @@ window.catalogData = {
     {
       "id": "p49-card-47",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Continuous Spell",
       "packs": {
         "p49": "Rare"
       },
@@ -90732,7 +90772,7 @@ window.catalogData = {
     {
       "id": "p49-card-48",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p49": "Rare"
       },
@@ -90784,7 +90824,7 @@ window.catalogData = {
     {
       "id": "p49-card-51",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p49": "Rare"
       },
@@ -90974,7 +91014,7 @@ window.catalogData = {
     {
       "id": "p49-card-61",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p49": "Common"
       },
@@ -90994,7 +91034,7 @@ window.catalogData = {
     {
       "id": "p49-card-62",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p49": "Rare"
       },
@@ -91014,7 +91054,7 @@ window.catalogData = {
     {
       "id": "p49-card-63",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p49": "Common"
       },
@@ -91034,7 +91074,7 @@ window.catalogData = {
     {
       "id": "p49-card-64",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p49": "Super Rare"
       },
@@ -91054,7 +91094,7 @@ window.catalogData = {
     {
       "id": "p49-card-65",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p49": "Rare"
       },
@@ -91091,7 +91131,7 @@ window.catalogData = {
     {
       "id": "p49-card-67",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p49": "Common"
       },
@@ -91159,7 +91199,7 @@ window.catalogData = {
     {
       "id": "p49-card-71",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p49": "Rare"
       },
@@ -91179,7 +91219,7 @@ window.catalogData = {
     {
       "id": "p49-card-72",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p49": "Common"
       },
@@ -91215,7 +91255,7 @@ window.catalogData = {
     {
       "id": "p49-card-74",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p49": "Rare"
       },
@@ -93246,7 +93286,7 @@ window.catalogData = {
     {
       "id": "p50-card-93",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p50": "Common"
       },
@@ -93353,7 +93393,7 @@ window.catalogData = {
     {
       "id": "p50-card-99",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p50": "Common"
       },
@@ -93422,7 +93462,7 @@ window.catalogData = {
     {
       "id": "p50-card-103",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p50": "Common"
       },
@@ -93458,7 +93498,7 @@ window.catalogData = {
     {
       "id": "p51-card-1",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -93471,6 +93511,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "When this card is Normal Summoned: Target 1 face-up Level 4 or lower Attack Position monster your opponent controls; halve that monster's ATK. This card's ATK becomes equal to that monster's DEF until the End Phase.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 100,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:AbsurdStealer-TFSP-JP-VG-info.png",
       "artwork": "p51-card-1",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -93499,7 +93544,7 @@ window.catalogData = {
     {
       "id": "card-9265-game",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Machine / Effect",
       "packs": {
         "p51": "Super Rare"
       },
@@ -93524,6 +93569,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF6",
       "enText": "If this card is Special Summoned by the effect of \"Grand Core\", it gains ATK and DEF equal to half your LP.\nYour opponent cannot target this card with card effects. Once per turn: You can equip 1 face-up Synchro Monster your opponent controls to this card as an Equip Card (max. 1). This card gains ATK equal to the ATK of the monster equipped to it by this effect. You can only control 1 face-up \"Meklord Emperor\" monster.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:MeklordEmperorGranel-TF06-JP-VG-info.png",
       "artwork": "card-9265-game",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -93531,7 +93581,7 @@ window.catalogData = {
     {
       "id": "card-9266-game",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Super Rare"
       },
@@ -93555,6 +93605,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF6",
       "enText": "This card gains ATK and DEF equal to the total ATK of all other face-up monsters you control with \"Wisel\", \"Granel\", or \"Skiel\" in their names.\nYour opponent cannot target this card with card effects. Once per turn: You can equip 1 face-up Synchro Monster your opponent controls to this card as an Equip Card (max. 1). This card gains ATK equal to the ATK of the monster equipped to it by this effect. You can only control 1 face-up \"Meklord Emperor\" monster.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 2200,
+        "def": 2200
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:MeklordEmperorSkiel-TF06-JP-VG-info.png",
       "artwork": "card-9266-game",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -93562,7 +93617,7 @@ window.catalogData = {
     {
       "id": "card-9264-game",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Super Rare"
       },
@@ -93586,6 +93641,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF6",
       "enText": "This card gains ATK and DEF equal to the total ATK of all other face-up monsters you control with \"Wisel\", \"Granel\", or \"Skiel\" in their names.\nYour opponent cannot target this card with card effects. Once per turn: You can equip 1 face-up Synchro Monster your opponent controls to this card as an Equip Card (max. 1). This card gains ATK equal to the ATK of the monster equipped to it by this effect. You can only control 1 face-up \"Meklord Emperor\" monster.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 2500,
+        "def": 2500
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:MeklordEmperorWisel-TF06-JP-VG-info.png",
       "artwork": "card-9264-game",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -93656,7 +93716,7 @@ window.catalogData = {
     {
       "id": "p51-card-9",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -93669,6 +93729,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.\nIf an \"∞\" monster you control attacks a Defense Position monster, it can make 1 more attack in a row.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 1300,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:GranelAttack-TFSP-JP-VG-info.png",
       "artwork": "p51-card-9",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -93676,7 +93741,7 @@ window.catalogData = {
     {
       "id": "p51-card-10",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -93689,6 +93754,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.\nWhen a monster you control is targeted for an attack, you can change the attack target to this card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 500,
+        "def": 1000
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:GranelGuard-TFSP-JP-VG-info.png",
       "artwork": "p51-card-10",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -93696,7 +93766,7 @@ window.catalogData = {
     {
       "id": "p51-card-11",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -93709,6 +93779,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.\nOnce per turn, if a monster you control would be destroyed by battle, it is not destroyed.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 700,
+        "def": 700
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:GranelCarrier-TFSP-JP-VG-info.png",
       "artwork": "p51-card-11",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -93716,7 +93791,7 @@ window.catalogData = {
     {
       "id": "p51-card-12",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -93729,6 +93804,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.\nOnce per turn: You can target 1 face-up monster your opponent controls; negate its effects until the End Phase.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 500,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:GranelTop-TFSP-JP-VG-info.png",
       "artwork": "p51-card-12",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -93736,7 +93816,7 @@ window.catalogData = {
     {
       "id": "p51-card-13",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Machine / Effect",
       "packs": {
         "p51": "Rare"
       },
@@ -93749,6 +93829,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "The first time each turn this card would be destroyed by battle, it is not destroyed.\nWhen this card is destroyed by a card effect: Destroy all monsters you control, then Special Summon 1 each of \"Meklord Emperor Granel 8\", \"Granel Top\", \"Granel Attack\", \"Granel Guard\", and \"Granel Carrier\" from your hand, Deck, or Graveyard.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:GrandCore-TFSP-JP-VG-info.png",
       "artwork": "p51-card-13",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94299,7 +94384,7 @@ window.catalogData = {
     {
       "id": "p51-card-33",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Rare"
       },
@@ -94312,6 +94397,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "The first time each turn this card would be destroyed by battle, it is not destroyed.\nWhen this card is destroyed by a card effect: Destroy all monsters you control, then Special Summon 1 each of \"Meklord Emperor Skiel 8\", \"Skiel Top\", \"Skiel Attack\", \"Skiel Guard\", and \"Skiel Carrier\" from your hand, Deck, or Graveyard.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkyCore-TFSP-JP-VG-info.png",
       "artwork": "p51-card-33",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94319,7 +94409,7 @@ window.catalogData = {
     {
       "id": "p51-card-34",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94332,6 +94422,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 1000,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkielAttack-TFSP-JP-VG-info.png",
       "artwork": "p51-card-34",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94339,7 +94434,7 @@ window.catalogData = {
     {
       "id": "p51-card-35",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94352,6 +94447,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "You can Special Summon this card from your hand by Tributing 1 \"Skiel Attack\" you control. If there is no face-up \"∞\" monster on the field, destroy this card.\nOnce per turn, during your Main Phase: You can target 1 face-up monster you control; halve its ATK until the End Phase, and it can attack directly this turn.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 1200,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkielAttack3-TFSP-JP-VG-info.png",
       "artwork": "p51-card-35",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94359,7 +94459,7 @@ window.catalogData = {
     {
       "id": "p51-card-36",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94372,6 +94472,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "Cannot be Normal Summoned/Set. You can Special Summon this card by Tributing 1 \"Skiel Attack 3\" you control. If there is no face-up \"∞\" monster on the field, destroy this card.\nWhile this card is face-up on the field, monsters you control can attack directly.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 5,
+        "atk": 1400,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkielAttack5-TFSP-JP-VG-info.png",
       "artwork": "p51-card-36",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94379,7 +94484,7 @@ window.catalogData = {
     {
       "id": "p51-card-37",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94392,6 +94497,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.\nOnce per turn, when a monster you control is targeted for an attack: You can negate the attack.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 200,
+        "def": 300
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkielGuard-TFSP-JP-VG-info.png",
       "artwork": "p51-card-37",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94399,7 +94509,7 @@ window.catalogData = {
     {
       "id": "p51-card-38",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94412,6 +94522,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 400,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkielCarrier-TFSP-JP-VG-info.png",
       "artwork": "p51-card-38",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94419,7 +94534,7 @@ window.catalogData = {
     {
       "id": "p51-card-39",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94432,6 +94547,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "You can Special Summon this card from your hand by Tributing 1 \"Skiel Carrier\" you control. If there is no face-up \"∞\" monster on the field, destroy this card.\nOnce per turn, when a monster you control is targeted for an attack: You can negate the attack.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 600,
+        "def": 200
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkielCarrier3-TFSP-JP-VG-info.png",
       "artwork": "p51-card-39",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94439,7 +94559,7 @@ window.catalogData = {
     {
       "id": "p51-card-40",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94452,6 +94572,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "Cannot be Normal Summoned/Set. You can Special Summon this card by Tributing 1 \"Skiel Carrier 3\" you control. If there is no face-up \"∞\" monster on the field, destroy this card.\nOnce per turn, when a monster you control is targeted for an attack: You can negate the attack. When a monster you control destroys an opponent's monster by battle and sends it to the Graveyard: Inflict 300 damage to your opponent.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 5,
+        "atk": 800,
+        "def": 400
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkielCarrier5-TFSP-JP-VG-info.png",
       "artwork": "p51-card-40",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94459,7 +94584,7 @@ window.catalogData = {
     {
       "id": "p51-card-41",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94472,6 +94597,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 600,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SkielTop-TFSP-JP-VG-info.png",
       "artwork": "p51-card-41",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94479,7 +94609,7 @@ window.catalogData = {
     {
       "id": "p51-card-42",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Rare"
       },
@@ -94492,6 +94622,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "The first time each turn this card would be destroyed by battle, it is not destroyed.\nWhen this card is destroyed by a card effect: Destroy all monsters you control, then Special Summon 1 each of \"Meklord Emperor Wisel 8\", \"Wisel Top\", \"Wisel Attack\", \"Wisel Guard\", and \"Wisel Carrier\" from your hand, Deck, or Graveyard.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:WiseCore-TFSP-JP-VG-info.png",
       "artwork": "p51-card-42",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94499,7 +94634,7 @@ window.catalogData = {
     {
       "id": "p51-card-43",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94512,6 +94647,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 1200,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:WiselAttack-TFSP-JP-VG-info.png",
       "artwork": "p51-card-43",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94519,7 +94659,7 @@ window.catalogData = {
     {
       "id": "p51-card-44",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94532,6 +94672,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "You can Special Summon this card from your hand by Tributing 1 \"Wisel Attack\" you control. If there is no face-up \"∞\" monster on the field, destroy this card.\nIf an \"∞\" monster you control attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 1600,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:WiselAttack3-TFSP-JP-VG-info.png",
       "artwork": "p51-card-44",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94539,7 +94684,7 @@ window.catalogData = {
     {
       "id": "p51-card-45",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94552,6 +94697,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.\nWhen a monster you control is targeted for an attack, you can change the attack target to this card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 0,
+        "def": 1200
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:WiselGuard-TFSP-JP-VG-info.png",
       "artwork": "p51-card-45",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94559,7 +94709,7 @@ window.catalogData = {
     {
       "id": "p51-card-46",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94572,6 +94722,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "You can Special Summon this card from your hand by Tributing 1 \"Wisel Guard\" you control. If there is no face-up \"∞\" monster on the field, destroy this card.\nWhen a monster you control is targeted for an attack, you can change the attack target to this card. The first time each turn this card would be destroyed by battle, it is not destroyed.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 0,
+        "def": 2000
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:WiselGuard3-TFSP-JP-VG-info.png",
       "artwork": "p51-card-46",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94579,7 +94734,7 @@ window.catalogData = {
     {
       "id": "p51-card-47",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94592,6 +94747,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.\nThis card cannot be destroyed by your opponent's card effects.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 800,
+        "def": 600
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:WiselCarrier-TFSP-JP-VG-info.png",
       "artwork": "p51-card-47",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94599,7 +94759,7 @@ window.catalogData = {
     {
       "id": "p51-card-48",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94612,6 +94772,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If there is no face-up \"∞\" monster on the field, destroy this card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 500,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:WiselTop-TFSP-JP-VG-info.png",
       "artwork": "p51-card-48",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94619,7 +94784,7 @@ window.catalogData = {
     {
       "id": "p51-card-49",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Effect",
       "packs": {
         "p51": "Common"
       },
@@ -94632,6 +94797,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "You can Special Summon this card from your hand by Tributing 1 \"Wisel Top\" you control. If there is no face-up \"∞\" monster on the field, destroy this card.\nOnce per turn, when your opponent activates a Spell/Trap Card: You can negate the activation, and if you do, destroy that card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 600,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:WiselTop3-TFSP-JP-VG-info.png",
       "artwork": "p51-card-49",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -94906,7 +95076,7 @@ window.catalogData = {
     {
       "id": "p51-card-63",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p51": "Common"
       },
@@ -95047,7 +95217,7 @@ window.catalogData = {
     {
       "id": "p51-card-70",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p51": "Common"
       },
@@ -95067,7 +95237,7 @@ window.catalogData = {
     {
       "id": "p51-card-71",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p51": "Super Rare"
       },
@@ -95210,7 +95380,7 @@ window.catalogData = {
     {
       "id": "p51-card-77",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p51": "Common"
       },
@@ -95230,7 +95400,7 @@ window.catalogData = {
     {
       "id": "p51-card-78",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p51": "Common"
       },
@@ -95278,7 +95448,7 @@ window.catalogData = {
     {
       "id": "p51-card-80",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p51": "Common"
       },
@@ -95298,7 +95468,7 @@ window.catalogData = {
     {
       "id": "p51-card-81",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p51": "Common"
       },
@@ -95614,7 +95784,7 @@ window.catalogData = {
     {
       "id": "p52-card-11",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Fiend / Dark Tuner / Effect",
       "packs": {
         "p52": "Rare"
       },
@@ -95627,6 +95797,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "Cannot be used as Synchro Material, except for the Synchro Summon of a Dark Synchro Monster. If this card is sent to the Graveyard as Synchro Material for a Dark Synchro Monster: Send the top 5 cards of your opponent's Deck to the Graveyard.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 8,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DarkTunerChaosRogue-TFSP-JP-VG-info.png",
       "artwork": "p52-card-11",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -95670,7 +95845,7 @@ window.catalogData = {
     {
       "id": "p52-card-13",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Spellcaster / Dark Tuner / Effect",
       "packs": {
         "p52": "Super Rare"
       },
@@ -95683,6 +95858,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "Cannot be Normal Summoned/Set. You can Special Summon this card by paying 1000 LP.\nOnce per turn: You can target 1 face-up Synchro Monster you control; this card's Level becomes the same as that monster's Level. Cannot be used as Synchro Material, except for the Synchro Summon of a Dark Synchro Monster.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DarkTunerDarkGoddessWitaka-TFSP-JP-VG-info.png",
       "artwork": "p52-card-13",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -95690,7 +95870,7 @@ window.catalogData = {
     {
       "id": "p52-card-14",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Insect / Dark Tuner / Effect",
       "packs": {
         "p52": "Super Rare"
       },
@@ -95703,6 +95883,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "If your opponent controls a monster and you control no monsters, you can Special Summon this card from your hand. Cannot be used as Synchro Material, except for the Synchro Summon of a Dark Synchro Monster.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 5,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DarkTunerSpiderCocoon-TFSP-JP-VG-info.png",
       "artwork": "p52-card-14",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -95710,7 +95895,7 @@ window.catalogData = {
     {
       "id": "p52-card-15",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Beast / Dark Tuner / Effect",
       "packs": {
         "p52": "Rare"
       },
@@ -95723,6 +95908,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "Cannot be used as Synchro Material, except for the Synchro Summon of a Dark Synchro Monster. If this card is sent to the Graveyard as Synchro Material for a Dark Synchro Monster: Draw 1 card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 2,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DarkTunerDarkApe-TFSP-JP-VG-info.png",
       "artwork": "p52-card-15",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -95730,7 +95920,7 @@ window.catalogData = {
     {
       "id": "p52-card-16",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Machine / Dark Tuner / Effect",
       "packs": {
         "p52": "Super Rare"
       },
@@ -95743,6 +95933,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "If you control no monsters: You can Special Summon this card from your Graveyard. You can only use the effect of \"Dark Tuner Doom Submarine\" once per Duel. Cannot be used as Synchro Material, except for the Synchro Summon of a Dark Synchro Monster.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 9,
+        "atk": 0,
+        "def": 300
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DarkTunerDoomSubmarine-TFSP-JP-VG-info.png",
       "artwork": "p52-card-16",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -95813,7 +96008,7 @@ window.catalogData = {
     {
       "id": "p52-card-20",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WATER · Beast / Effect",
       "packs": {
         "p52": "Common"
       },
@@ -95826,6 +96021,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF4",
       "enText": "If this card is destroyed by battle: Inflict 800 damage to your opponent.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 600,
+        "def": 1800
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:BlizzardLizard-TFSP-JP-VG-info.png",
       "artwork": "p52-card-20",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -96419,7 +96619,7 @@ window.catalogData = {
     {
       "id": "p52-card-43",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p52": "Common"
       },
@@ -96541,7 +96741,7 @@ window.catalogData = {
     {
       "id": "p52-card-50",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p52": "Super Rare"
       },
@@ -96577,7 +96777,7 @@ window.catalogData = {
     {
       "id": "p52-card-52",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p52": "Common"
       },
@@ -102476,7 +102676,7 @@ window.catalogData = {
     {
       "id": "p57-card-14",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "LIGHT · Machine / Effect",
       "packs": {
         "p57": "Super Rare"
       },
@@ -102489,6 +102689,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF2",
       "enText": "If your opponent controls a monster and you control no monsters, you can Special Summon this card from your hand.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 4,
+        "atk": 1300,
+        "def": 2000
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:BESAssaultCore-TFSP-JP-VG-info.png",
       "artwork": "p57-card-14",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -103215,7 +103420,7 @@ window.catalogData = {
     {
       "id": "p57-card-49",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p57": "Rare"
       },
@@ -103573,7 +103778,7 @@ window.catalogData = {
     {
       "id": "p58-card-5",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WIND · Machine / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -103586,6 +103791,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF3",
       "enText": "During damage calculation for your opponent's direct attack: You can discard this card; you take no battle damage from that attack. You can banish this card from your Graveyard; you take no battle damage from 1 direct attack by your opponent.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 1,
+        "atk": 200,
+        "def": 400
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:Kiteroid-TFSP-JP-VG-info.png",
       "artwork": "p58-card-5",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -103752,7 +103962,7 @@ window.catalogData = {
     {
       "id": "p58-card-11",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Warrior / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -103765,6 +103975,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF2",
       "enText": "You can only control 1 face-up \"Scab Scar Knight\". This card cannot be destroyed by battle. If this card is in face-up Defense Position, destroy it. Your opponent's monsters must attack this card, if able. At the end of the Battle Phase: You can take control of 1 opponent's monster that battled this card.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 4,
+        "atk": 0,
+        "def": 0
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:ScabScarKnight-TFSP-JP-VG-info.png",
       "artwork": "p58-card-11",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -103772,7 +103987,7 @@ window.catalogData = {
     {
       "id": "p58-card-12",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Spellcaster / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -103785,6 +104000,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF3",
       "enText": "When this card is destroyed by battle and sent to the Graveyard: You can Special Summon 1 monster from your Deck whose ATK is less than or equal to the battle damage you took from that battle.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 4,
+        "atk": 1400,
+        "def": 400
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DarkArchetype-TFSP-JP-VG-info.png",
       "artwork": "p58-card-12",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -103792,7 +104012,7 @@ window.catalogData = {
     {
       "id": "p58-card-13",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Spellcaster / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -103805,6 +104025,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF3",
       "enText": "When this card is destroyed: Take control of 1 face-up monster your opponent controls until the End Phase.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 3,
+        "atk": 400,
+        "def": 1100
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DarkPsychoEye-TFSP-JP-VG-info.png",
       "artwork": "p58-card-13",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -103812,7 +104037,7 @@ window.catalogData = {
     {
       "id": "p58-card-14",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Machine / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -103825,6 +104050,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF2",
       "enText": "When this card destroys an opponent's monster by battle: You can add 1 Trap Card from your Deck to your hand.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 6,
+        "atk": 2300,
+        "def": 800
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:ToyEmperor-TFSP-JP-VG-info.png",
       "artwork": "p58-card-14",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -103934,7 +104164,7 @@ window.catalogData = {
     {
       "id": "p58-card-18",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Fairy / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -103947,6 +104177,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF1",
       "enText": "This card cannot be destroyed by the effect of \"Flipping the Table\".",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 4,
+        "atk": 1800,
+        "def": 400
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DizzyAngel-TFSP-JP-VG-info.png",
       "artwork": "p58-card-18",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -103954,7 +104189,7 @@ window.catalogData = {
     {
       "id": "p58-card-19",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "EARTH · Beast-Warrior / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -103967,6 +104202,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF1",
       "enText": "If this card attacks a face-down Defense Position Flip monster, negate that monster's effect.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 4,
+        "atk": 1800,
+        "def": 600
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:DizzyTiger-TFSP-JP-VG-info.png",
       "artwork": "p58-card-19",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -103974,7 +104214,7 @@ window.catalogData = {
     {
       "id": "p58-card-20",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "WATER · Aqua / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -103987,6 +104227,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF3",
       "enText": "You can Special Summon this card from your hand by Tributing 2 monsters you control. When Special Summoned this way: You can Special Summon as many \"Frog\" monsters as possible from your Graveyard. While you control another monster, your opponent cannot target this card for attacks.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 5,
+        "atk": 1400,
+        "def": 800
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:AmphibianAngelFroghael-TFSP-JP-VG-info.png",
       "artwork": "p58-card-20",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -104217,7 +104462,7 @@ window.catalogData = {
     {
       "id": "p58-card-28",
       "kind": "Monster",
-      "type": "Fusion Monster",
+      "type": "LIGHT · Machine / Fusion / Effect",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104230,6 +104475,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF3",
       "enText": "\"Satellite Cannon\" × 3\nMust be Fusion Summoned. During each of your End Phases, this card gains 3000 ATK. If this card attacks, it loses all ATK gained from its own effect after damage calculation. If this card attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 8,
+        "atk": 0,
+        "def": 2000
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:SatelliteLaserBalsam-TFSP-JP-VG-info.png",
       "artwork": "p58-card-28",
       "artworkFrameSource": "data/artwork/frames/fusion.png"
@@ -104328,7 +104578,7 @@ window.catalogData = {
     {
       "id": "p58-card-32",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Equip Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104348,7 +104598,7 @@ window.catalogData = {
     {
       "id": "p58-card-33",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Equip Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104368,7 +104618,7 @@ window.catalogData = {
     {
       "id": "p58-card-34",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Field Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104459,7 +104709,7 @@ window.catalogData = {
     {
       "id": "p58-card-38",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104533,7 +104783,7 @@ window.catalogData = {
     {
       "id": "p58-card-41",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Equip Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104553,7 +104803,7 @@ window.catalogData = {
     {
       "id": "p58-card-42",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Field Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104600,7 +104850,7 @@ window.catalogData = {
     {
       "id": "p58-card-44",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104673,7 +104923,7 @@ window.catalogData = {
     {
       "id": "p58-card-47",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104693,7 +104943,7 @@ window.catalogData = {
     {
       "id": "p58-card-48",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Continuous Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104767,7 +105017,7 @@ window.catalogData = {
     {
       "id": "p58-card-51",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104787,7 +105037,7 @@ window.catalogData = {
     {
       "id": "p58-card-52",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Field Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104807,7 +105057,7 @@ window.catalogData = {
     {
       "id": "p58-card-53",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104827,7 +105077,7 @@ window.catalogData = {
     {
       "id": "p58-card-54",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Field Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104874,7 +105124,7 @@ window.catalogData = {
     {
       "id": "p58-card-56",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Continuous Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104894,7 +105144,7 @@ window.catalogData = {
     {
       "id": "p58-card-57",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104944,7 +105194,7 @@ window.catalogData = {
     {
       "id": "p58-card-59",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Continuous Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104964,7 +105214,7 @@ window.catalogData = {
     {
       "id": "p58-card-60",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Normal Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -104984,7 +105234,7 @@ window.catalogData = {
     {
       "id": "p58-card-61",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Equip Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105004,7 +105254,7 @@ window.catalogData = {
     {
       "id": "p58-card-62",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Field Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105024,7 +105274,7 @@ window.catalogData = {
     {
       "id": "p58-card-63",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Continuous Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105044,7 +105294,7 @@ window.catalogData = {
     {
       "id": "p58-card-64",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Continuous Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105090,7 +105340,7 @@ window.catalogData = {
     {
       "id": "p58-card-66",
       "kind": "Spell",
-      "type": "Spell",
+      "type": "Field Spell",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105165,7 +105415,7 @@ window.catalogData = {
     {
       "id": "p58-card-69",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105239,7 +105489,7 @@ window.catalogData = {
     {
       "id": "p58-card-72",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105259,7 +105509,7 @@ window.catalogData = {
     {
       "id": "p58-card-73",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105279,7 +105529,7 @@ window.catalogData = {
     {
       "id": "p58-card-74",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105326,7 +105576,7 @@ window.catalogData = {
     {
       "id": "p58-card-76",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105346,7 +105596,7 @@ window.catalogData = {
     {
       "id": "p58-card-77",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105366,7 +105616,7 @@ window.catalogData = {
     {
       "id": "p58-card-78",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105386,7 +105636,7 @@ window.catalogData = {
     {
       "id": "p58-card-79",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105406,7 +105656,7 @@ window.catalogData = {
     {
       "id": "p58-card-80",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105426,7 +105676,7 @@ window.catalogData = {
     {
       "id": "p58-card-81",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Normal Trap",
       "packs": {
         "p58": "Ultra Rare"
       },
@@ -105622,7 +105872,7 @@ window.catalogData = {
     {
       "id": "p59-card-7",
       "kind": "Monster",
-      "type": "Effect Monster",
+      "type": "DARK · Spellcaster / Effect",
       "packs": {
         "p59": "Ultra Rare"
       },
@@ -105635,6 +105885,11 @@ window.catalogData = {
       "japaneseTextVersion": "TF5",
       "enText": "When this card is Normal or Special Summoned: Destroy all cards in your Spell & Trap Zone.\nWhile you control no other monsters, this card can make 1 extra attack during each Battle Phase for each card in your Spell & Trap Zone.",
       "englishTextTranslated": true,
+      "stats": {
+        "level": 2,
+        "atk": 800,
+        "def": 800
+      },
       "artworkSource": "https://yugipedia.com/wiki/File:JesterQueen-TFSP-JP-VG-info.png",
       "artwork": "p59-card-7",
       "artworkFrameSource": "data/artwork/frames/effect.png"
@@ -106661,7 +106916,7 @@ window.catalogData = {
     {
       "id": "p59-card-51",
       "kind": "Trap",
-      "type": "Trap",
+      "type": "Continuous Trap",
       "packs": {
         "p59": "Ultra Rare"
       },

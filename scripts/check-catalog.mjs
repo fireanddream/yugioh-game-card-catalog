@@ -1,0 +1,148 @@
+import { readFileSync } from "node:fs";
+
+const catalogFile = new URL("../data/catalog.js", import.meta.url);
+const rarityLabels = new Set(["Common", "Rare", "Super Rare", "Ultra Rare"]);
+const rewardNames = new Set(["Specials", "DLC"]);
+const reservedRoutes = new Set(["card", "cards", "pack", "packs"]);
+const isRecord = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
+const hasText = (value) => typeof value === "string" && value.trim().length > 0;
+const isRouteId = (value) => typeof value === "string" && /^[a-z0-9][a-z0-9-]*$/.test(value);
+
+function readCatalog() {
+  const source = readFileSync(catalogFile, "utf8").trim();
+  const assignment = /^window\.catalogData\s*=\s*([\s\S]+);$/.exec(source);
+  if (!assignment) throw new Error("Expected a window.catalogData assignment.");
+  const catalog = JSON.parse(assignment[1]);
+  if (!isRecord(catalog) || !isRecord(catalog.packs) || !Array.isArray(catalog.cards) || !isRecord(catalog.acquisitions)) {
+    throw new Error("Expected packs and acquisitions objects and a cards array.");
+  }
+  return catalog;
+}
+
+function requireText(record, fields, location, errors) {
+  for (const field of fields) {
+    if (!hasText(record[field])) errors.push(`${location}: missing ${field}.`);
+  }
+}
+
+function checkPacks(packs, errors) {
+  const numbers = new Map();
+  for (const [id, pack] of Object.entries(packs)) {
+    const location = `Pack ${id}`;
+    if (!isRouteId(id) || !isRecord(pack)) {
+      errors.push(`${location}: invalid ID or pack data.`);
+      continue;
+    }
+    requireText(pack, ["game", "name", "japanese", "unlock", "unlockJapanese"], location, errors);
+    if (!Number.isInteger(pack.dp) || pack.dp <= 0) {
+      errors.push(`${location}: expected a positive integer DP price.`);
+    }
+    if (Object.hasOwn(pack, "contentsRule") || Object.hasOwn(pack, "contentsRuleJapanese")) {
+      requireText(pack, ["contentsRule", "contentsRuleJapanese"], location, errors);
+    }
+    const number = pack.number ?? id.toUpperCase();
+    if (!hasText(number)) {
+      errors.push(`${location}: invalid displayed pack number.`);
+      continue;
+    }
+    const numberKey = JSON.stringify([pack.game, number.trim().toUpperCase()]);
+    if (numbers.has(numberKey)) {
+      errors.push(`${location}: ${number} is also used by ${numbers.get(numberKey)} in ${pack.game}.`);
+    } else {
+      numbers.set(numberKey, id);
+    }
+  }
+}
+
+function checkCards(cards, packs, errors) {
+  const cardIds = new Set();
+  const routeIds = new Set();
+  for (const [index, card] of cards.entries()) {
+    if (!isRecord(card) || !isRouteId(card.id)) {
+      errors.push(`Card at index ${index}: invalid ID or card data.`);
+      continue;
+    }
+    const location = `Card ${card.id}`;
+    cardIds.add(card.id);
+    if (!hasText(card.name) && !hasText(card.japanese)) {
+      errors.push(`${location}: expected a display name.`);
+    }
+    const legacyIds = card.legacyIds ?? [];
+    if (!Array.isArray(legacyIds)) errors.push(`${location}: legacyIds must be an array.`);
+    const ids = Array.isArray(legacyIds) ? [card.id, ...legacyIds] : [card.id];
+    for (const id of ids) {
+      if (!isRouteId(id)) errors.push(`${location}: invalid legacy ID.`);
+      else if (routeIds.has(id)) errors.push(`${location}: duplicate card route ${id}.`);
+      else routeIds.add(id);
+    }
+    for (const [field, appearances] of [
+      ["packs", card.packs],
+      ["alternateArtPacks", card.alternateArtPacks ?? {}],
+    ]) {
+      if (!isRecord(appearances)) {
+        errors.push(`${location}: ${field} must be an object.`);
+        continue;
+      }
+      for (const [packId, rarity] of Object.entries(appearances)) {
+        if (!Object.hasOwn(packs, packId) || !isRecord(packs[packId])) {
+          errors.push(`${location}: unknown pack ${packId} in ${field}.`);
+          continue;
+        }
+        if (!rarityLabels.has(rarity) && !(rarity === null && hasText(packs[packId].contentsRule))) {
+          errors.push(`${location}: invalid rarity for pack ${packId}.`);
+        }
+      }
+    }
+  }
+  return cardIds;
+}
+
+function checkAcquisitions(acquisitions, cardIds, errors) {
+  for (const [id, category] of Object.entries(acquisitions)) {
+    const location = `Reward list ${id}`;
+    if (!isRouteId(id) || reservedRoutes.has(id) || !isRecord(category)) {
+      errors.push(`${location}: invalid ID or reward list data.`);
+      continue;
+    }
+    requireText(category, ["game", "name", "japanese"], location, errors);
+    if (!rewardNames.has(category.name)) errors.push(`${location}: use the name Specials or DLC.`);
+    if (Object.hasOwn(category, "dp")) errors.push(`${location}: remove the shop price.`);
+    if (!Array.isArray(category.sections) || category.sections.length === 0) {
+      errors.push(`${location}: expected at least one section.`);
+      continue;
+    }
+    for (const [index, section] of category.sections.entries()) {
+      const sectionLocation = `${location}, section ${index + 1}`;
+      if (!isRecord(section) || !Array.isArray(section.entries)) {
+        errors.push(`${sectionLocation}: expected an entries array.`);
+        continue;
+      }
+      requireText(section, ["name", "japanese"], sectionLocation, errors);
+      for (const [position, entry] of section.entries.entries()) {
+        const entryLocation = `${sectionLocation}, card ${position + 1}`;
+        if (!isRecord(entry) || !cardIds.has(entry.cardId)) {
+          errors.push(`${entryLocation}: unknown card ID ${entry?.cardId ?? "(missing)"}.`);
+          continue;
+        }
+        requireText(entry, ["name", "japanese"], entryLocation, errors);
+      }
+    }
+  }
+}
+
+try {
+  const { packs, cards, acquisitions } = readCatalog();
+  const errors = [];
+  checkPacks(packs, errors);
+  const cardIds = checkCards(cards, packs, errors);
+  checkAcquisitions(acquisitions, cardIds, errors);
+  if (errors.length) {
+    console.error(`Catalog check found ${errors.length} issue(s):\n${errors.map((error) => `- ${error}`).join("\n")}`);
+    process.exitCode = 1;
+  } else {
+    console.log(`Catalog check passed: ${Object.keys(packs).length} shop packs, ${cards.length} card records, ${Object.keys(acquisitions).length} reward lists.`);
+  }
+} catch (error) {
+  console.error(`Could not check data/catalog.js: ${error.message}`);
+  process.exitCode = 1;
+}

@@ -486,6 +486,7 @@ window.catalogData = {
       "name": "Miracle of Nature",
       "japanese": "大自然の脅威",
       "game": "nt",
+      "dp": 150,
       "unlock": "Available from the start.",
       "unlockJapanese": "最初から"
     },
@@ -493,6 +494,7 @@ window.catalogData = {
       "name": "Shadows in the Labyrinth",
       "japanese": "迷宮に潜む影",
       "game": "nt",
+      "dp": 150,
       "unlock": "Available from the start.",
       "unlockJapanese": "最初から"
     },
@@ -500,6 +502,7 @@ window.catalogData = {
       "name": "Mechanical Trap Power",
       "japanese": "機械仕掛けの力",
       "game": "nt",
+      "dp": 150,
       "unlock": "Available from the start.",
       "unlockJapanese": "最初から"
     },
@@ -507,6 +510,7 @@ window.catalogData = {
       "name": "Flight to a New World",
       "japanese": "新世界への飛翔",
       "game": "nt",
+      "dp": 150,
       "unlock": "Available from the start.",
       "unlockJapanese": "最初から"
     },
@@ -514,6 +518,7 @@ window.catalogData = {
       "name": "Broken Seal",
       "japanese": "解かれた封印",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 3.",
       "unlockJapanese": "レベル03以上"
     },
@@ -521,6 +526,7 @@ window.catalogData = {
       "name": "Inherited Will",
       "japanese": "受け継がれし意志",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 5.",
       "unlockJapanese": "レベル05以上"
     },
@@ -528,6 +534,7 @@ window.catalogData = {
       "name": "Infinite Illusion",
       "japanese": "無限の幻想",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 7.",
       "unlockJapanese": "レベル07以上"
     },
@@ -535,6 +542,7 @@ window.catalogData = {
       "name": "Cursed Darkness",
       "japanese": "呪いの闇間",
       "game": "nt",
+      "dp": 150,
       "unlock": "Win the Beginner's Cup.",
       "unlockJapanese": "BC大会優勝"
     },
@@ -542,6 +550,7 @@ window.catalogData = {
       "name": "Legendary History",
       "japanese": "伝説の系譜",
       "game": "nt",
+      "dp": 150,
       "unlock": "Win the Beginner's Cup.",
       "unlockJapanese": "BC大会優勝"
     },
@@ -549,6 +558,7 @@ window.catalogData = {
       "name": "Magician's Soul",
       "japanese": "マジシャンズ・ソウル",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 10.",
       "unlockJapanese": "レベル10以上"
     },
@@ -556,6 +566,7 @@ window.catalogData = {
       "name": "Visitor from Beyond",
       "japanese": "闇からの来訪者",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 12.",
       "unlockJapanese": "レベル12以上"
     },
@@ -563,6 +574,7 @@ window.catalogData = {
       "name": "Beautiful Challenger",
       "japanese": "華麗なる挑戦者",
       "game": "nt",
+      "dp": 150,
       "unlock": "Win the Expert Cup.",
       "unlockJapanese": "EC大会優勝"
     },
@@ -570,6 +582,7 @@ window.catalogData = {
       "name": "Wonderous Sorcery",
       "japanese": "奇怪な呪術",
       "game": "nt",
+      "dp": 150,
       "unlock": "Win the Expert Cup.",
       "unlockJapanese": "EC大会優勝"
     },
@@ -577,6 +590,7 @@ window.catalogData = {
       "name": "Tricky Toons",
       "japanese": "トリッキー・トゥーン",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 14.",
       "unlockJapanese": "レベル14以上"
     },
@@ -584,6 +598,7 @@ window.catalogData = {
       "name": "Dragon's Nest",
       "japanese": "ドラゴンの巣",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 16.",
       "unlockJapanese": "レベル16以上"
     },
@@ -591,6 +606,7 @@ window.catalogData = {
       "name": "Royal Relics",
       "japanese": "王家の遺跡",
       "game": "nt",
+      "dp": 150,
       "unlock": "Clear the game.",
       "unlockJapanese": "クリア後"
     },
@@ -598,6 +614,7 @@ window.catalogData = {
       "name": "Chosen Warrior",
       "japanese": "選ばれし戦士",
       "game": "nt",
+      "dp": 150,
       "unlock": "Clear the game.",
       "unlockJapanese": "クリア後"
     },
@@ -605,6 +622,7 @@ window.catalogData = {
       "name": "Devised Tactics",
       "japanese": "仕組まれた戦術",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 18.",
       "unlockJapanese": "レベル18以上"
     },
@@ -612,6 +630,7 @@ window.catalogData = {
       "name": "Roar of Demise",
       "japanese": "終焉の轟き",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 20.",
       "unlockJapanese": "レベル20以上"
     },
@@ -619,6 +638,7 @@ window.catalogData = {
       "name": "The Forever Ones",
       "japanese": "永遠なるもの",
       "game": "nt",
+      "dp": 150,
       "unlock": "Reach Level 22.",
       "unlockJapanese": "レベル22以上"
     },
@@ -108730,6 +108750,8 @@ window.catalogData = {
       "source": "https://w.atwiki.jp/1548908-tf6/pages/19.html",
       "sections": [
         {
+          "name": "Story Awards",
+          "japanese": "クリア特典",
           "entries": [
             {
               "name": "Clear the route for Yusei Fudo",
@@ -109211,7 +109233,7 @@ window.catalogData = {
           ]
         },
         {
-          "name": "Earlier Tag Force links",
+          "name": "Earlier Tag Force Links",
           "japanese": "過去作とのUMD連動",
           "entries": [
             {

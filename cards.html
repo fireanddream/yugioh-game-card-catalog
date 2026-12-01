@@ -189,9 +189,9 @@
     .badge[data-game="tf6"] { background: #deecf4; color: #214862; }
     .badge[data-game="nt"] { background: #f4e8d5; color: #654617; }
     .badge[data-rarity="Rare"] { background: #d69a68; color: #422413; }
-    .badge[data-rarity="Super Rare"] { background: linear-gradient(120deg, #eee0fa, #d9f2f4); color: #4d345f; }
+    .badge[data-rarity="Super Rare"] { background: #d3d8de; color: #303840; }
     .badge[data-rarity="Ultra Rare"] {
-      background: linear-gradient(125deg, #f5d36b, #fff9d5 48%, #ffe89e 59%, #f3d16a);
+      background: #f2db89;
       color: #593a00;
     }
     .back { display: inline-block; margin-bottom: 0.85rem; font-weight: 650; }
@@ -303,7 +303,7 @@
     <section id="game-packs-view" hidden>
       <a class="back" href="#packs">← Back to Games</a>
       <h1 id="game-packs-heading" tabindex="-1"></h1>
-      <p class="intro muted">Browse shop packs, Specials, and DLC.</p>
+      <p id="game-packs-intro" class="intro muted"></p>
       <div class="query">
         <input id="pack-search" type="search" aria-label="Search packs" placeholder="Search in English or Japanese…">
       </div>
@@ -330,6 +330,7 @@
     };
     const catalogGames = [...new Set([...Object.values(packs), ...Object.values(acquisitions)].map(({ game }) => game))];
     const languageLabels = { en: "English", ja: "Japanese" };
+    const englishList = new Intl.ListFormat("en");
     const statLabels = { level: "Level", rank: "Rank", atk: "ATK", def: "DEF" };
     const rarityOrder = ["Common", "Rare", "Super Rare", "Ultra Rare"];
     const cardsPerBatch = 96;
@@ -696,17 +697,23 @@
     }
 
     function renderPacks(game) {
+      const inGame = ([, entry]) => entry.game === game;
+      const gamePacks = Object.entries(packs).filter(inGame);
+      const gameCategories = Object.entries(acquisitions).filter(inGame);
+      const listTypes = gameCategories.map(([, category]) => category.name);
+      if (gamePacks.length) listTypes.unshift("shop packs");
+      $("game-packs-intro").textContent = `Browse ${englishList.format(listTypes)}.`;
       const query = normalize($("pack-search").value);
-      const matchesQuery = ([id, entry]) => entry.game === game &&
+      const matchesQuery = ([id, entry]) =>
         [id, entry.name, entry.japanese].some((name) => name && normalize(name).includes(query));
-      const matches = Object.entries(packs).filter(matchesQuery);
-      const categories = Object.entries(acquisitions).filter(matchesQuery);
+      const matches = gamePacks.filter(matchesQuery);
+      const categories = gameCategories.filter(matchesQuery);
       $("pack-count").textContent = countLabel(matches.length, "pack") +
         (categories.length ? ` · ${countLabel(categories.length, "category", "categories")}` : "");
       const shopTiles = matches.map(([packId]) => packTile(packId));
       const categoryTiles = categories.map(([categoryId, category]) => {
-        const count = category.sections.reduce((total, section) => total + section.entries.length, 0);
-        return collectionTile(category, categoryId, "", `<span class="muted">${countLabel(count, "card")}</span>`);
+        const cardIds = new Set(category.sections.flatMap((section) => section.entries.map((entry) => entry.cardId)));
+        return collectionTile(category, categoryId, "", `<span class="muted">${countLabel(cardIds.size, "card")}</span>`);
       });
       $("pack-results").innerHTML = [...shopTiles, ...categoryTiles].join("") ||
         '<p class="empty">No packs or categories match this search.</p>';
@@ -823,7 +830,7 @@
         : "";
       const cardSection = !ruleSection || cardsInPack.length
         ? `<section class="group">
-            <h2>${ruleSection ? "Additional cards" : countLabel(cardsInPack.length, "card")}</h2>
+            <h2>${ruleSection ? "Cards" : countLabel(cardsInPack.length, "card")}</h2>
             <div class="tiles">${cardsInPack.map(({ card, appearance }) => cardTile(card, packId, undefined, appearance)).join("")}</div>
           </section>`
         : "";

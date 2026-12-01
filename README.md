@@ -2,10 +2,16 @@
 
 An unofficial English–Japanese card and pack catalog for **Yu-Gi-Oh! Nightmare Troubadour**, **Yu-Gi-Oh! GX Spirit Summoner**, and **Yu-Gi-Oh! 5D's Tag Force 6**. It covers **5,311 card entries** and **106 shop packs**, plus Specials and DLC.
 
-## Download and open
+## How to use
 
-1. On GitHub, select **Code → Download ZIP** and extract the full archive.
-2. Open `cards.html` in your browser with the `data/` folder beside it.
+### Online
+
+[Open the online catalog](https://fireanddream.github.io/yugioh-game-card-catalog/cards.html) in your browser.
+
+### Offline
+
+1. Open [GitHub Releases](https://github.com/fireanddream/yugioh-game-card-catalog/releases) and download the offline catalog ZIP (`yu-gi-oh-offline-card-catalog-<version>.zip`) under **Assets**.
+2. Extract the ZIP and open `cards.html` in your browser. Keep the bundled `data/` folder next to it.
 
 Search, pack lists, and card artwork work offline without installation or an API key.
 

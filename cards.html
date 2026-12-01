@@ -907,7 +907,9 @@
     }
 
     function renderRoute() {
-      const route = location.hash.slice(1) || "cards";
+      // Match the Cards links without adding an entry for the default view.
+      if (!location.hash) history.replaceState(history.state, "", "#cards");
+      const route = location.hash.slice(1);
       const navigated = route !== currentRoute;
       const [view, id, source, sourceGame] = route.split("/");
       const card = view === "card" ? cardsById.get(id) : undefined;
@@ -967,6 +969,15 @@
       renderFilterGroups();
       refreshCardFilters();
 
+      $("ban-list-links").addEventListener("click", (event) => {
+        const link = event.target.closest("a");
+        if (!link || event.defaultPrevented || event.button !== 0 ||
+          event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        if (link.hash === location.hash) return;
+        history.replaceState(history.state, "", link.hash);
+        renderRoute();
+      });
       $("card-kind-tabs").addEventListener("click", toggleCardKind);
       $("card-filter-groups").addEventListener("click", toggleCardFilter);
       $("reset-card-filters").addEventListener("click", () => {

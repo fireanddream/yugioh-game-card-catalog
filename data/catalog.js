@@ -479,8 +479,8 @@ window.catalogData = {
       "dp": 500,
       "unlock": "Collect at least 85% of the cards from P01–P58.\nOr Reach Duelist Level 50 or higher.\nOr Complete all 173 challenges.\nOr Raise total trust across all characters to at least 300,000.",
       "unlockJapanese": "ノービスモンスター(P)TF6～プレビアスジェネレーション(P)TF6のカード収集率85%以上で出現\nデュエリストレベル50以上で出現\nチャレンジ達成数173(全て)で出現\n全キャラクターの信頼度の合計300,000以上で出現",
-      "contentsRule": "Cards of Super Rare rarity or higher from packs P01–P58, plus Brionac, Dragon of the Ice Barrier and Trishula, Dragon of the Ice Barrier.",
-      "contentsRuleJapanese": "P01～P58のスーパーレア以上、氷結界の龍 ブリューナク、氷結界の龍 トリシューラ"
+      "contentsRule": "Cards of Super Rare rarity or higher from packs P01–P58.",
+      "contentsRuleJapanese": "P01～P58のスーパーレア以上のカード。"
     },
     "pn01": {
       "name": "Miracle of Nature",
@@ -621,6 +621,240 @@ window.catalogData = {
       "game": "nt",
       "unlock": "Reach Level 22.",
       "unlockJapanese": "レベル22以上"
+    },
+    "ss-p01": {
+      "name": "Legend of the White Dragon",
+      "japanese": "白き龍の伝説",
+      "game": "ss",
+      "number": "P01",
+      "dp": 150,
+      "unlock": "Available from the start.",
+      "unlockJapanese": "最初から購入可能。"
+    },
+    "ss-p02": {
+      "name": "Powerful Seal",
+      "japanese": "強大な封印の力",
+      "game": "ss",
+      "number": "P02",
+      "dp": 150,
+      "unlock": "Available from the start.",
+      "unlockJapanese": "最初から購入可能。"
+    },
+    "ss-p03": {
+      "name": "Established Chaos",
+      "japanese": "定められた混沌",
+      "game": "ss",
+      "number": "P03",
+      "dp": 150,
+      "unlock": "Available from the start.",
+      "unlockJapanese": "最初から購入可能。"
+    },
+    "ss-p04": {
+      "name": "Shadow Magicians",
+      "japanese": "黒き闇の魔導師",
+      "game": "ss",
+      "number": "P04",
+      "dp": 150,
+      "unlock": "Available from the start.",
+      "unlockJapanese": "最初から購入可能。"
+    },
+    "ss-p05": {
+      "name": "Scarlet Firestorm",
+      "japanese": "真紅に燃える業火",
+      "game": "ss",
+      "number": "P05",
+      "dp": 150,
+      "unlock": "Reach level 2.",
+      "unlockJapanese": "レベル2になると出現。"
+    },
+    "ss-p06": {
+      "name": "Summoning Thunder",
+      "japanese": "雷鳴の召喚者",
+      "game": "ss",
+      "number": "P06",
+      "dp": 150,
+      "unlock": "After dueling Blair, on Sundays when the shipping boat visits.",
+      "unlockJapanese": "レイとデュエルした後、定期船が来航する日曜日のみ購入可能。"
+    },
+    "ss-p07": {
+      "name": "Ultimate Power",
+      "japanese": "究極の力",
+      "game": "ss",
+      "number": "P07",
+      "dp": 150,
+      "unlock": "Reach level 4.",
+      "unlockJapanese": "レベル4になると出現。"
+    },
+    "ss-p08": {
+      "name": "Requirements of a Hero",
+      "japanese": "ヒーローの条件",
+      "game": "ss",
+      "number": "P08",
+      "dp": 150,
+      "unlock": "After dueling Alexis.",
+      "unlockJapanese": "明日香とデュエルした後。"
+    },
+    "ss-p09": {
+      "name": "Confusion Envoy",
+      "japanese": "黒き混沌の使者",
+      "game": "ss",
+      "number": "P09",
+      "dp": 150,
+      "unlock": "Reach level 6.",
+      "unlockJapanese": "レベル6になると出現。"
+    },
+    "ss-p10": {
+      "name": "Toon Revenge",
+      "japanese": "トゥーン・リベンジ",
+      "game": "ss",
+      "number": "P10",
+      "dp": 150,
+      "unlock": "Reach level 8.",
+      "unlockJapanese": "レベル8になると出現。"
+    },
+    "ss-p11": {
+      "name": "Machines Unleashed",
+      "japanese": "解き放たれたマシン",
+      "game": "ss",
+      "number": "P11",
+      "dp": 150,
+      "unlock": "Reach level 10.",
+      "unlockJapanese": "レベル10になると出現。"
+    },
+    "ss-p12": {
+      "name": "Reboot Electronics",
+      "japanese": "電脳再起動",
+      "game": "ss",
+      "number": "P12",
+      "dp": 150,
+      "unlock": "After dueling North Academy's representative.",
+      "unlockJapanese": "ノース校の代表とデュエルした後。"
+    },
+    "ss-p13": {
+      "name": "Eternal Mentor",
+      "japanese": "悠久なる師弟",
+      "game": "ss",
+      "number": "P13",
+      "dp": 150,
+      "unlock": "Reach level 12.",
+      "unlockJapanese": "レベル12になると出現。"
+    },
+    "ss-p14": {
+      "name": "Thirst for Victory",
+      "japanese": "勝利への渇望",
+      "game": "ss",
+      "number": "P14",
+      "dp": 150,
+      "unlock": "After dueling North Academy's representative, on Saturdays when the submarine visits.",
+      "unlockJapanese": "ノース校の代表とデュエルした後、潜水艇が来航する土曜日のみ購入可能。"
+    },
+    "ss-p15": {
+      "name": "Ominous Fiends",
+      "japanese": "禍々しき魔物",
+      "game": "ss",
+      "number": "P15",
+      "dp": 150,
+      "unlock": "Reach level 14.",
+      "unlockJapanese": "レベル14になると出現。"
+    },
+    "ss-p16": {
+      "name": "War Against Dragons",
+      "japanese": "巨竜との戦",
+      "game": "ss",
+      "number": "P16",
+      "dp": 150,
+      "unlock": "After dueling Jinzo, on Sundays when the shipping boat visits.",
+      "unlockJapanese": "人造人間－サイコ・ショッカーとデュエルした後、定期船が来航する日曜日のみ購入可能。"
+    },
+    "ss-p17": {
+      "name": "Gravekeeper's Destiny",
+      "japanese": "墓守の宿命",
+      "game": "ss",
+      "number": "P17",
+      "dp": 150,
+      "unlock": "After dueling North Academy's representative, on Saturdays when the submarine visits.",
+      "unlockJapanese": "ノース校の代表とデュエルした後、潜水艇が来航する土曜日のみ購入可能。"
+    },
+    "ss-p18": {
+      "name": "Union Strength",
+      "japanese": "結束した力",
+      "game": "ss",
+      "number": "P18",
+      "dp": 150,
+      "unlock": "Reach level 16.",
+      "unlockJapanese": "レベル16になると出現。"
+    },
+    "ss-p19": {
+      "name": "Sword and Sorcery Combo",
+      "japanese": "魔術と剣術の競演",
+      "game": "ss",
+      "number": "P19",
+      "dp": 150,
+      "unlock": "Talk to Syrus at the beach after the second year begins.",
+      "unlockJapanese": "2年目に入った後、海岸で翔と会話すると出現。"
+    },
+    "ss-p20": {
+      "name": "Messenger from the Sky",
+      "japanese": "天からの使者",
+      "game": "ss",
+      "number": "P20",
+      "dp": 150,
+      "unlock": "Reach level 18.",
+      "unlockJapanese": "レベル18になると出現。"
+    },
+    "ss-p21": {
+      "name": "Temple of the King",
+      "japanese": "王者の住まう神殿",
+      "game": "ss",
+      "number": "P21",
+      "dp": 150,
+      "unlock": "After finishing the story.",
+      "unlockJapanese": "ストーリークリア後に出現。"
+    },
+    "ss-p22": {
+      "name": "Destroyer from Light",
+      "japanese": "光より生まれる破壊者",
+      "game": "ss",
+      "number": "P22",
+      "dp": 150,
+      "unlock": "Reach level 20.",
+      "unlockJapanese": "レベル20になると出現。"
+    },
+    "ss-p23": {
+      "name": "Wrath of Evil",
+      "japanese": "大邪神の怒り",
+      "game": "ss",
+      "number": "P23",
+      "dp": 150,
+      "unlock": "Reach level 22.",
+      "unlockJapanese": "レベル22になると出現。"
+    },
+    "ss-p24": {
+      "name": "Destruction and Rebirth",
+      "japanese": "破壊と再生の導き",
+      "game": "ss",
+      "number": "P24",
+      "dp": 150,
+      "unlock": "Reach level 24.",
+      "unlockJapanese": "レベル24になると出現。"
+    },
+    "ss-p25": {
+      "name": "Light into Darkness",
+      "japanese": "闇を打ち砕く光",
+      "game": "ss",
+      "number": "P25",
+      "dp": 150,
+      "unlock": "Reach level 26.",
+      "unlockJapanese": "レベル26になると出現。"
+    },
+    "ss-p26": {
+      "name": "Deep Shadows",
+      "japanese": "深遠なる闇",
+      "game": "ss",
+      "number": "P26",
+      "dp": 150,
+      "unlock": "Reach level 28.",
+      "unlockJapanese": "レベル28になると出現。"
     }
   },
   "cards": [
@@ -637,7 +871,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "The Little Swordsman of Aile",
@@ -659,7 +894,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [
         "Amazon Archer"
@@ -787,7 +1023,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p01": "Super Rare"
+        "p01": "Super Rare",
+        "ss-p15": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Amazoness Swords Woman",
@@ -829,7 +1066,8 @@ window.catalogData = {
         "def": 300
       },
       "packs": {
-        "p01": "Rare"
+        "p01": "Rare",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Amazoness Paladin",
@@ -871,7 +1109,8 @@ window.catalogData = {
         "def": 1500
       },
       "packs": {
-        "p01": "Common"
+        "p01": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Amazoness Tiger",
@@ -934,7 +1173,8 @@ window.catalogData = {
         "def": 1500
       },
       "packs": {
-        "p01": "Common"
+        "p01": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Weather Report",
@@ -998,7 +1238,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn01": "Ultra Rare"
+        "pn01": "Ultra Rare",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Perfectly Ultimate Great Moth",
@@ -1020,7 +1261,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Ultra Rare",
-        "pn11": "Super Rare"
+        "pn11": "Super Rare",
+        "ss-p03": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Sangan",
@@ -1042,7 +1284,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn01": "Super Rare"
+        "pn01": "Super Rare",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Great Moth",
@@ -1085,7 +1328,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Cyber Raider",
@@ -1107,7 +1351,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Super Rare",
-        "pn03": "Rare"
+        "pn03": "Rare",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "Thunder Dragon",
@@ -1129,7 +1374,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn08": "Super Rare"
+        "pn08": "Super Rare",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Panther Warrior",
@@ -1151,7 +1397,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Rare",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "The Wicked Worm Beast",
@@ -1194,7 +1441,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn01": "Ultra Rare"
+        "pn01": "Ultra Rare",
+        "ss-p03": "Rare"
       },
       "guideNames": [
         "Cacoon of Evolution"
@@ -1218,7 +1466,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Jinzo #7",
@@ -1535,7 +1784,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn16": "Super Rare"
+        "pn16": "Super Rare",
+        "ss-p16": "Ultra Rare"
       },
       "guideNames": [
         "Mystical Beast Serket"
@@ -1601,7 +1851,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Dark Artist",
@@ -1622,7 +1873,8 @@ window.catalogData = {
         "def": 300
       },
       "packs": {
-        "p01": "Common"
+        "p01": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Steel Scorpion",
@@ -1643,7 +1895,8 @@ window.catalogData = {
         "def": 900
       },
       "packs": {
-        "p01": "Rare"
+        "p01": "Rare",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Greenkappa",
@@ -1665,7 +1918,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Rare",
-        "pn01": "Rare"
+        "pn01": "Rare",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Trap Master",
@@ -1687,7 +1941,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Lava Battleguard",
@@ -1709,7 +1964,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [
         "Swamp Battle Guard"
@@ -1775,7 +2031,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Rare",
-        "pn04": "Rare"
+        "pn04": "Rare",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Muka Muka",
@@ -1797,7 +2054,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Ultra Rare",
-        "pn09": "Super Rare"
+        "pn09": "Super Rare",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Morphing Jar",
@@ -1819,7 +2077,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn03": "Ultra Rare"
+        "pn03": "Ultra Rare",
+        "ss-p07": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Metalzoa",
@@ -1862,7 +2121,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Super Rare",
-        "pn04": "Super Rare"
+        "pn04": "Super Rare",
+        "ss-p05": "Super Rare"
       },
       "guideNames": [],
       "name": "Mask of Darkness",
@@ -1926,7 +2186,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Larvae Moth",
@@ -2074,7 +2335,8 @@ window.catalogData = {
       },
       "packs": {
         "p01": "Common",
-        "pn03": "Ultra Rare"
+        "pn03": "Ultra Rare",
+        "ss-p05": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Red-Eyes Black Metal Dragon",
@@ -2175,7 +2437,8 @@ window.catalogData = {
       "jaText": "①：装備モンスターの攻撃力は７００アップする。②：このカードがフィールドから墓地へ送られた時、５００LPを払って発動できる。このカードをデッキの一番上に戻す。",
       "packs": {
         "p02": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Malevolent Nuzzler",
@@ -2207,7 +2470,8 @@ window.catalogData = {
       "enText": "Target 1 \"Amazoness\" monster you control and 1 face-up monster your opponent controls; switch the original ATK of those targets until the end of this turn.",
       "jaText": "ターン終了時まで、自分フィールド上の「アマゾネス」という名のついた表側表示モンスター１体と、相手フィールド上表側表示モンスター１体の元々の攻撃力を入れ替える。",
       "packs": {
-        "p02": "Common"
+        "p02": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Amazoness Spellcaster",
@@ -2256,7 +2520,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するモンスター１体をリリースして発動する。相手はモンスター１体をリリースしなければならない。",
       "packs": {
         "p02": "Super Rare",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Share the Pain",
@@ -2273,7 +2538,8 @@ window.catalogData = {
       "jaText": "モンスターに装備された装備カード１枚を、別の正しい対象となるモンスター１体に移し替える。",
       "packs": {
         "p02": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Tailor of the Fickle",
@@ -2290,7 +2556,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する魚族・海竜族・雷族・水族モンスターの攻撃力・守備力は２００ポイントアップする。フィールド上に表側表示で存在する機械族・炎族モンスターの攻撃力・守備力は２００ポイントダウンする。",
       "packs": {
         "p02": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Umi",
@@ -2307,7 +2574,8 @@ window.catalogData = {
       "jaText": "このカードの装備モンスターは攻撃をする事ができない。その装備モンスターのコントローラーの２回目のエンドフェイズ時、その装備モンスターを破壊する。また、この効果で装備モンスターを破壊した場合、このカードを持ち主の手札に戻す。",
       "packs": {
         "p02": "Rare",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Ekibyo Drakmord",
@@ -2324,7 +2592,8 @@ window.catalogData = {
       "jaText": "自分の手札から、モンスターカード１枚とモンスター以外のカード２枚を選択し、相手はその中からランダムに１枚を選択する。相手が選択したカードがモンスターだった場合、そのモンスターを自分フィールド上に特殊召喚し、残りのカードは墓地へ送る。違った場合、選択した３枚を墓地へ送る。",
       "packs": {
         "p02": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Chosen One",
@@ -2341,7 +2610,8 @@ window.catalogData = {
       "jaText": "①：デッキからモンスター１体を墓地へ送る。",
       "packs": {
         "p02": "Ultra Rare",
-        "pn11": "Rare"
+        "pn11": "Rare",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Foolish Burial",
@@ -2358,7 +2628,8 @@ window.catalogData = {
       "jaText": "①：１０００LP払って発動できる。相手フィールドにセットされたカードを全て確認する。",
       "packs": {
         "p02": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Seal of the Ancients",
@@ -2375,7 +2646,8 @@ window.catalogData = {
       "jaText": "装備モンスターの攻撃力は１０００ポイントアップし、守備力は１０００ポイントダウンする。このカードのコントローラーは自分のスタンバイフェイズ毎に１０００ライフポイントを払う。または、１０００ライフポイント払わずにこのカードを破壊する。",
       "packs": {
         "p02": "Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Mask of Brutality",
@@ -2392,7 +2664,8 @@ window.catalogData = {
       "jaText": "相手フィールド上に表側攻撃表示で存在するモンスター１体を選択して表側守備表示にする。",
       "packs": {
         "p02": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Block Attack",
@@ -2409,7 +2682,8 @@ window.catalogData = {
       "jaText": "全ての恐竜・アンデット・岩石族モンスターの攻撃力と守備力は、２００ポイントアップする。",
       "packs": {
         "p02": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Wasteland",
@@ -2426,7 +2700,8 @@ window.catalogData = {
       "jaText": "相手のデッキのカードを、上から５枚まで見ることができる。その後カードを元通りにする。",
       "packs": {
         "p02": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Ancient Telescope",
@@ -2443,7 +2718,8 @@ window.catalogData = {
       "jaText": "①：自分は６００LP回復する。",
       "packs": {
         "p02": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Goblin's Secret Remedy",
@@ -2460,7 +2736,8 @@ window.catalogData = {
       "jaText": "機械族以外のモンスターのみ装備可能。装備モンスターの攻撃力は自分のスタンバイフェイズ毎に３００ポイントダウンする。",
       "packs": {
         "p02": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Germ Infection",
@@ -2477,7 +2754,8 @@ window.catalogData = {
       "jaText": "手札を５枚捨てて発動する。フィールド上に存在するカードを全て破壊する。",
       "packs": {
         "p02": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Final Destiny",
@@ -2494,7 +2772,8 @@ window.catalogData = {
       "jaText": "①：次の相手ターン、相手はモンスターの表示形式を変更できない。",
       "packs": {
         "p02": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Mesmeric Control",
@@ -2511,7 +2790,8 @@ window.catalogData = {
       "jaText": "①：フィールドの守備表示モンスター１体を対象として発動できる。その守備表示モンスターを破壊する。",
       "packs": {
         "p02": "Super Rare",
-        "pn17": "Rare"
+        "pn17": "Rare",
+        "ss-p14": "Super Rare"
       },
       "guideNames": [],
       "name": "Shield Crush",
@@ -2528,7 +2808,8 @@ window.catalogData = {
       "jaText": "①：手札を１枚捨て、フィールドのモンスター１体を対象として発動できる。そのモンスターを破壊する。",
       "packs": {
         "p02": "Super Rare",
-        "pn05": "Rare"
+        "pn05": "Rare",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Tribute to the Doomed",
@@ -2545,7 +2826,8 @@ window.catalogData = {
       "jaText": "機械族以外のモンスターのみ装備可能。装備モンスターは攻撃宣言をする事ができない。",
       "packs": {
         "p02": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Paralyzing Potion",
@@ -2562,7 +2844,8 @@ window.catalogData = {
       "jaText": "フィールド上の全てのモンスターの表示形式を入れ替える。発動ターン、モンスターの表示形式は変更できない。このカードはスタンバイフェイズにしか発動できない。",
       "packs": {
         "p02": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Curse of Fiend",
@@ -2579,7 +2862,8 @@ window.catalogData = {
       "jaText": "装備モンスターの攻撃力・守備力は５００ポイントアップする。このカードが墓地へ送られた時、このカードをデッキの一番上に戻す。",
       "packs": {
         "p02": "Rare",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Sword of Deep-Seated",
@@ -2596,7 +2880,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドの守備表示モンスター１体を対象として発動できる。その相手モンスターを表側攻撃表示にする。",
       "packs": {
         "p02": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Stop Defense",
@@ -2613,7 +2898,8 @@ window.catalogData = {
       "jaText": "装備カードを装備したモンスターを全て破壊する。",
       "packs": {
         "p02": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Eternal Rest",
@@ -2630,7 +2916,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するモンスターにのみ装備可能。装備モンスターの攻撃力・守備力は５００ポイントダウンする。相手はこのカードの装備モンスターしか攻撃する事ができない。",
       "packs": {
         "p02": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Ring of Magnetism",
@@ -2711,7 +2998,8 @@ window.catalogData = {
       "jaText": "このカードを発動するターン、自分はこのカードの効果以外ではモンスターを召喚・反転召喚・特殊召喚できない。\n①：自分フィールドに「羊トークン」（獣族・地・星１・攻／守０）４体を守備表示で特殊召喚する。このトークンはA召喚のためにはリリースできない。",
       "packs": {
         "p02": "Ultra Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p22": "Super Rare"
       },
       "guideNames": [],
       "name": "Scapegoat",
@@ -2728,7 +3016,8 @@ window.catalogData = {
       "jaText": "全ての戦士・獣戦士族モンスターの攻撃力と守備力は、２００ポイントアップする。",
       "packs": {
         "p02": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Sogen",
@@ -2761,7 +3050,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するモンスター１体の守備力はエンドフェイズ時まで７００ポイントアップする。",
       "packs": {
         "p02": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "The Reliable Guardian",
@@ -2794,7 +3084,8 @@ window.catalogData = {
       "jaText": "①：サイコロを１回振る。自分フィールドのモンスターの攻撃力・守備力は、ターン終了時まで出た目の数×１００アップする。",
       "packs": {
         "p02": "Rare",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p01": "Super Rare"
       },
       "guideNames": [],
       "name": "Graceful Dice",
@@ -2811,7 +3102,8 @@ window.catalogData = {
       "jaText": "装備モンスターの攻撃力は７００ポイントアップする。また、自分のスタンバイフェイズ毎に、装備モンスターの攻撃力は２００ポイントダウンする。",
       "packs": {
         "p02": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Stim-Pack",
@@ -2844,7 +3136,8 @@ window.catalogData = {
       "jaText": "相手の墓地から１枚または２枚のモンスターカードを選択する。選択したカードをゲームから除外する。",
       "packs": {
         "p02": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Gravedigger Ghoul",
@@ -2861,7 +3154,8 @@ window.catalogData = {
       "jaText": "①：フィールドの攻撃表示モンスターの内、攻撃力が一番高いモンスター１体を破壊する。",
       "packs": {
         "p02": "Rare",
-        "pn19": "Rare"
+        "pn19": "Rare",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Hammer Shot",
@@ -2878,7 +3172,8 @@ window.catalogData = {
       "jaText": "装備したモンスターの守備力は８００ポイントアップする。このカードがフィールドから墓地に送られた時、５００ライフポイント払えばデッキの一番上に戻る。",
       "packs": {
         "p02": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Horn of Light",
@@ -2895,7 +3190,8 @@ window.catalogData = {
       "jaText": "相手ライフに２００ポイントダメージを与える。",
       "packs": {
         "p02": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Sparks",
@@ -2912,7 +3208,8 @@ window.catalogData = {
       "jaText": "①：相手に５００ダメージを与える。",
       "packs": {
         "p02": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Hinotama",
@@ -2929,7 +3226,8 @@ window.catalogData = {
       "jaText": "①：装備モンスターの攻撃力は５００アップする。②：このカードがフィールドから墓地へ送られた場合に発動する。相手に５００ダメージを与える。",
       "packs": {
         "p02": "Rare",
-        "pn07": "Rare"
+        "pn07": "Rare",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Black Pendant",
@@ -2963,7 +3261,8 @@ window.catalogData = {
       "jaText": "①：自分は４００LP回復する。",
       "packs": {
         "p02": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Blue Medicine",
@@ -2980,7 +3279,8 @@ window.catalogData = {
       "jaText": "フィールド上にセットされた魔法・罠カード１枚を選択して破壊し、ゲームから除外する。それが罠カードだった場合、お互いのデッキを確認し、同名カードを全てゲームから除外する。",
       "packs": {
         "p02": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p06": "Super Rare"
       },
       "guideNames": [],
       "name": "Nobleman of Extermination",
@@ -3013,7 +3313,8 @@ window.catalogData = {
       "jaText": "①：フィールドの表側表示の魔法カード１枚またはフィールドにセットされた魔法・罠カード１枚を対象として発動できる。その魔法カードを破壊する（そのカードがフィールドにセットされている場合、めくって確認する）。",
       "packs": {
         "p02": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "De-Spell",
@@ -3030,7 +3331,8 @@ window.catalogData = {
       "jaText": "このカードの発動時にフィールド上に表側表示で存在する全てのモンスターの元々の攻撃力と元々の守備力を、エンドフェイズ時まで入れ替える。",
       "packs": {
         "p02": "Rare",
-        "pn01": "Rare"
+        "pn01": "Rare",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Shield & Sword",
@@ -3047,7 +3349,8 @@ window.catalogData = {
       "jaText": "相手の手札を１枚指定して、見ることができる。",
       "packs": {
         "p02": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [
         "The Inexperianced Spy"
@@ -3066,7 +3369,8 @@ window.catalogData = {
       "jaText": "全ての昆虫・獣・植物・獣戦士族モンスターの攻撃力と守備力は、２００ポイントアップする。",
       "packs": {
         "p02": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Forest",
@@ -3083,7 +3387,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドのモンスター１体をリリースして発動できる。通常召喚可能なモンスターが出るまで自分のデッキの上からカードをめくり、そのモンスターを特殊召喚する。残りのめくったカードは全て墓地へ送る。",
       "packs": {
         "p02": "Ultra Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "Monster Gate",
@@ -3100,7 +3405,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するドラゴン族・鳥獣族・雷族モンスターの攻撃力・守備力は２００ポイントアップする。",
       "packs": {
         "p02": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Mountain",
@@ -3117,7 +3423,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する悪魔族・魔法使い族モンスターの攻撃力・守備力は２００ポイントアップする。フィールド上に表側表示で存在する天使族モンスターの攻撃力・守備力は２００ポイントダウンする。",
       "packs": {
         "p02": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Yami",
@@ -3134,7 +3441,8 @@ window.catalogData = {
       "jaText": "手札を２枚捨てる。表側表示のモンスター１体を選択し、表示形式はそのままで裏側表示にする。",
       "packs": {
         "p02": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Darkness Approaches",
@@ -3151,7 +3459,8 @@ window.catalogData = {
       "jaText": "相手フィールド上に裏側表示で存在するモンスターを全て表側表示にする。",
       "packs": {
         "p02": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Dark-Piercing Light",
@@ -3184,7 +3493,8 @@ window.catalogData = {
       "jaText": "自分の手札から３枚までのモンスターカードを墓地へ捨てる。",
       "packs": {
         "p02": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "The Cheerful Coffin",
@@ -3217,7 +3527,8 @@ window.catalogData = {
       "jaText": "相手ライフに３００ポイントダメージを与える。",
       "packs": {
         "p02": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Raimei",
@@ -3234,7 +3545,8 @@ window.catalogData = {
       "jaText": "自分の手札を全てデッキに加えてシャッフルする。その後、デッキに加えた枚数分のカードをドローする。",
       "packs": {
         "p02": "Rare",
-        "pn14": "Rare"
+        "pn14": "Rare",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Reload",
@@ -3251,7 +3563,8 @@ window.catalogData = {
       "jaText": "自分は５００ライフポイント回復する。",
       "packs": {
         "p02": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [
         "Red Meicine"
@@ -3270,7 +3583,8 @@ window.catalogData = {
       "jaText": "表側表示でフィールド上に存在する罠カードを１枚選択して破壊する。",
       "packs": {
         "p02": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Remove Trap",
@@ -3287,7 +3601,8 @@ window.catalogData = {
       "jaText": "①：サイコロを１回振る。相手フィールドのモンスターの攻撃力・守備力は、ターン終了時まで出た目の数×１００ダウンする。",
       "packs": {
         "p03": "Rare",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Skull Dice",
@@ -3335,7 +3650,8 @@ window.catalogData = {
       "enText": "When an opponent's monster declares an attack, while you control an \"Amazoness\" monster: Change all monsters your opponent currently controls to face-up Attack Position (Flip effects are not activated), they lose 500 ATK, also they must attack this turn, if able.",
       "jaText": "相手の攻撃宣言時に、自分フィールド上に「アマゾネス」という名のついたモンスターが存在する場合のみ発動する事ができる。相手フィールド上の全てのモンスターは表側攻撃表示になり（リバース効果は発動しない）、攻撃力は５００ポイントダウンする。相手は全てのモンスターで攻撃しなければならない。",
       "packs": {
-        "p03": "Common"
+        "p03": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [],
       "name": "Amazoness Archers",
@@ -3352,7 +3668,8 @@ window.catalogData = {
       "jaText": "発動ターンのエンドフェイズ時まで、攻撃力・守備力のアップ・ダウンの効果は逆になる。",
       "packs": {
         "p03": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Reverse Trap",
@@ -3369,7 +3686,8 @@ window.catalogData = {
       "jaText": "①：アドバンス召喚された相手モンスターの攻撃宣言時に発動できる。相手フィールドの表側攻撃表示モンスターを全て破壊し、相手に１０００ダメージを与える。",
       "packs": {
         "p03": "Rare",
-        "pn14": "Rare"
+        "pn14": "Rare",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Blast Held by a Tribute",
@@ -3386,7 +3704,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドの全ての表側表示モンスターの表示形式を変更する。",
       "packs": {
         "p03": "Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Windstorm of Etaqua",
@@ -3403,7 +3722,8 @@ window.catalogData = {
       "jaText": "発動時に１種類の種族を宣言する。その種族のモンスターは攻撃宣言ができない。自分のスタンバイフェイズ毎にモンスター１体を生け贄に捧げなければこのカードを破壊する。",
       "packs": {
         "p03": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "The Regulation of Tribe",
@@ -3420,7 +3740,8 @@ window.catalogData = {
       "jaText": "①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの攻撃力はターン終了時まで５００アップする。",
       "packs": {
         "p03": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Reinforcements",
@@ -3437,7 +3758,8 @@ window.catalogData = {
       "jaText": "相手のコントロールするカードの効果によって、自分のモンスターがフィールドから手札に戻された時に発動する事ができる。フィールド上の全モンスターを持ち主の手札に戻す。その後、お互いに戻された数のモンスターを裏側守備表示で手札から特殊召喚する。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Major Riot",
@@ -3454,7 +3776,8 @@ window.catalogData = {
       "jaText": "①：相手が攻撃力１０００以上のモンスターを召喚・反転召喚した時、そのモンスター１体を対象として発動できる。その攻撃力１０００以上のモンスターを破壊する。",
       "packs": {
         "p03": "Ultra Rare",
-        "pn02": "Rare"
+        "pn02": "Rare",
+        "ss-p03": "Super Rare"
       },
       "guideNames": [],
       "name": "Trap Hole",
@@ -3471,7 +3794,8 @@ window.catalogData = {
       "jaText": "装備カードがモンスターに装備された時に発動する事ができる。ターン終了時までフィールド上の全ての装備カードの効果を無効にする。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Armored Glass",
@@ -3488,7 +3812,8 @@ window.catalogData = {
       "jaText": "相手の手札が６枚以上、自分の手札が２枚以下の場合に発動する事ができる。コイントスを１回行い裏表を当てる。当たった場合、自分の手札が５枚になるようにデッキからカードをドローする。ハズレの場合、次の自分のターンをスキップする。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Gamble",
@@ -3504,7 +3829,8 @@ window.catalogData = {
       "enText": "When a card is activated that targets an \"Amazoness\" monster on the field: Return that targeted monster to the hand, and if you do, Special Summon 1 other monster from your hand.",
       "jaText": "フィールド上の「アマゾネス」という名のついたモンスターを対象にしたカードが発動した時に発動する事ができる。対象になったモンスターカードを手札に戻し、別のモンスター１体を手札から特殊召喚する。",
       "packs": {
-        "p03": "Rare"
+        "p03": "Rare",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Dramatic Rescue",
@@ -3521,7 +3847,8 @@ window.catalogData = {
       "jaText": "自分が手札を捨てた時に発動する事ができる。その後自分が手札を捨てる度に、相手は同じ枚数分手札を選択して捨てる。",
       "packs": {
         "p03": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Forced Requisition",
@@ -3554,7 +3881,8 @@ window.catalogData = {
       "jaText": "永続罠カードが発動された時に発動する事ができる。ターン終了時までフィールド上の全ての永続罠カードの効果を無効にする。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Metal Detector",
@@ -3571,7 +3899,8 @@ window.catalogData = {
       "jaText": "エンドフェイズ終了時まで、フィールド上に存在する守備表示モンスターの効果は無効化される。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Gorgon's Eye",
@@ -3604,7 +3933,8 @@ window.catalogData = {
       "jaText": "①：自分か相手がモンスターを召喚・反転召喚・特殊召喚する際に、自分フィールドのモンスター１体をリリースして発動できる。それを無効にし、そのモンスターを破壊する。",
       "packs": {
         "p03": "Rare",
-        "pn06": "Rare"
+        "pn06": "Rare",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Horn of Heaven",
@@ -3621,7 +3951,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するモンスター１体を選択して発動する。選択したモンスターの守備力はエンドフェイズ時まで５００ポイントアップする。",
       "packs": {
         "p03": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Castle Walls",
@@ -3686,7 +4017,8 @@ window.catalogData = {
       "jaText": "お互いのプレイヤーは、それぞれ自分のターンには手札を全て公開し続けなければならない。",
       "packs": {
         "p03": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Respect Play",
@@ -3719,7 +4051,8 @@ window.catalogData = {
       "jaText": "フィールドカードが発動された時に発動する事ができる。ターン終了時までフィールドカードの効果を無効にする。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "World Suppression",
@@ -3736,7 +4069,8 @@ window.catalogData = {
       "jaText": "相手フィールド上に表側攻撃表示で存在するモンスターの表示形式が表側守備表示に変更された時に発動できる。相手フィールド上に守備表示で存在するモンスターを全て破壊する。",
       "packs": {
         "p03": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Tragedy",
@@ -3753,7 +4087,8 @@ window.catalogData = {
       "jaText": "①：攻撃力２０００以下のモンスターが召喚・反転召喚・特殊召喚された時、その表側表示モンスター１体を対象として発動できる。その表側表示モンスターのコントローラーの手札・デッキから対象のモンスターの同名カードを全て破壊する。",
       "packs": {
         "p03": "Super Rare",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Chain Destruction",
@@ -3770,7 +4105,8 @@ window.catalogData = {
       "jaText": "５００ライフポイントを払う事で、モンスター１体を通常召喚する。この効果は自分のメインフェイズ時及び相手のバトルフェイズ時にのみ発動できる。",
       "packs": {
         "p03": "Ultra Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p02": "Super Rare"
       },
       "guideNames": [],
       "name": "Ultimate Offering",
@@ -3787,7 +4123,8 @@ window.catalogData = {
       "jaText": "種族を１つ宣言して発動する。このカードがフィールド上に存在する限り、フィールド上に表側表示で存在する全てのモンスターは宣言した種族になる。",
       "packs": {
         "p03": "Super Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [
         "ＤＮＡ改造手術"
@@ -3822,7 +4159,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、レベル２以下のモンスターは反転召喚に成功した時に破壊される。この時、そのモンスターはフィールドで発動する効果を発動できない。",
       "packs": {
         "p03": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Goblin Fan",
@@ -3839,7 +4177,8 @@ window.catalogData = {
       "jaText": "フィールド上のモンスター１体を対象に発動した相手の魔法を、別の正しい対象に移し替える。",
       "packs": {
         "p03": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Fairy's Hand Mirror",
@@ -3856,7 +4195,8 @@ window.catalogData = {
       "jaText": "①：罠カードが発動した時、１０００LPを払って発動できる。その発動を無効にし破壊する。",
       "packs": {
         "p03": "Rare",
-        "pn08": "Ultra Rare"
+        "pn08": "Ultra Rare",
+        "ss-p03": "Super Rare"
       },
       "guideNames": [],
       "name": "Seven Tools of the Bandit",
@@ -3873,7 +4213,8 @@ window.catalogData = {
       "jaText": "①：自分または相手のモンスター１体が戦闘で破壊され墓地へ送られた時に発動できる。そのモンスターが破壊された時のコントローラーのフィールドに同じ表示形式でそのモンスターを特殊召喚する。",
       "packs": {
         "p03": "Ultra Rare",
-        "pn03": "Rare"
+        "pn03": "Rare",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Time Machine",
@@ -3890,7 +4231,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するモンスター１体を選択して発動する。選択したモンスターの守備力はエンドフェイズ時まで５００ポイントダウンする。",
       "packs": {
         "p03": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Snake Fang",
@@ -3907,7 +4249,8 @@ window.catalogData = {
       "jaText": "相手のカードの効果によって自分フィールド上の魔法カードが破壊され墓地へ送られた時に発動できる。フィールド上の魔法・罠カード１枚を選択して破壊する。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Gust",
@@ -3940,7 +4283,8 @@ window.catalogData = {
       "jaText": "相手が守備力５００以下のモンスターを召喚・反転召喚した時に発動する事ができる。そのモンスター１体を破壊する。",
       "packs": {
         "p03": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "House of Adhesive Tape",
@@ -3957,7 +4301,8 @@ window.catalogData = {
       "jaText": "相手の墓地にある魔法カード１枚を選択し、ターン終了時まで自分の手札として使用する事ができる。その魔法カードを使用した場合、２０００ポイントのダメージを受ける。",
       "packs": {
         "p03": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Graverobber",
@@ -3974,7 +4319,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するモンスター２体と相手フィールド上に存在するモンスター１体を選択して破壊する。",
       "packs": {
         "p03": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Two-Pronged Attack",
@@ -3991,7 +4337,8 @@ window.catalogData = {
       "jaText": "①：相手の手札をランダムに１枚選んで裏側表示で除外する。このカードの発動後、相手ターンで数えて４ターン目の相手スタンバイフェイズに、そのカードを相手の手札に戻す。",
       "packs": {
         "p03": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Lightforce Sword",
@@ -4007,7 +4354,8 @@ window.catalogData = {
       "enText": "Activate this card by targeting 1 face-up monster on the field. During each of your Standby Phases: It loses 500 ATK. When that target is destroyed, destroy this card.",
       "jaText": "フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、対象のモンスターの攻撃力は自分スタンバイフェイズ毎に５００ダウンする。そのモンスターが破壊された時にこのカードは破壊される。",
       "packs": {
-        "p03": "Common"
+        "p03": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Shattered Axe",
@@ -4024,7 +4372,8 @@ window.catalogData = {
       "jaText": "相手がドローフェイズ以外でカードをドローした時に発動する事ができる。その後、相手がドローフェイズ以外でカードをドローする度に、自分のデッキからカードを２枚ドローする。",
       "packs": {
         "p03": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Appropriate",
@@ -4041,7 +4390,8 @@ window.catalogData = {
       "jaText": "①：相手バトルフェイズに発動できる。デッキから魔法・罠カード２枚を選び、そのカード２枚を通常モンスターカード扱い（攻／守０）として、自分のメインモンスターゾーンのモンスター１体と合わせてシャッフルして裏側守備表示でセットする。この効果でデッキから特殊召喚したカードはバトルフェイズの間しか存在できず、バトルフェイズ終了時に破壊される。",
       "packs": {
         "p03": "Super Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p03": "Super Rare"
       },
       "guideNames": [],
       "name": "Magical Hats",
@@ -4058,7 +4408,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドに表側表示モンスターが２体以上存在し、自分フィールドにモンスターが存在する場合、相手モンスターの攻撃宣言時に攻撃モンスター以外の相手フィールドの表側表示モンスター１体を対象として発動できる。その表側表示モンスターのコントロールをバトルフェイズ終了時まで得て、攻撃対象をそのモンスターに移し替えてダメージ計算を行う。",
       "packs": {
         "p03": "Rare",
-        "pn08": "Super Rare"
+        "pn08": "Super Rare",
+        "ss-p02": "Ultra Rare"
       },
       "guideNames": [
         "Magic-Arm Shield"
@@ -4077,7 +4428,8 @@ window.catalogData = {
       "jaText": "①：魔法カードが発動した時、手札を１枚捨てて発動できる。その発動を無効にし破壊する。",
       "packs": {
         "p03": "Super Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p03": "Super Rare"
       },
       "guideNames": [],
       "name": "Magic Jammer",
@@ -4094,7 +4446,8 @@ window.catalogData = {
       "jaText": "永続魔法カードが発動された時に発動する事ができる。ターン終了時までフィールド上の全ての永続魔法カードの効果を無効にする。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Mystic Probe",
@@ -4111,7 +4464,8 @@ window.catalogData = {
       "jaText": "①：モンスターが戦闘で破壊され自分の墓地へ送られた時、またはフィールドのモンスターが自分の墓地へ送られた時、フィールドのモンスター１体を対象として発動できる。そのモンスターを破壊する。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Michizure",
@@ -4128,7 +4482,8 @@ window.catalogData = {
       "jaText": "相手のコントロールするカードの効果によって自分の罠カードが破壊され、フィールドから墓地に送られた時に発動する事ができる。フィールド上の魔法または罠カード１枚を破壊する。",
       "packs": {
         "p03": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Driving Snow",
@@ -4161,7 +4516,8 @@ window.catalogData = {
       "jaText": "①：フィールドの裏側守備表示モンスター１体を対象として発動できる。そのモンスターを表側守備表示にし、守備力が２０００以下の場合は破壊する。守備力が２０００より高い場合は裏側守備表示に戻す。",
       "packs": {
         "p03": "Common",
-        "pn06": "Super Rare"
+        "pn06": "Super Rare",
+        "ss-p01": "Super Rare"
       },
       "guideNames": [],
       "name": "Acid Trap Hole",
@@ -4178,7 +4534,8 @@ window.catalogData = {
       "jaText": "相手フィールド上のモンスター１体を選択して発動できる。選択したモンスターは攻撃できず、表示形式の変更もできない。選択したモンスターが破壊された時、このカードを破壊する。",
       "packs": {
         "p03": "Rare",
-        "pn02": "Ultra Rare"
+        "pn02": "Ultra Rare",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Spellbinding Circle",
@@ -4242,7 +4599,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Servant of Catabolism",
@@ -4621,7 +4979,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Super Rare"
       },
       "guideNames": [],
       "name": "Gear Golem the Moving Fortress",
@@ -4643,7 +5002,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Rare",
-        "pn13": "Ultra Rare"
+        "pn13": "Ultra Rare",
+        "ss-p17": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Gilford the Lightning",
@@ -4665,7 +5025,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Mucus Yolk",
@@ -4855,7 +5216,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "The Forgiving Maiden",
@@ -5150,7 +5512,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p13": "Rare"
       },
       "guideNames": [
         "Gearfied the Iron Knight"
@@ -5468,7 +5831,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Nuvia the Wicked",
@@ -5490,7 +5854,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Moisture Creature",
@@ -5533,7 +5898,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p13": "Super Rare"
       },
       "guideNames": [],
       "name": "Copycat",
@@ -5660,7 +6026,8 @@ window.catalogData = {
       },
       "packs": {
         "p04": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [
         "Woodlan Sprite"
@@ -5683,7 +6050,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p04": "Rare"
+        "p04": "Rare",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Roulette Barrel",
@@ -6014,7 +6382,8 @@ window.catalogData = {
       "enText": "Each Player reveals 1 card from their hand. If one card is higher Level than the other, the card with the lower Level is sent to the Graveyard, and the player who revealed it takes 1000 damage. (Non-Monster Cards are treated as Level 0.)",
       "jaText": "それぞれ手札からカードを１枚選択し、お互いにレベルを確認する。レベルの高いモンスターを選択したプレイヤーのカードは手札に戻り、レベルの低いモンスターを選択したプレイヤーは１０００ポイントダメージを受け、そのカードを墓地へ送る。モンスター以外のカードを選択した場合はレベル０とする。同レベルの場合はお互いにカードを手札に戻す。",
       "packs": {
-        "p05": "Common"
+        "p05": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Ante",
@@ -6031,7 +6400,8 @@ window.catalogData = {
       "jaText": "自分フィールド上モンスター１体を生け贄に捧げて発動する。手札から通常召喚可能なレベル７のモンスター１体を特殊召喚する。そのモンスターはこのターン攻撃できない。",
       "packs": {
         "p05": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [],
       "name": "Tribute Doll",
@@ -6047,7 +6417,8 @@ window.catalogData = {
       "enText": "Shuffle any number of cards from your hand into the Deck, then draw that same number of cards.",
       "jaText": "①：自分の手札を任意の数だけ選んでデッキに戻す。その後、自分は戻した数だけドローする。",
       "packs": {
-        "p05": "Rare"
+        "p05": "Rare",
+        "ss-p22": "Rare"
       },
       "guideNames": [],
       "name": "Magical Mallet",
@@ -6064,7 +6435,8 @@ window.catalogData = {
       "jaText": "お互いのプレイヤーは手札を公開し、それぞれ相手のカード１枚を選んで自分の手札に加える。",
       "packs": {
         "p05": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p13": "Super Rare"
       },
       "guideNames": [],
       "name": "Exchange",
@@ -6097,7 +6469,8 @@ window.catalogData = {
       "jaText": "魔法＆罠カードゾーンにセットされたカード１枚を選択して発動する。選択したカードをめくって確認し、そのカードが罠カードだった場合、強制発動させる。発動タイミングが正しくない場合、その効果を無効にし破壊する。そのカードが罠カード以外だった場合、元に戻す。このカードは発動後、墓地へ送らずにデッキに戻す。",
       "packs": {
         "p05": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Bait Doll",
@@ -6114,7 +6487,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在する全てのモンスターの守備力は３００ポイントアップする。",
       "packs": {
         "p05": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Yellow Luster Shield",
@@ -6195,7 +6569,8 @@ window.catalogData = {
       "jaText": "自分フィールド上モンスターは、攻撃力の同じモンスターとの戦闘では破壊されない。",
       "packs": {
         "p05": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Kishido Spirit",
@@ -6212,7 +6587,8 @@ window.catalogData = {
       "jaText": "①：除外されている自分のモンスターが５体以上存在する場合、その内３体を対象として発動できる。そのモンスターを墓地に戻す。",
       "packs": {
         "p05": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Miracle Dig",
@@ -6229,7 +6605,8 @@ window.catalogData = {
       "jaText": "①：お互いのプレイヤーは、それぞれ自身のフィールドのモンスター１体を選ぶ。そのモンスター２体のコントロールを入れ替える。このターン、そのモンスターは表示形式を変更できない。",
       "packs": {
         "p05": "Super Rare",
-        "pn15": "Rare"
+        "pn15": "Rare",
+        "ss-p18": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Creature Swap",
@@ -6262,7 +6639,8 @@ window.catalogData = {
       "jaText": "属性を１つ宣言して発動する。装備モンスターの属性は宣言した属性になる。",
       "packs": {
         "p05": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [
         "Scroll of the Bewitchment"
@@ -6281,7 +6659,8 @@ window.catalogData = {
       "jaText": "装備モンスターのレベルを２つ下げる。",
       "packs": {
         "p05": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Demotion",
@@ -6298,7 +6677,8 @@ window.catalogData = {
       "jaText": "①：手札を１枚捨てて発動できる。このターン、自分の手札のモンスターのレベルを２つ下げる。",
       "packs": {
         "p05": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Cost Down",
@@ -6315,7 +6695,8 @@ window.catalogData = {
       "jaText": "メインフェイズ１でのみ発動する事ができる。このターン戦闘によってダメージ計算をした自分・相手モンスターは、エンドステップ時に全て破壊される。",
       "packs": {
         "p05": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "After the Struggle",
@@ -6380,7 +6761,8 @@ window.catalogData = {
       "jaText": "自分の手札からモンスターカード１枚を墓地に捨てる。このターン戦闘によって破壊され自分の墓地へ送られたモンスター１体を、ターン終了時に手札に戻す。",
       "packs": {
         "p05": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Return of the Doomed",
@@ -6397,7 +6779,8 @@ window.catalogData = {
       "jaText": "①：フィールドの表側表示モンスター１体を対象として発動できる。その表側表示モンスターを破壊する。次の自分ドローフェイズをスキップする。",
       "packs": {
         "p05": "Super Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Offerings to the Doomed",
@@ -6430,7 +6813,8 @@ window.catalogData = {
       "jaText": "①：自分及び相手フィールドのモンスターを１体ずつ対象として発動できる。その相手のモンスターを破壊する。その後、その自分のモンスターのコントロールを相手に移す。",
       "packs": {
         "p05": "Super Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "Mystic Box",
@@ -6463,7 +6847,8 @@ window.catalogData = {
       "jaText": "３００ライフポイントを払う。自分、または相手のデッキをシャッフルする。この効果は１ターンに１度しか使えない。",
       "packs": {
         "p05": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Card Shuffle",
@@ -6480,7 +6865,8 @@ window.catalogData = {
       "jaText": "①：１５００LPを払い、相手の墓地のモンスター１体を対象としてこのカードを発動できる。そのモンスターを自分フィールドに攻撃表示で特殊召喚し、このカードを装備する。このカードがフィールドから離れた時にそのモンスターは破壊される。",
       "packs": {
         "p05": "Rare",
-        "pn18": "Rare"
+        "pn18": "Rare",
+        "ss-p11": "Super Rare"
       },
       "guideNames": [],
       "name": "Autonomous Action Unit",
@@ -6497,7 +6883,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドの攻撃力が一番低いモンスター１体を破壊する。",
       "packs": {
         "p05": "Ultra Rare",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p02": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Fissure",
@@ -6514,7 +6901,8 @@ window.catalogData = {
       "jaText": "装備モンスターが相手プレイヤーに戦闘ダメージを与える場合、そのダメージ数値は１０００ポイントになる。",
       "packs": {
         "p05": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Rod of the Mind's Eye",
@@ -6531,7 +6919,8 @@ window.catalogData = {
       "jaText": "自分のスタンバイフェイズ毎に、自分フィールド上に「スライムモンスタートークン」（水族・水・星１・攻／守５００）１体を攻撃表示で特殊召喚する。このカードがフィールド上に存在する限り、自分は「スライムモンスタートークン」以外のモンスターを召喚・反転召喚・特殊召喚する事はできない。",
       "packs": {
         "p05": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Jam Breeding Machine",
@@ -6548,7 +6937,8 @@ window.catalogData = {
       "jaText": "デッキから「精神統一」を１枚手札に加える。このカードは１ターンに１枚しか使用できない。",
       "packs": {
         "p05": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Gather Your Mind",
@@ -6565,7 +6955,8 @@ window.catalogData = {
       "jaText": "このカード名の①の効果は１ターンに１度しか適用できない。①：自分がコイントスを行う効果を適用する際に、コイントスを最初からやり直す事ができる。",
       "packs": {
         "p05": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Second Coin Toss",
@@ -6582,7 +6973,8 @@ window.catalogData = {
       "jaText": "１ターンに１度だけ自分のスタンバイフェイズ時に１００ライフポイントを払う事で、相手デッキの一番上のカードを確認して元に戻す事ができる。相手はそのカードを確認できない。",
       "packs": {
         "p05": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Senri Eye",
@@ -6599,7 +6991,8 @@ window.catalogData = {
       "jaText": "自分の手札とフィールド上のカードを全て墓地に送る。自分のデッキの一番上にあるカードの種類（魔法・罠・モンスター）を当てる。当てた場合、相手と自分のライフポイントを入れ替える。",
       "packs": {
         "p05": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Reversal Quiz",
@@ -6616,7 +7009,8 @@ window.catalogData = {
       "jaText": "自分のデッキからカードを１枚選択し、裏側表示でゲームから除外する。発動後２回目の自分のスタンバイフェイズ時にこのカードを破壊し、そのカードを手札に加える。",
       "packs": {
         "p05": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Different Dimension Capsule",
@@ -6633,7 +7027,8 @@ window.catalogData = {
       "jaText": "①：フィールドの裏側表示モンスター１体を対象として発動できる。その裏側表示モンスターを表側攻撃表示にする。",
       "packs": {
         "p05": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p09": "Super Rare"
       },
       "guideNames": [],
       "name": "Book of Taiyou",
@@ -6649,7 +7044,8 @@ window.catalogData = {
       "enText": "When your opponent activates a card or effect that would inflict effect damage to you: Your opponent takes the effect damage from that card or effect, instead.",
       "jaText": "①：自分にダメージを与える効果を相手が発動した時に発動できる。その効果で発生する自分への効果ダメージは代わりに相手が受ける。",
       "packs": {
-        "p05": "Common"
+        "p05": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Spell of Pain",
@@ -6666,7 +7062,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドに「メタルデビル・トークン」（悪魔族・闇・星１・攻／守０）１体を特殊召喚する。このトークンは攻撃できず、このトークンの戦闘で発生するコントローラーへの戦闘ダメージは代わりに相手が受ける。このトークンのコントローラーは自分スタンバイフェイズ毎に１０００LPを払う。または、LPを払わずにこのトークンを破壊する。",
       "packs": {
         "p05": "Ultra Rare",
-        "pn14": "Super Rare"
+        "pn14": "Super Rare",
+        "ss-p19": "Ultra Rare"
       },
       "guideNames": [
         "Fiend's Sancuary"
@@ -6685,7 +7082,8 @@ window.catalogData = {
       "jaText": "①：デッキからフィールド魔法カード１枚を手札に加える。",
       "packs": {
         "p05": "Super Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Terraforming",
@@ -6702,7 +7100,8 @@ window.catalogData = {
       "jaText": "自分は８００ライフポイント回復する。",
       "packs": {
         "p05": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Soul of the Pure",
@@ -6719,7 +7118,8 @@ window.catalogData = {
       "jaText": "①：自分の手札・フィールドのカードを全て除外して発動できる。自分は手札が２枚になるようにデッキからドローする。",
       "packs": {
         "p05": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Card of Sanctity",
@@ -6735,7 +7135,8 @@ window.catalogData = {
       "enText": "Both players reveal their hands, each chooses 1 card from their opponent's hand, then you discard the chosen cards from both players' hands, then both players draw 1 card.",
       "jaText": "①：お互いは、それぞれ相手の手札を確認し、その中からカードを１枚選んで捨てる。その後、お互いはそれぞれデッキから１枚ドローする。",
       "packs": {
-        "p05": "Rare"
+        "p05": "Rare",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Dragged Down into the Grave",
@@ -6752,7 +7153,8 @@ window.catalogData = {
       "jaText": "攻撃力１０００以下のモンスターのみ装備可能。ダメージ計算時、相手モンスターが攻撃表示なら攻撃力、守備表示なら守備力が２５００ポイント以上の場合、このカードを装備したモンスターの攻撃力は２５００ポイントアップする。",
       "packs": {
         "p05": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Buster Rancher",
@@ -6769,7 +7171,8 @@ window.catalogData = {
       "jaText": "フィールド上の魔法・罠カードを全て持ち主の手札に戻す。",
       "packs": {
         "p05": "Ultra Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p03": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Giant Trunade",
@@ -6786,7 +7189,8 @@ window.catalogData = {
       "jaText": "相手ライフに６００ポイントダメージを与える。",
       "packs": {
         "p05": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Final Flame",
@@ -6803,7 +7207,8 @@ window.catalogData = {
       "jaText": "１０００ライフポイントを払う。そのデュエル中、自分の手札制限枚数が７枚になる。",
       "packs": {
         "p05": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Hieroglyph Lithograph",
@@ -6820,7 +7225,8 @@ window.catalogData = {
       "jaText": "次の効果から１つを選択して発動する事ができる。\n●自分フィールド上に表側表示で存在する全てのモンスターの攻撃力は、エンドフェイズ時まで２００ポイントアップする。\n●自分フィールド上に表側表示で存在する全てのモンスターの守備力は、エンドフェイズ時まで５００ポイントアップする。",
       "packs": {
         "p05": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Pyramid Energy",
@@ -6853,7 +7259,8 @@ window.catalogData = {
       "jaText": "自分の手札を１枚捨てる。フィールド上の表側表示のモンスター１体をゲームから除外する。",
       "packs": {
         "p05": "Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Dark Core",
@@ -6870,7 +7277,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドの魔法・罠カード１枚を対象として発動できる。その相手のカードを持ち主の手札に戻す。このカードの発動と効果は無効化されない。",
       "packs": {
         "p05": "Rare",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Spiritualism",
@@ -6887,7 +7295,8 @@ window.catalogData = {
       "jaText": "自分のデッキの上から３枚カードをめくり好きな順番でデッキの上に戻す。相手はそのカードを確認できない。",
       "packs": {
         "p05": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [
         "Pigeonholing Book of Spell"
@@ -6906,7 +7315,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドの表側表示の魔法カードを全て破壊し、破壊した数×５００ダメージを相手に与える。",
       "packs": {
         "p05": "Common",
-        "pn12": "Rare"
+        "pn12": "Rare",
+        "ss-p08": "Rare"
       },
       "guideNames": [
         "Enchanted Arrow"
@@ -6925,7 +7335,8 @@ window.catalogData = {
       "jaText": "手札の魔法カードを２枚墓地に送る。自分の墓地から魔法カードを１枚選択し、手札に加える。",
       "packs": {
         "p05": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p09": "Super Rare"
       },
       "guideNames": [],
       "name": "Spell Reproduction",
@@ -6942,7 +7353,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、お互いのプレイヤーは手札枚数制限が無くなる。",
       "packs": {
         "p05": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Infinite Cards",
@@ -6959,7 +7371,8 @@ window.catalogData = {
       "jaText": "①：自分がモンスター２体以上をリリースしたアドバンス召喚に成功した場合に発動する。自分はデッキから２枚ドローする。",
       "packs": {
         "p05": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Precious Cards from Beyond",
@@ -6976,7 +7389,8 @@ window.catalogData = {
       "jaText": "①：相手は１～１２までの任意のレベルを宣言する。通常召喚可能なモンスターが出るまで自分のデッキの上からカードをめくり、そのモンスターのレベルが宣言されたレベルと同じ場合、めくったカードを全て墓地へ送る。違った場合、そのモンスターを特殊召喚し、残りのめくったカードは全て墓地へ送る。",
       "packs": {
         "p05": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Reasoning",
@@ -6993,7 +7407,8 @@ window.catalogData = {
       "jaText": "お互いのプレイヤーは１０００ライフポイント回復する。",
       "packs": {
         "p05": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Rain of Mercy",
@@ -7010,7 +7425,8 @@ window.catalogData = {
       "jaText": "装備モンスターが守備表示モンスターを攻撃した時、その守備力を攻撃力が超えていれば、その数値だけ相手ライフに戦闘ダメージを与える。",
       "packs": {
         "p05": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [
         "Fairy Metaor Crush"
@@ -7046,7 +7462,8 @@ window.catalogData = {
       "packs": {
         "p05": "Common",
         "pn10": "Common",
-        "pn11": "Super Rare"
+        "pn11": "Super Rare",
+        "ss-p07": "Rare"
       },
       "guideNames": [
         "Monster Relief"
@@ -7065,7 +7482,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、自分フィールドのモンスターの攻撃力は、自分バトルフェイズの間だけ２００アップする。",
       "packs": {
         "p05": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Banner of Courage",
@@ -7082,7 +7500,8 @@ window.catalogData = {
       "jaText": "①：手札を１枚捨てて発動できる。相手フィールドの表側表示モンスターを全て破壊する。",
       "packs": {
         "p05": "Super Rare",
-        "pn14": "Super Rare"
+        "pn14": "Super Rare",
+        "ss-p21": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Lightning Vortex",
@@ -7099,7 +7518,8 @@ window.catalogData = {
       "jaText": "自分ターンのスタンバイフェイズ時に３００ライフポイントを払う事で、自分の墓地に存在するモンスター以外のカードを１枚選択してデッキの一番下に戻す。",
       "packs": {
         "p05": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Recycle",
@@ -7212,7 +7632,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するモンスター１体を選択して発動する。選択した自分のモンスターを次の自分のスタンバイフェイズ時までゲームから除外する。ゲームから除外している間、そのモンスターカードゾーンは使用できない。",
       "packs": {
         "p05": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "Dimensionhole",
@@ -7229,7 +7650,8 @@ window.catalogData = {
       "jaText": "①：フィールドに同名モンスターが存在する、フィールドのモンスターの攻撃力・守備力は５００アップする。",
       "packs": {
         "p06": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [
         "Aqua Chorus (Look at the name!!!!)"
@@ -7248,7 +7670,8 @@ window.catalogData = {
       "jaText": "①：自分・相手のメインフェイズにこのカードを発動できる。このカードは通常モンスター（爬虫類族・地・星４・攻１６００／守１８００）となり、モンスターゾーンに特殊召喚する（罠カードとしても扱う）。",
       "packs": {
         "p06": "Rare",
-        "pn13": "Rare"
+        "pn13": "Rare",
+        "ss-p08": "Rare"
       },
       "guideNames": [
         "アポピスの化身"
@@ -7268,7 +7691,8 @@ window.catalogData = {
       "packs": {
         "p06": "Common",
         "pn12": "Common",
-        "pn15": "Super Rare"
+        "pn15": "Super Rare",
+        "ss-p08": "Common"
       },
       "guideNames": [
         "魂の綱",
@@ -7320,7 +7744,8 @@ window.catalogData = {
       "jaText": "セットされたこのカードが破壊され墓地へ送られた時、自分フィールド上に「邪神トークン」（悪魔族・闇・星４・攻／守１０００）１体を特殊召喚する。",
       "packs": {
         "p06": "Rare",
-        "pn18": "Rare"
+        "pn18": "Rare",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Statue of the Wicked",
@@ -7337,7 +7762,8 @@ window.catalogData = {
       "jaText": "このカードは自分のターンのみ発動する事ができる。自分の墓地に存在する魔法カード２枚を選択し、デッキに加えてシャッフルする。",
       "packs": {
         "p06": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [
         "Hidden Book of Spell"
@@ -7404,7 +7830,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。このカードを攻撃力５００アップの装備カード扱いとして、その自分のモンスターに装備する。②：装備カード扱いのこのカードが効果で破壊された場合、フィールドのカード１枚を対象として発動する。そのカードを破壊する。",
       "packs": {
         "p06": "Super Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Blast with Chain",
@@ -7437,7 +7864,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドの魔法・罠カード１枚を対象として発動できる。その相手のカードを破壊する。その後、手札から魔法・罠カード１枚をセットできる。",
       "packs": {
         "p06": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Dust Tornado",
@@ -7454,7 +7882,8 @@ window.catalogData = {
       "jaText": "①：手札を１枚捨て、フィールドのカード１枚を対象として発動できる。そのカードを破壊する。",
       "packs": {
         "p06": "Ultra Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p11": "Super Rare"
       },
       "guideNames": [],
       "name": "Raigeki Break",
@@ -7519,7 +7948,8 @@ window.catalogData = {
       "jaText": "①：攻撃モンスター１体を対象として発動できる。その攻撃モンスターの攻撃力はターン終了時まで７００ダウンする。",
       "packs": {
         "p06": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Mask of Weakness",
@@ -7536,7 +7966,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するモンスター１体を選択する。選択したモンスター１体の攻撃力は、ターン終了時まで自分の墓地に存在するモンスター１体につき攻撃力が１００ポイントアップする。",
       "packs": {
         "p06": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [
         "Deal with Phantom"
@@ -7555,7 +7986,8 @@ window.catalogData = {
       "jaText": "自分の墓地に存在するモンスターを任意の枚数ゲームから除外する事で、その枚数と同じレベルを持つフィールド上に表側表示で存在するモンスター１体を破壊する。",
       "packs": {
         "p06": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Skull Lair",
@@ -7619,7 +8051,8 @@ window.catalogData = {
       "enText": "At the end of your opponent's turn, destroy the face-up monster(s) with the highest ATK on the field. During your own Standby Phase, if you have 4 or less cards in your hand, this card is destroyed.",
       "jaText": "相手のエンドフェイズ時に１度だけ、フィールド上に表側表示で存在する攻撃力が一番高いモンスターを破壊する。 自分のスタンバイフェイズ時に自分の手札が４枚以下の場合、このカードを破壊する。",
       "packs": {
-        "p06": "Common"
+        "p06": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Bottomless Shifting Sand",
@@ -7636,7 +8069,8 @@ window.catalogData = {
       "jaText": "次の自分のスタンバイフェイズをスキップする。",
       "packs": {
         "p06": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Solomon's Lawbook",
@@ -7653,7 +8087,8 @@ window.catalogData = {
       "jaText": "装備カードが装備されているモンスターを全て破壊する。",
       "packs": {
         "p06": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Really Eternal Rest",
@@ -7669,7 +8104,8 @@ window.catalogData = {
       "enText": "When a monster you control is destroyed by a card effect and sent to the Graveyard (except during the Damage Step): Pay 1000 LP; Special Summon 1 Level 4 monster from your Deck.",
       "jaText": "①：自分フィールドのモンスターが効果で破壊され墓地へ送られた時、１０００LPを払って発動できる。デッキからレベル４モンスター１体を特殊召喚する。",
       "packs": {
-        "p06": "Common"
+        "p06": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Soul Rope",
@@ -7686,7 +8122,8 @@ window.catalogData = {
       "jaText": "自分は属性を２つ選択する。相手はその中から１つを選択する。フィールド上に表側表示で存在する選択された属性のモンスターを全て破壊する。",
       "packs": {
         "p06": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Earthshaker",
@@ -7703,7 +8140,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するモンスター１体を選択して発動する。フィールド上に存在する全ての装備カードを選択したモンスターに装備する。対象が正しくない装備カードは破壊する。",
       "packs": {
         "p06": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Collected Power",
@@ -7736,7 +8174,8 @@ window.catalogData = {
       "jaText": "このカードは相手のバトルステップ時にのみ発動する事ができる。攻撃モンスター１体の攻撃を無効にし、相手フィールド上に表側表示で存在する他のモンスター１体を選択して代わりに攻撃させる。（選択したモンスターが守備表示の場合は攻撃表示にする。）",
       "packs": {
         "p06": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p15": "Super Rare"
       },
       "guideNames": [],
       "name": "Dark Spirit of the Silent",
@@ -7753,7 +8192,8 @@ window.catalogData = {
       "jaText": "フィールド上にモンスターが４体以上存在する場合に発動する事ができる。フィールド上に表側表示で存在するモンスターを全て破壊する。",
       "packs": {
         "p06": "Super Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Needle Ceiling",
@@ -7770,7 +8210,8 @@ window.catalogData = {
       "jaText": "発動時に１種類の属性を宣言する。このカードがフィールド上に存在する限り、フィールド上の全ての表側表示モンスターは自分が宣言した属性になる。",
       "packs": {
         "p06": "Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [
         "ＤＮＡ移植手術"
@@ -7789,7 +8230,8 @@ window.catalogData = {
       "jaText": "①：コイントスを１回行い、コインの裏表を当てる。当たった場合、相手の墓地のカードを全て除外する。ハズレの場合、相手の墓地のカードの枚数分、自分のデッキの上からカードを墓地へ送る。",
       "packs": {
         "p06": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Fiend Comedian",
@@ -7806,7 +8248,8 @@ window.catalogData = {
       "jaText": "①：相手が攻撃力１５００以上のモンスターを召喚・反転召喚・特殊召喚した時に発動できる。その攻撃力１５００以上のモンスターを破壊し除外する。",
       "packs": {
         "p06": "Ultra Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Bottomless Trap Hole",
@@ -7823,7 +8266,8 @@ window.catalogData = {
       "jaText": "相手がモンスターの召喚・反転召喚・特殊召喚に成功した時に発動する事ができる。そのモンスターはフィールド上に表側表示で存在する限り、元々の攻撃力が半分になる。",
       "packs": {
         "p06": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Adhesion Trap Hole",
@@ -7840,7 +8284,8 @@ window.catalogData = {
       "jaText": "セットされたこのカードが破壊され墓地へ送られた時、相手は以下の効果から１つを選択して適用する。\n●自分の手札をランダムに１枚捨てる。\n●自分フィールド上に存在するモンスター１体を破壊する。",
       "packs": {
         "p06": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Dark Coffin",
@@ -7857,7 +8302,8 @@ window.catalogData = {
       "jaText": "自分がモンスターの召喚に成功した時に発動する事ができる。相手フィールド上のモンスターの数が自分のコントロールするモンスターの数より多い場合、同じ数になるように相手のカードを破壊する。破壊するカードは相手が選択する。",
       "packs": {
         "p06": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Pineapple Blast",
@@ -7874,7 +8320,8 @@ window.catalogData = {
       "jaText": "相手スタンバイフェイズで発動する事ができる。発動ターン相手はバトルフェイズを行う事ができない。",
       "packs": {
         "p06": "Super Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Thunder of Ruler",
@@ -7891,7 +8338,8 @@ window.catalogData = {
       "jaText": "フィールド上の全ての装備カードの効果は無効になる。",
       "packs": {
         "p06": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "The Emperor's Holiday",
@@ -7908,7 +8356,8 @@ window.catalogData = {
       "jaText": "相手はデッキから装備魔法カードを１枚選択して墓地へ送る。",
       "packs": {
         "p06": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Arsenal Robber",
@@ -7925,7 +8374,8 @@ window.catalogData = {
       "jaText": "フィールド上の装備カードを全て破壊する。",
       "packs": {
         "p06": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Disarmament",
@@ -7957,7 +8407,8 @@ window.catalogData = {
       "enText": "Tribute any number of monsters, except Tokens; your opponent sends an equal number of Spells from their Deck to the GY (or all their Spells, if lower than the number of Tributes).",
       "jaText": "①：トークン以外の自分フィールドのモンスターを任意の数だけリリースして発動できる。リリースしたモンスターの数だけ、相手はデッキから魔法カードを選んで墓地へ送る。",
       "packs": {
-        "p06": "Common"
+        "p06": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Virus Cannon",
@@ -8006,7 +8457,8 @@ window.catalogData = {
       "jaText": "自分のスタンバイフェイズ毎にサイコロを１回振る。１～５の目が出た場合、フィールド上に表側表示で存在する出た目と同じレベルのモンスターを全て破壊する。６の目が出た場合、フィールド上に表側表示で存在するレベル６以上のモンスターを全て破壊する。",
       "packs": {
         "p06": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Blind Destruction",
@@ -8023,7 +8475,8 @@ window.catalogData = {
       "jaText": "①：自分はデッキから２枚ドローし、その後の自分ドローフェイズは２回スキップされる。",
       "packs": {
         "p06": "Ultra Rare",
-        "pn16": "Ultra Rare"
+        "pn16": "Ultra Rare",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Reckless Greed",
@@ -8040,7 +8493,8 @@ window.catalogData = {
       "jaText": "①：このカードは発動後、効果モンスター（水族・水・星１０・攻０／守３０００）となり、モンスターゾーンに守備表示で特殊召喚する（罠カードとしても扱う）。\n②：このカードの効果で特殊召喚されたこのカードは攻撃できない。",
       "packs": {
         "p06": "Super Rare",
-        "pn14": "Rare"
+        "pn14": "Rare",
+        "ss-p12": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Metal Reflect Slime",
@@ -8072,7 +8526,8 @@ window.catalogData = {
       "enText": "When an opponent's monster declares an attack: Target 1 monster you control; return that target to the hand, then Special Summon 1 Level 4 monster from your hand.",
       "jaText": "相手モンスターの攻撃宣言時に発動する事ができる。自分フィールド上に存在するモンスター１体を手札に戻し、その後手札からレベル４モンスター１体を特殊召喚する。",
       "packs": {
-        "p06": "Common"
+        "p06": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Relieve Monster",
@@ -8089,7 +8544,8 @@ window.catalogData = {
       "jaText": "相手フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。①：対象のモンスターの攻撃力は７００ダウンし、攻撃できず、表示形式の変更もできない。そのモンスターがフィールドから離れた時にこのカードは破壊される。",
       "packs": {
         "p06": "Super Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Shadow Spell",
@@ -8106,7 +8562,8 @@ window.catalogData = {
       "jaText": "相手フィールド上にモンスターがセットされた時に発動する事ができる。そのセットされたモンスター１体を表側攻撃表示にする。（この時、リバース効果モンスターの効果は発動しない。）",
       "packs": {
         "p06": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Shadow of Eyes",
@@ -8123,7 +8580,8 @@ window.catalogData = {
       "jaText": "このターン、お互いは裏側表示モンスターを攻撃できない。",
       "packs": {
         "p06": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "A Feint Plan",
@@ -8204,7 +8662,8 @@ window.catalogData = {
       "jaText": "相手の墓地のカード１枚をゲームから除外する。",
       "packs": {
         "p06": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Disappear",
@@ -9254,7 +9713,8 @@ window.catalogData = {
         "def": 300
       },
       "packs": {
-        "p07": "Ultra Rare"
+        "p07": "Ultra Rare",
+        "ss-p25": "Super Rare"
       },
       "guideNames": [],
       "name": "Dandylion",
@@ -9318,7 +9778,8 @@ window.catalogData = {
       },
       "packs": {
         "p07": "Rare",
-        "pn20": "Ultra Rare"
+        "pn20": "Ultra Rare",
+        "ss-p23": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Sacred Phoenix of Nephthys",
@@ -9339,7 +9800,8 @@ window.catalogData = {
         "def": 600
       },
       "packs": {
-        "p07": "Rare"
+        "p07": "Rare",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "Hand of Nephthys",
@@ -9692,7 +10154,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するモンスターを全て守備表示にする。",
       "packs": {
         "p08": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Earthquake",
@@ -9708,7 +10171,8 @@ window.catalogData = {
       "enText": "Send 1 Equip Spell Card from your hand to the Graveyard to activate this card. If the equipped monster destroys a monster by battle, the controller of this Equip Card can add 1 monster with ATK equal to or less than the equipped monster from their Graveyard to their hand.",
       "jaText": "自分の手札から装備魔法カード１枚を墓地に送って発動する。装備モンスターが戦闘によってモンスターを破壊した場合、装備カードのコントローラーは自分の墓地から装備モンスターの攻撃力以下のモンスター１体を手札に加える事ができる。",
       "packs": {
-        "p08": "Rare"
+        "p08": "Rare",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Armed Changer",
@@ -9740,7 +10204,8 @@ window.catalogData = {
       "enText": "Target 1 Set card on the field; destroy that target, then discard 1 card.",
       "jaText": "①：フィールドにセットされたカード１枚を対象として発動できる。そのセットされたカードを破壊する。その後、自分の手札を１枚選んで捨てる。",
       "packs": {
-        "p08": "Rare"
+        "p08": "Rare",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Dark World Lightning",
@@ -9804,7 +10269,8 @@ window.catalogData = {
       "enText": "Activate this card by targeting 1 monster on each field; banish those targets. When this card is destroyed and sent to the GY: Return those banished monsters to the field in the same battle positions they were in.",
       "jaText": "自分と相手のフィールド上からモンスターを１体ずつ選択し、ゲームから除外する。このカードが破壊され墓地へ送られた時、除外したモンスターを同じ表示形式で元のフィールド上に戻す。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Different Dimension Gate",
@@ -9821,7 +10287,8 @@ window.catalogData = {
       "jaText": "自分の墓地から装備魔法カード１枚を手札に加える。その装備魔法カードはこのターン発動できない。",
       "packs": {
         "p08": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Fairy of the Spring",
@@ -9837,7 +10304,8 @@ window.catalogData = {
       "enText": "Once during each of your Standby Phases: You can pay 700 Life Points, then target 1 Warrior or Machine-Type monster you control; switch the current ATK and DEF of that target until the end of your opponent's next turn.",
       "jaText": "１ターンに１度だけ自分のスタンバイフェイズに７００ライフポイントを払って発動する事ができる。自分フィールド上の戦士族か機械族モンスター１体の攻撃力と守備力を次の相手のエンドフェイズ終了時まで入れ替える。このカードが破壊された時、その効果は無効になる。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Weapon Change",
@@ -9854,7 +10322,8 @@ window.catalogData = {
       "jaText": "自分フィールド上のモンスター１体を墓地に送る。自分フィールド上のモンスター１体を選択する。選択したモンスター１体の攻撃力は、発動ターンのエンドフェイズまで墓地に送ったモンスターカードの攻撃力分アップする。",
       "packs": {
         "p08": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Gift of the Martyr",
@@ -9871,7 +10340,8 @@ window.catalogData = {
       "jaText": "３００ライフポイントを払う事で、自分フィールド上の裏側守備表示モンスターをシャッフルして、再び裏側守備表示で並べ替える。この効果は１ターンに１度だけ使用する事ができる。",
       "packs": {
         "p08": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Shifting Shadows",
@@ -9888,7 +10358,8 @@ window.catalogData = {
       "jaText": "①：以下の効果から１つを選択して発動できる。\n●相手フィールドの表側表示モンスター１体を対象として発動できる。その相手の表側表示モンスターの表示形式を変更する。\n●自分フィールドのモンスター１体をリリースし、相手フィールドの表側表示モンスター１体を対象として発動できる。その表側表示モンスターのコントロールをエンドフェイズまで得る。",
       "packs": {
         "p08": "Super Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Super Rare"
       },
       "guideNames": [],
       "name": "Enemy Controller",
@@ -9921,7 +10392,8 @@ window.catalogData = {
       "jaText": "相手の手札が３枚以下の場合に発動する事ができる。相手は手札をデッキに加えてシャッフルする。その後、相手はデッキに加えた枚数分のカードをドローする。",
       "packs": {
         "p08": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Mind Wipe",
@@ -9970,7 +10442,8 @@ window.catalogData = {
       "jaText": "手札からレベル７以上のモンスター１体をデッキに加えてシャッフルした後、カードを１枚ドローする。この効果は１ターンに１度しか使用できない。",
       "packs": {
         "p08": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Lighten the Load",
@@ -9987,7 +10460,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの守備力はターン終了時まで、自分フィールドの全ての表側表示モンスターの元々の守備力を合計した数値になる。",
       "packs": {
         "p08": "Super Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [
         "結束 ＵＮＩＴＹ"
@@ -10006,7 +10480,8 @@ window.catalogData = {
       "jaText": "相手のスタンバイフェイズ毎に５００ライフポイントを払う事で、ランダムに１枚相手の手札を見る事ができる。",
       "packs": {
         "p08": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Inspection",
@@ -10022,7 +10497,8 @@ window.catalogData = {
       "enText": "Return 2 cards from your hand to your Deck. Then shuffle your Deck.",
       "jaText": "①：自分の手札を２枚選んでデッキに戻す。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Pot of Generosity",
@@ -10199,7 +10675,8 @@ window.catalogData = {
       "jaText": "①：フィールドの魔法・罠カード１枚を対象として発動できる。そのカードを破壊する。",
       "packs": {
         "p08": "Ultra Rare",
-        "pn11": "Ultra Rare"
+        "pn11": "Ultra Rare",
+        "ss-p01": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Mystical Space Typhoon",
@@ -10216,7 +10693,8 @@ window.catalogData = {
       "jaText": "自分の墓地にカードが存在しない場合に発動する事ができる。除外された自分のモンスター１体を選択し、自分フィールド上に特殊召喚する。",
       "packs": {
         "p08": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Dimension Distortion",
@@ -10232,7 +10710,8 @@ window.catalogData = {
       "enText": "When exactly 1 monster with 1500 or less ATK is Special Summoned to your field while your opponent controls a face-up monster: Special Summon as many monsters as possible with the same name as the Summoned monster, from your hand, Deck, and Graveyard, in Attack Position, also your opponent Special Summons as many monsters as possible with the same name as 1 of their face-up monsters, from their hand, Deck, and Graveyard.",
       "jaText": "①：相手フィールドに表側表示モンスターが存在し、自分フィールドに攻撃力１５００以下のモンスター１体のみが特殊召喚された時に発動できる。その特殊召喚したモンスターの同名モンスターを自分の手札・デッキ・墓地から可能な限り攻撃表示で特殊召喚し、相手は自身のフィールドの表側表示モンスター１体を選び、そのモンスターの同名モンスターを自身の手札・デッキ・墓地から可能な限り特殊召喚する。",
       "packs": {
-        "p08": "Rare"
+        "p08": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Inferno Reckless Summon",
@@ -10249,7 +10728,8 @@ window.catalogData = {
       "jaText": "①：手札を１枚捨て、自分の墓地のモンスター１体を対象として発動できる。そのモンスターを手札に加える。",
       "packs": {
         "p08": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p17": "Super Rare"
       },
       "guideNames": [],
       "name": "Monster Reincarnation",
@@ -10266,7 +10746,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨てる。フィールド上に表側表示で存在する永続罠カードを全て破壊する。",
       "packs": {
         "p08": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Malice Dispersion",
@@ -10283,7 +10764,8 @@ window.catalogData = {
       "jaText": "装備モンスターが裏側守備表示モンスターを攻撃する場合、装備モンスターの攻撃力は１５００ポイントアップする。",
       "packs": {
         "p08": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Ballista of Rampart Smashing",
@@ -10300,7 +10782,8 @@ window.catalogData = {
       "jaText": "①：フィールドの全てのモンスターのコントロールは元々の持ち主に戻る。",
       "packs": {
         "p08": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Owner's Seal",
@@ -10317,7 +10800,8 @@ window.catalogData = {
       "jaText": "自分の手札を１枚捨てる。フィールド上に存在する、特殊召喚されたモンスターを全て破壊する。",
       "packs": {
         "p08": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [],
       "name": "Special Hurricane",
@@ -10334,7 +10818,8 @@ window.catalogData = {
       "jaText": "「７」が自分フィールド上に表側表示で３枚揃った時、自分はデッキからカードを３枚ドローする。その後全ての「７」を破壊する。このカードがフィールドから墓地へ送られた時、自分は７００ライフポイント回復する。",
       "packs": {
         "p08": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [
         "７"
@@ -10369,7 +10854,8 @@ window.catalogData = {
       "jaText": "自分の手札からモンスターカード１枚を墓地に捨てる。捨てたモンスターよりもレベルが低いモンスター１体を自分フィールド上から選択する。選択したモンスター１体はこのターン２回攻撃をする事ができる。",
       "packs": {
         "p08": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Double Attack",
@@ -10401,7 +10887,8 @@ window.catalogData = {
       "enText": "Select 1 monster on your side of the field to activate this card. While you have 2 or more monsters on your side of the field, and all monsters on your side of the field are in Defense Position, the selected monster gains 700 DEF. When the selected monster is removed from the field, destroy this card.",
       "jaText": "自分フィールド上のモンスター１体を選択して発動する。自分フィールド上にモンスターが２体以上存在し全て守備表示の場合、選択したモンスターの守備力は７００ポイントアップする。選択したモンスターがフィールド上から離れた時、このカードを破壊する。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Impenetrable Formation",
@@ -10418,7 +10905,8 @@ window.catalogData = {
       "jaText": "自分のスタンバイフェイズ毎にサイコロを１回振る。出た目の効果を適用する。１・自分は手札を１枚捨てる。２・相手は手札を１枚捨てる。３・自分はカードを１枚ドローする。４・相手はカードを１枚ドローする。５・相手フィールド上モンスター１体を破壊する。６・このカードを破壊する。",
       "packs": {
         "p08": "Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [
         "デンジャラスマシン ＴＹＰＥ－６",
@@ -10437,7 +10925,8 @@ window.catalogData = {
       "enText": "Each time card(s) are discarded from your hand to the Graveyard by the effect of a card controlled by your opponent, increase your Life Points by 1000 points.",
       "jaText": "相手がコントロールするカードの効果によって、カードが自分の手札から墓地へ捨てられる度に、自分は１０００ライフポイント回復する。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Blessings of the Nile",
@@ -10453,7 +10942,8 @@ window.catalogData = {
       "enText": "Banish 1 card from your Deck, face-up. During your 2nd Standby Phase after this card's activation, add that card to the hand.",
       "jaText": "①：デッキからカード１枚を選んで除外する。このカードの発動後２回目の自分スタンバイフェイズに、この効果で除外されているカードを手札に加える。",
       "packs": {
-        "p08": "Ultra Rare"
+        "p08": "Ultra Rare",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Gold Sarcophagus",
@@ -10470,7 +10960,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨てる。フィールド上のモンスター１体を持ち主のデッキの一番上に戻す。",
       "packs": {
         "p08": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Back to Square One",
@@ -10486,7 +10977,8 @@ window.catalogData = {
       "enText": "The equipped monster gains 800 ATK for each other face-up monster on the field that has the same name it does.",
       "jaText": "フィールド上に表側表示で存在する装備モンスターと同名のモンスター１体につき、装備モンスターの攻撃力は８００ポイントアップする。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Chthonian Alliance",
@@ -10503,7 +10995,8 @@ window.catalogData = {
       "jaText": "①：自分が３０００以上の戦闘ダメージを受けた時に発動できる。お互いのデッキ・墓地のモンスターを全て除外する。",
       "packs": {
         "p08": "Super Rare",
-        "pn19": "Rare"
+        "pn19": "Rare",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Inferno Tempest",
@@ -10520,7 +11013,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨て、自分の墓地のカード１枚を選択して発動できる。選択したカードをデッキの一番上に戻す。",
       "packs": {
         "p08": "Rare",
-        "pn20": "Super Rare"
+        "pn20": "Super Rare",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "A Feather of the Phoenix",
@@ -10536,7 +11030,8 @@ window.catalogData = {
       "enText": "Tribute 2 \"Hydrogeddon\" and 1 \"Oxygeddon\"; Special Summon 1 \"Water Dragon\" from your hand, Deck, or GY.",
       "jaText": "①：自分フィールドの「ハイドロゲドン」２体と「オキシゲドン」１体をリリースして発動できる。自分の手札・デッキ・墓地から「ウォーター・ドラゴン」１体を特殊召喚する。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [
         "ボンディング－Ｈ２Ｏ"
@@ -10555,7 +11050,8 @@ window.catalogData = {
       "jaText": "①：フィールドの裏側表示モンスター１体を対象として発動できる。その裏側表示モンスターを破壊し除外する。除外したモンスターがリバースモンスターだった場合、さらにお互いはお互いのデッキを確認し、その中から自分は除外したモンスターの同名モンスターを全て除外する。",
       "packs": {
         "p08": "Ultra Rare",
-        "pn13": "Super Rare"
+        "pn13": "Super Rare",
+        "ss-p06": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Nobleman of Crossout",
@@ -10572,7 +11068,8 @@ window.catalogData = {
       "jaText": "①：手札を２枚捨て、自分の墓地の魔法カード１枚を対象として発動できる。そのカードを手札に加える。",
       "packs": {
         "p08": "Super Rare",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p12": "Ultra Rare"
       },
       "guideNames": [
         "Excavation of Mage Stones"
@@ -10591,7 +11088,8 @@ window.catalogData = {
       "jaText": "このカードを発動するターン、自分はこのカードの効果以外ではモンスターを召喚・反転召喚・特殊召喚できない。①：自分フィールドに「仔羊トークン」（獣族・地・星１・攻／守０）２体を守備表示で特殊召喚する。",
       "packs": {
         "p08": "Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [
         "Stray Lamps"
@@ -10610,7 +11108,8 @@ window.catalogData = {
       "jaText": "魔法カードを発動するために払うライフポイントが必要なくなる。",
       "packs": {
         "p08": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Spell Economics",
@@ -10627,7 +11126,8 @@ window.catalogData = {
       "jaText": "このカードは発動後、２回目の自分スタンバイフェイズに破壊される。①：このカードの発動時の効果処理として、相手フィールドに表側表示モンスターが存在する場合、そのモンスターを全て裏側守備表示にする。②：このカードが魔法＆罠ゾーンに存在する限り、相手フィールドのモンスターは表示形式を変更できない。",
       "packs": {
         "p08": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Swords of Concealing Light",
@@ -10644,7 +11144,8 @@ window.catalogData = {
       "jaText": "①：相手プレイヤーに握手を申し込む。相手が握手に応じた場合、お互いのLPは、お互いのLPを合計した数値の半分になる。自分の手札に「結束 UNITY」がある場合、そのカードを相手に見せる事ができる。その場合、お互いは握手をして、このカードの効果を適用する。",
       "packs": {
         "p08": "Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [
         "友情 ＹＵ－ＪＹＯ",
@@ -10664,7 +11165,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの表側表示モンスター１体を対象として発動できる。このターンのバトルフェイズ開始時、そのモンスターの攻撃力は、他の自分フィールドの攻撃表示モンスターの攻撃力の合計分、バトルフェイズ終了時までアップする。このターン、対象のモンスターが相手に与える戦闘ダメージは０になり、他の自分のモンスターは攻撃できない。",
       "packs": {
         "p08": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Union Attack",
@@ -10680,7 +11182,8 @@ window.catalogData = {
       "enText": "Add 2 \"LV\" monsters from your Graveyard to your Deck and shuffle it.",
       "jaText": "自分の墓地に存在する「LV」を持つモンスター２体を、自分のデッキに加えてシャッフルする。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "The Graveyard in the Fourth Dimension",
@@ -10697,7 +11200,8 @@ window.catalogData = {
       "jaText": "自分フィールド上の装備モンスターが戦闘によって破壊されこのカードが墓地に送られた時、次の効果から１つを選択して発動する。\n●デッキからカードを１枚ドローする。\n●相手の手札をランダムに１枚墓地に捨てる。",
       "packs": {
         "p08": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [
         "Nacklace of Command"
@@ -10716,7 +11220,8 @@ window.catalogData = {
       "jaText": "自分の墓地に存在するリバース効果モンスター１体をデッキの一番上に戻す。",
       "packs": {
         "p08": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Soul Reversal",
@@ -10732,7 +11237,8 @@ window.catalogData = {
       "enText": "Send 1 face-up \"LV\" monster you control to the GY; Special Summon 1 monster from your hand or Deck that is listed in the sent monster's text, ignoring its Summoning conditions.",
       "jaText": "フィールド上に表側表示で存在する「LV」を持つモンスター１体を墓地へ送り発動する。そのカードに記されているモンスターを、召喚条件を無視して手札またはデッキから特殊召喚する。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Level Up!",
@@ -10748,7 +11254,8 @@ window.catalogData = {
       "enText": "Your opponent draws 2 cards. Special Summon 1 \"LV\" monster from your Graveyard, ignoring the Summoning conditions. The monster that was Special Summoned by this effect cannot attack, nor activate or apply its effect this turn.",
       "jaText": "相手はカードを２枚ドローする。自分の墓地に存在する「LV」を持つモンスター１体を、召喚条件を無視して特殊召喚する。この効果で特殊召喚したモンスターは、このターン攻撃できず効果を発動及び適用する事もできない。",
       "packs": {
-        "p08": "Common"
+        "p08": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Level Modulation",
@@ -10764,7 +11271,8 @@ window.catalogData = {
       "enText": "Activate only when you activate one of your Normal Spell Cards. Discard all the cards in your hand to the Graveyard. The effect of this card becomes the same as the Normal Spell Card.",
       "jaText": "自分の通常魔法発動時に発動する事ができる。手札を全て墓地に捨てる。このカードの効果は、その通常魔法の効果と同じになる。",
       "packs": {
-        "p08": "Rare"
+        "p08": "Rare",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Serial Spell",
@@ -10781,7 +11289,8 @@ window.catalogData = {
       "jaText": "装備魔法カードの発動を無効にし、それを破壊する。",
       "packs": {
         "p09": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Armor Break",
@@ -10798,7 +11307,8 @@ window.catalogData = {
       "jaText": "フィールド上の魔法・罠カード１枚を対象に発動した相手の魔法を、別の正しい対象に移し替える。",
       "packs": {
         "p09": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Fiend's Hand Mirror",
@@ -10815,7 +11325,8 @@ window.catalogData = {
       "jaText": "各ターンのエンドフェイズ時、ターンプレイヤーのフィールド上に表側表示で存在する全てのモンスターの表示形式を変更する。",
       "packs": {
         "p09": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Labyrinth of Nightmare",
@@ -10832,7 +11343,8 @@ window.catalogData = {
       "jaText": "相手モンスターが自分フィールド上モンスターを攻撃する場合、その攻撃を自分ライフへの直接攻撃にする事ができる。",
       "packs": {
         "p09": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [
         "Astral Barrior"
@@ -10851,7 +11363,8 @@ window.catalogData = {
       "jaText": "①：フィールドの攻撃表示の効果モンスターを全て守備表示にする。このターン、この効果で守備表示になったモンスターは元々の守備力が０になり、表示形式を変更できない。",
       "packs": {
         "p09": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [],
       "name": "Curse of Anubis",
@@ -10899,7 +11412,8 @@ window.catalogData = {
       "enText": "When your opponent Sets exactly 1 monster (and no other cards): Target that Set monster and 1 monster you control; destroy those targets, and if you do, banish them.",
       "jaText": "相手がモンスター１体を守備表示でセットした時に発動する事ができる。セットしたそのモンスター１体と自分フィールド上のモンスター１体を破壊してゲームから除外する。",
       "packs": {
-        "p09": "Rare"
+        "p09": "Rare",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "D.D. Trap Hole",
@@ -10916,7 +11430,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に表側表示で存在するモンスター１体を選択する。そのモンスターの攻撃力・守備力は、エンドフェイズ時まで相手の手札の数×２００ポイントアップする。",
       "packs": {
         "p09": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Energy Drain",
@@ -10933,7 +11448,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在する風・水・炎・地属性モンスターを１体ずつ生け贄に捧げて発動する。相手フィールド上に存在するカードを全て破壊する。",
       "packs": {
         "p09": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Elemental Burst",
@@ -10950,7 +11466,8 @@ window.catalogData = {
       "jaText": "相手モンスターが自分フィールド上モンスターを攻撃する場合、ダメージステップ時に発動する事ができる。攻撃を受けた自分モンスターの攻撃力は、自分フィールド上に表側表示で存在する他のモンスター１体の攻撃力分アップする。",
       "packs": {
         "p09": "Common",
-        "pn20": "Rare"
+        "pn20": "Rare",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Covering Fire",
@@ -11031,7 +11548,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨てる。このターンのエンドフェイズ時まで、罠カードを発動する事はできない。",
       "packs": {
         "p09": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Forced Ceasefire",
@@ -11064,7 +11582,8 @@ window.catalogData = {
       "jaText": "自分のデッキのカードを上から３枚確認し、そのカードを好きな順番に入れ替えてデッキの上に戻す。",
       "packs": {
         "p09": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Fruits of Kozaky's Studies",
@@ -11081,7 +11600,8 @@ window.catalogData = {
       "jaText": "セットされたこのカードを破壊したプレイヤーに１０００ポイントダメージを与える。",
       "packs": {
         "p09": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [
         "Kozaky's Spell-Destruction Button"
@@ -11100,7 +11620,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するモンスターを全て表側守備表示にする。",
       "packs": {
         "p09": "Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Desert Sunlight",
@@ -11133,7 +11654,8 @@ window.catalogData = {
       "jaText": "相手の手札制限枚数は５枚までになる。",
       "packs": {
         "p09": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Enervating Mist",
@@ -11166,7 +11688,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時に発動できる。相手フィールドの攻撃表示モンスターを全て破壊する。",
       "packs": {
         "p09": "Ultra Rare",
-        "pn06": "Super Rare"
+        "pn06": "Super Rare",
+        "ss-p04": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Mirror Force",
@@ -11183,7 +11706,8 @@ window.catalogData = {
       "jaText": "相手ターンのみ発動する事ができる。このターン相手モンスターの攻撃は、全てプレイヤーへの直接攻撃になる。",
       "packs": {
         "p09": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Absolute End",
@@ -11200,7 +11724,8 @@ window.catalogData = {
       "jaText": "自分のライフポイントが相手のライフポイントより２０００以上少ない時に発動する事ができる。相手の次のバトルフェイズをスキップする。",
       "packs": {
         "p09": "Super Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Frozen Soul",
@@ -11216,7 +11741,8 @@ window.catalogData = {
       "enText": "When you take battle damage: Discard 1 card; Special Summon 1 monster from your Deck with ATK less than or equal to the battle damage you took, in Attack Position.",
       "jaText": "自分が戦闘ダメージを受けた時、手札を１枚捨てて発動できる。受けたそのダメージの数値以下の攻撃力を持つモンスター１体をデッキから表側攻撃表示で特殊召喚する。",
       "packs": {
-        "p09": "Super Rare"
+        "p09": "Super Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Damage Condenser",
@@ -11233,7 +11759,8 @@ window.catalogData = {
       "jaText": "攻撃力１０００以下のモンスターが召喚・反転召喚・特殊召喚に成功した時に発動できる。その攻撃力１０００以下のモンスターをゲームから除外し、さらに除外したカードと同名カードを相手の手札・デッキから全て除外する。",
       "packs": {
         "p09": "Super Rare",
-        "pn18": "Rare"
+        "pn18": "Rare",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Chain Disappearance",
@@ -11250,7 +11777,8 @@ window.catalogData = {
       "jaText": "相手ターンのメインフェイズ１に自分フィールド上モンスター１体を選択して発動する。選択したモンスターがフィールド上に存在する限り、このターン相手がモンスターで攻撃を行う場合、選択したモンスターを攻撃対象に選択しなければならない。",
       "packs": {
         "p09": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Taunt",
@@ -11266,7 +11794,8 @@ window.catalogData = {
       "enText": "Excavate the top card of your opponent's Deck, and if it is a monster that can be Normal Summoned/Set, Special Summon it to your field. Otherwise, add that card to your opponent's hand.",
       "jaText": "相手のデッキの一番上のカードを１枚めくる。めくったカードが通常召喚可能なモンスターだった場合、自分フィールド上に特殊召喚する。それ以外のカードだった場合、そのカードを相手の手札に加える。",
       "packs": {
-        "p09": "Rare"
+        "p09": "Rare",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Conscription",
@@ -11315,7 +11844,8 @@ window.catalogData = {
       "jaText": "自分フィールド上の表側表示モンスター１体を破壊し、お互いに１０００ポイントダメージを受ける。",
       "packs": {
         "p09": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Destruction Ring",
@@ -11347,7 +11877,8 @@ window.catalogData = {
       "enText": "Pay 1000 Life Points. Negate the Summon of a monster that has the same Type as a monster on the field, and destroy it.",
       "jaText": "①：自分か相手がモンスターを召喚・反転召喚・特殊召喚する際に、１０００LPを払って発動できる。そのモンスターと同じ種族の他のモンスターがフィールドに存在する場合、その召喚・反転召喚・特殊召喚を無効にし、そのモンスターを破壊する。",
       "packs": {
-        "p09": "Rare"
+        "p09": "Rare",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "The Selection",
@@ -11363,7 +11894,8 @@ window.catalogData = {
       "enText": "When your opponent has 4 cards in their hand: Activate 1 of these effects.●Your opponent cannot draw during their next Draw Phase.●Your opponent cannot activate Spell/Trap Cards this turn.",
       "jaText": "相手の手札が４枚の時、次の効果から１つを選択して発動する。\n●相手は次のドローフェイズにカードをドローできない。\n●このターン相手は魔法・罠カードを発動できない。",
       "packs": {
-        "p09": "Common"
+        "p09": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Penalty Game!",
@@ -11379,7 +11911,8 @@ window.catalogData = {
       "enText": "Each time your opponent declares a face-up Defense Position monster as an attack target, toss a coin and call it. If you call it right, change the targeted monster to Attack Position. If you call it wrong, the controller of this card takes damage equal to the amount that the ATK of the attacking monster is higher than the DEF of the attack target.",
       "jaText": "相手プレイヤーが表側守備表示モンスターに対して攻撃宣言をする度に、コイントスで裏表を当てる。当たった場合、攻撃対象となった表側守備表示モンスターを攻撃表示にする。ハズレの場合、攻撃モンスターの攻撃力が攻撃対象のモンスターの守備力を越えた数値分だけこのカードのコントローラーはダメージを受ける。",
       "packs": {
-        "p09": "Common"
+        "p09": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Prepare to Strike Back",
@@ -11396,7 +11929,8 @@ window.catalogData = {
       "jaText": "ライフポイントを半分払う。以下の条件が当てはまり、適用できる効果を選択して発動する。\n●自分の墓地に「友情 YU－JYO」が存在する場合、相手プレイヤーはターン終了時までモンスターのセット・召喚・反転召喚・特殊召喚・効果モンスターの効果発動ができなくなる。\n●自分の墓地に「結束 UNITY」が存在する場合、ターン終了時まで相手フィールド上の魔法・罠の効果を無効にし、さらに相手プレイヤーは魔法・罠の発動・セットができなくなる。",
       "packs": {
         "p09": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [
         "Jedgemend of Pharaoh"
@@ -11415,7 +11949,8 @@ window.catalogData = {
       "jaText": "①：風・水・炎・地属性モンスターがフィールドに全て存在する場合に発動できる。以下の効果から１つを選んで適用する。\n●相手フィールドのモンスターを全て破壊する。\n●相手フィールドの魔法・罠カードを全て破壊する。\n●相手の手札をランダムに２枚選んで捨てる。\n●自分はデッキから２枚ドローする。",
       "packs": {
         "p09": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Fuh-Rin-Ka-Zan",
@@ -11431,7 +11966,8 @@ window.catalogData = {
       "enText": "When a monster you control is destroyed by battle and sent to the GY: Each player targets 1 monster in their GY; each player Special Summons their monster in Defense Position, but those monsters cannot change their battle positions.",
       "jaText": "自分フィールド上に存在するモンスターが戦闘によって破壊され墓地へ送られた時に発動する事ができる。自分と相手はそれぞれの墓地からモンスター１体を選択し、守備表示でフィールド上に特殊召喚する。この効果で特殊召喚したモンスターは、フィールド上に表側表示で存在する限り表示形式を変更できない。",
       "packs": {
-        "p09": "Common"
+        "p09": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "The Grave of Enkindling",
@@ -11448,7 +11984,8 @@ window.catalogData = {
       "jaText": "①：手札を１枚捨て、相手フィールドのカード１枚を対象として発動できる。その相手のカードを持ち主のデッキの一番上に戻す。",
       "packs": {
         "p09": "Ultra Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Phoenix Wing Wind Blast",
@@ -11464,7 +12001,8 @@ window.catalogData = {
       "enText": "You can only activate this card in response to the activation of an effect that would return this card from the field to the hand. Draw 2 cards from your Deck and discard 1 card from your hand.",
       "jaText": "セットされたこのカードを手札に戻す効果が発動した時に発動する事ができる。自分のデッキからカードを２枚ドローし、その後手札を１枚捨てる。",
       "packs": {
-        "p09": "Common"
+        "p09": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Treasure Map",
@@ -11481,7 +12019,8 @@ window.catalogData = {
       "jaText": "５００ライフポイントを払う。相手の手札と相手フィールド上のセットされたカードを全て確認する。",
       "packs": {
         "p09": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Mind Haxorz",
@@ -11498,7 +12037,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨てる。フィールド上に表側表示で存在する永続魔法カードを全て破壊する。",
       "packs": {
         "p09": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p18": "Super Rare"
       },
       "guideNames": [],
       "name": "Spell Purification",
@@ -11515,7 +12055,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するモンスター１体の守備力は、エンドフェイズ終了時まで０になる。",
       "packs": {
         "p09": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Micro Ray",
@@ -11531,7 +12072,8 @@ window.catalogData = {
       "enText": "When your opponent activates a Normal Spell Card: Pay 1000 LP; the activated effect of that Normal Spell becomes \"Your opponent discards 1 random card\".",
       "jaText": "相手の通常魔法発動時に１０００ライフポイントを払って発動する事ができる。その時相手が発動した通常魔法の効果は、「相手はランダムに手札を１枚捨てる」となる。",
       "packs": {
-        "p09": "Common"
+        "p09": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Dark Deal",
@@ -11580,7 +12122,8 @@ window.catalogData = {
       "jaText": "①：このターン、サイコロを振る効果を適用する際に１度だけ、サイコロを振り直す事ができる。",
       "packs": {
         "p09": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Dice Re-Roll",
@@ -11613,7 +12156,8 @@ window.catalogData = {
       "jaText": "自分の手札のモンスターカードを１枚選択して相手に見せ、サイコロを１回振る。１の目が出た場合、選択したモンスターを墓地へ送る。２～６の目が出た場合、このターンのエンドフェイズ時までこのモンスターは出た目のレベルになる。",
       "packs": {
         "p09": "Super Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Level Conversion Lab",
@@ -11629,7 +12173,8 @@ window.catalogData = {
       "enText": "Select 1 face-up monster you control. Send 1 card from your Deck to the Graveyard with the same name as the selected card.",
       "jaText": "自分フィールド上に表側表示で存在するモンスター１体を選択する。自分のデッキから選択したカードと同名カード１枚を墓地へ送る。",
       "packs": {
-        "p09": "Common"
+        "p09": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Next to be Lost",
@@ -12841,7 +13386,8 @@ window.catalogData = {
       "enText": "Target up to 3 banished monsters; return them to the GY.",
       "jaText": "①：除外されている自分及び相手のモンスターの中から合計３体まで対象として発動できる。そのモンスターを墓地に戻す。",
       "packs": {
-        "p10": "Super Rare"
+        "p10": "Super Rare",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Burial from a Different Dimension",
@@ -12953,7 +13499,8 @@ window.catalogData = {
       "enText": "Select 1 monster on the field. If it is changed to Defense Position this turn, draw 1 card.",
       "jaText": "フィールド上のモンスター１体を選択する。このターン選択したモンスターが守備表示になった場合、自分のデッキからカードを１枚ドローする。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Guard Penalty",
@@ -12969,7 +13516,8 @@ window.catalogData = {
       "enText": "Pay 500 LP; remove all counters on the field.",
       "jaText": "５００ライフポイントを払う。フィールド上に存在する全てのカウンターを取り除く。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Counter Cleaner",
@@ -13193,7 +13741,8 @@ window.catalogData = {
       "enText": "Activate only while there are 3 Monster Cards with the same name in your Graveyard. Select 1 of those monsters, Special Summon it, and equip it with this card. When this card is destroyed, destroy the equipped monster.",
       "jaText": "自分の墓地に同名モンスターカードが３枚存在する時に発動する事ができる。そのモンスター１体を選択して自分フィールド上に特殊召喚し、このカードを装備する。このカードが破壊された時、装備モンスターを破壊する。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Symbol of Heritage",
@@ -13257,7 +13806,8 @@ window.catalogData = {
       "enText": "When this face-down card is destroyed and sent to the Graveyard by the effect of a Spell or Trap Card controlled by your opponent, select 1 Quick-Play Spell Card from your Deck and Set it after showing it to your opponent.",
       "jaText": "相手がコントロールする魔法・罠カードの効果によってセットされたこのカードが破壊され墓地へ送られた時、デッキから速攻魔法カード１枚を選択してお互いに確認し自分フィールド上にセットする。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Spell Calling",
@@ -13290,7 +13840,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドの守備力が一番高いモンスター１体を破壊する。",
       "packs": {
         "p10": "Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Super Rare"
       },
       "guideNames": [],
       "name": "Smashing Ground",
@@ -13306,7 +13857,8 @@ window.catalogData = {
       "enText": "During the Main Phase: The turn player can activate these effect(s).●Pay 1000 LP; immediately after this effect resolves, Normal Summon 1 monster from your hand that requires 1 Tribute, without Tributing.●Pay 2000 LP; immediately after this effect resolves, Normal Summon 1 monster from your hand that requires 2 Tributes, without Tributing.(This is their one Normal Summon/Set for that turn.)",
       "jaText": "①：お互いのプレイヤーは、自身のメインフェイズに以下の効果から１つを選択して発動できる。\n●１０００LPを払って発動できる。１体のリリースを必要とする手札のモンスター１体の、１ターンに１回の通常召喚をリリースなしで行う。\n●２０００LPを払って発動できる。２体のリリースを必要とする手札のモンスター１体の、１ターンに１回の通常召喚をリリースなしで行う。",
       "packs": {
-        "p10": "Rare"
+        "p10": "Rare",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Mausoleum of the Emperor",
@@ -13354,7 +13906,8 @@ window.catalogData = {
       "enText": "The controller of this card pays 500 Life Points during each of their Standby Phases (this is not optional). Monster Cards that would be returned from the field to the hand are removed from play instead.",
       "jaText": "このカードがフィールド上に存在する限り、フィールド上から手札に戻るモンスターカードは手札に戻らずゲームから除外される。このカードのコントローラーは自分のスタンバイフェイズ毎に５００ライフポイントを払う。この時に５００ライフポイント払えない場合はこのカードを破壊する。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Degenerate Circuit",
@@ -13435,7 +13988,8 @@ window.catalogData = {
       "jaText": "①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターを裏側守備表示にする。",
       "packs": {
         "p10": "Ultra Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Super Rare"
       },
       "guideNames": [],
       "name": "Book of Moon",
@@ -13515,7 +14069,8 @@ window.catalogData = {
       "enText": "Target 5 monsters in your GY; shuffle all 5 into the Deck, then draw 2 cards.",
       "jaText": "①：自分の墓地のモンスター５体を対象として発動できる。そのモンスター５体をデッキに戻す。その後、自分は２枚ドローする。",
       "packs": {
-        "p10": "Super Rare"
+        "p10": "Super Rare",
+        "ss-p21": "Super Rare"
       },
       "guideNames": [],
       "name": "Pot of Avarice",
@@ -13611,7 +14166,8 @@ window.catalogData = {
       "enText": "If your opponent controls monsters in all of their Main Monster Zones: Destroy all monsters your opponent controls.",
       "jaText": "相手フィールド上のモンスターカードゾーン全てにモンスターが存在している時に発動する事ができる。相手フィールド上に存在する全てのモンスターを破壊する。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Flash of the Forbidden Spell",
@@ -13627,7 +14183,8 @@ window.catalogData = {
       "enText": "When a Trap effect that inflicts damage is activated: Make that effect damage 0.",
       "jaText": "罠カードの効果によるダメージを０にする。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p22": "Rare"
       },
       "guideNames": [],
       "name": "Ring of Defense",
@@ -13691,7 +14248,8 @@ window.catalogData = {
       "enText": "Select 1 monster you control and send it to the Graveyard, and send 1 random card in your opponent's hand to the Graveyard.",
       "jaText": "自分フィールド上に存在するモンスター１体を選択して発動する。選択した自分のモンスターを墓地へ送り、相手の手札をランダムに１枚墓地へ送る。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Ruthless Denial",
@@ -13739,7 +14297,8 @@ window.catalogData = {
       "enText": "Select 1 face-up \"LV\" monster on the field to activate this card. Return the selected card to its owner's Deck and Special Summon 1 monster from the owner's Graveyard to their side of the field with the same name but lower \"LV\" (ignoring the Summoning conditions).",
       "jaText": "フィールド上の「LV」と名のついたモンスター１体を選択して発動できる。選択したモンスターを持ち主のデッキに戻し、持ち主の墓地からそのモンスターのカード名が含まれる「LV」の低いモンスター１体を選び、特殊召喚条件を無視して持ち主のフィールド上に特殊召喚する。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Level Down!?",
@@ -13803,7 +14362,8 @@ window.catalogData = {
       "enText": "Discard 1 card, then target 1 face-up monster your opponent controls; banish that target, then banish all cards with the same name as that monster from your opponent's GY.",
       "jaText": "①：手札を１枚捨て、相手フィールドの表側表示モンスター１体を対象として発動できる。その相手の表側表示モンスターを除外する。この効果で除外したカードの同名カードが相手の墓地に存在する場合、さらにその同名カードを全て除外する。",
       "packs": {
-        "p10": "Rare"
+        "p10": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Karma Cut",
@@ -13996,7 +14556,8 @@ window.catalogData = {
       "jaText": "①：モンスターが召喚・反転召喚・特殊召喚された時に発動できる。フィールドのモンスターを全て破壊する。",
       "packs": {
         "p10": "Ultra Rare",
-        "pn13": "Super Rare"
+        "pn13": "Super Rare",
+        "ss-p06": "Super Rare"
       },
       "guideNames": [],
       "name": "Torrential Tribute",
@@ -14060,7 +14621,8 @@ window.catalogData = {
       "enText": "Target 1 face-up monster you control; destroy that target, then add 1 card with the same name as the destroyed card from your Deck to your hand.",
       "jaText": "自分フィールド上に表側表示で存在するモンスター１体を選択して破壊する。その後、デッキから破壊したカードと同名のカード１枚を手札に加える。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Generation Shift",
@@ -14108,7 +14670,8 @@ window.catalogData = {
       "enText": "If your opponent controls a card in each of their Spell & Trap Zones: Destroy all cards in their Spell & Trap Zones.",
       "jaText": "相手の魔法＆罠カードゾーン全てにカードが存在する場合に発動できる。相手の魔法＆罠カードゾーンのカードを全て破壊する。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Straight Flush",
@@ -14172,7 +14735,8 @@ window.catalogData = {
       "enText": "Activate only when an effect that inflicts damage is activated. Negate its activation and effect, and each player draws 1 card.",
       "jaText": "ダメージを与える効果が発動した時に発動する事ができる。その発動と効果を無効にし、お互いのプレイヤーはカードを１枚ドローする。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Damage Polarizer",
@@ -14366,7 +14930,8 @@ window.catalogData = {
       "enText": "Activate only when an effect that inflicts damage is activated. Negate its activation and effect, and randomly send 1 Fusion Monster from your Extra Deck to the Graveyard.",
       "jaText": "ダメージを与える効果が発動した時に発動する事ができる。その発動と効果を無効にし、自分の融合デッキからランダムに融合モンスター１体を墓地へ送る。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Fusion Guard",
@@ -14526,7 +15091,8 @@ window.catalogData = {
       "enText": "Activate only when the difference between both players' Life Points is 8000 or more. Both players' Life Points become 3000.",
       "jaText": "お互いのライフポイントに８０００ポイント以上の差があった場合に発動する事ができる。お互いのライフポイントは３０００になる。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Life Equalizer",
@@ -14558,7 +15124,8 @@ window.catalogData = {
       "enText": "Activate only during the End Phase. You can return up to 3 monsters destroyed this turn from the Graveyard to their owners' Decks.",
       "jaText": "エンドフェイズ時に発動する事ができる。このターンに破壊され墓地に存在するモンスターを３体まで持ち主のデッキに戻す事ができる。",
       "packs": {
-        "p10": "Common"
+        "p10": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Return Soul",
@@ -14591,7 +15158,8 @@ window.catalogData = {
       "jaText": "①：自分の墓地のモンスター１体を対象としてこのカードを発動できる。そのモンスターを攻撃表示で特殊召喚する。このカードがフィールドから離れる時にそのモンスターは破壊される。そのモンスターが破壊される時にこのカードは破壊される。",
       "packs": {
         "p10": "Ultra Rare",
-        "pn08": "Super Rare"
+        "pn08": "Super Rare",
+        "ss-p06": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Call of the Haunted",
@@ -14634,7 +15202,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Exarion Universe",
@@ -14676,7 +15245,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p11": "Rare"
+        "p11": "Rare",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Fusilier Dragon, the Dual-Mode Beast",
@@ -14697,7 +15267,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Gyaku-Gire Panda",
@@ -14719,7 +15290,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Kryuel",
@@ -14762,7 +15334,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Chiron the Mage",
@@ -14826,7 +15399,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn09": "Rare"
+        "pn09": "Rare",
+        "ss-p15": "Rare"
       },
       "guideNames": [],
       "name": "Goblin Attack Force",
@@ -14847,7 +15421,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p11": "Super Rare"
+        "p11": "Super Rare",
+        "ss-p25": "Super Rare"
       },
       "guideNames": [],
       "name": "Cyber Dragon",
@@ -14910,7 +15485,8 @@ window.catalogData = {
         "def": 1800
       },
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Cyber Laser Dragon",
@@ -15017,7 +15593,8 @@ window.catalogData = {
         "def": 4000
       },
       "packs": {
-        "p11": "Rare"
+        "p11": "Rare",
+        "ss-p23": "Ultra Rare"
       },
       "guideNames": [],
       "name": "The Wicked Dreadroot",
@@ -15083,7 +15660,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "Gilasaurus",
@@ -15126,7 +15704,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Jirai Gumo",
@@ -15232,7 +15811,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Dark Jeroid",
@@ -15380,7 +15960,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn12": "Rare"
+        "pn12": "Rare",
+        "ss-p16": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Exiled Force",
@@ -15401,7 +15982,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p23": "Rare"
       },
       "guideNames": [
         "忍者マスター ＳＡＳＵＫＥ"
@@ -15446,7 +16028,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Patrician of Darkness",
@@ -15468,7 +16051,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn20": "Rare"
+        "pn20": "Rare",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Berserk Gorilla",
@@ -15490,7 +16074,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Byser Shock",
@@ -15511,7 +16096,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p22": "Rare"
       },
       "guideNames": [],
       "name": "Hydrogeddon",
@@ -15554,7 +16140,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Rare",
-        "pn14": "Ultra Rare"
+        "pn14": "Ultra Rare",
+        "ss-p18": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Vampire Lord",
@@ -15575,7 +16162,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p11": "Rare"
+        "p11": "Rare",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Mataza the Zapper",
@@ -15638,7 +16226,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p11": "Rare"
+        "p11": "Rare",
+        "ss-p20": "Super Rare"
       },
       "guideNames": [],
       "name": "Blowback Dragon",
@@ -15659,7 +16248,8 @@ window.catalogData = {
         "def": 600
       },
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Proto-Cyber Dragon",
@@ -15744,7 +16334,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p12": "Super Rare"
       },
       "guideNames": [],
       "name": "The Fiend Megacyber",
@@ -15766,7 +16357,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Viser Des",
@@ -15830,7 +16422,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "Mad Sword Beast",
@@ -15852,7 +16445,8 @@ window.catalogData = {
       },
       "packs": {
         "p11": "Common",
-        "pn10": "Rare"
+        "pn10": "Rare",
+        "ss-p11": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Barrel Dragon",
@@ -15936,7 +16530,8 @@ window.catalogData = {
         "def": "?"
       },
       "packs": {
-        "p11": "Rare"
+        "p11": "Rare",
+        "ss-p26": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Chimeratech Overdragon",
@@ -15957,7 +16552,8 @@ window.catalogData = {
         "def": 2800
       },
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p25": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Cyber End Dragon",
@@ -15978,7 +16574,8 @@ window.catalogData = {
         "def": 2100
       },
       "packs": {
-        "p11": "Rare"
+        "p11": "Rare",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Cyber Twin Dragon",
@@ -16010,7 +16607,8 @@ window.catalogData = {
       "enText": "Fusion Summon 1 DARK Machine Fusion Monster from your Extra Deck, by banishing Fusion Materials mentioned on it from your field or GY.",
       "jaText": "①：自分のフィールド・墓地のモンスターを融合素材として除外し、機械族・闇属性の融合モンスター１体を融合召喚する。",
       "packs": {
-        "p11": "Super Rare"
+        "p11": "Super Rare",
+        "ss-p26": "Super Rare"
       },
       "guideNames": [],
       "name": "Overload Fusion",
@@ -16027,7 +16625,8 @@ window.catalogData = {
       "jaText": "①：自分のLPが相手より少ない場合、装備モンスターの攻撃力は元々の攻撃力の倍になる。自分のLPが相手より多い場合、装備モンスターの攻撃力は元々の攻撃力の半分になる。",
       "packs": {
         "p11": "Ultra Rare",
-        "pn09": "Rare"
+        "pn09": "Rare",
+        "ss-p04": "Super Rare"
       },
       "guideNames": [],
       "name": "Megamorph",
@@ -16092,7 +16691,8 @@ window.catalogData = {
       "jaText": "このカードを発動するターン、自分はバトルフェイズを行えない。①：相手フィールドのモンスター１体を対象として発動できる。このターン、自分がモンスターをリリースする場合、自分フィールドのモンスター１体の代わりに対象の相手のモンスターをリリースしなければならない。",
       "packs": {
         "p11": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Soul Exchange",
@@ -16109,7 +16709,8 @@ window.catalogData = {
       "jaText": "①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの元々の攻撃力はターン終了時まで半分になる。",
       "packs": {
         "p11": "Rare",
-        "pn06": "Rare"
+        "pn06": "Rare",
+        "ss-p09": "Super Rare"
       },
       "guideNames": [
         "Collapse"
@@ -16144,7 +16745,8 @@ window.catalogData = {
       "jaText": "①：装備モンスターの攻撃力・守備力は、自分フィールドの表側表示モンスターの数×８００アップする。",
       "packs": {
         "p11": "Rare",
-        "pn18": "Super Rare"
+        "pn18": "Super Rare",
+        "ss-p12": "Ultra Rare"
       },
       "guideNames": [],
       "name": "United We Stand",
@@ -16161,7 +16763,8 @@ window.catalogData = {
       "jaText": "①：装備モンスターの攻撃力は１０００アップする。②：このカードがフィールドから墓地へ送られた時、自分フィールドのモンスター１体をリリースして発動できる。このカードをデッキの一番上に戻す。",
       "packs": {
         "p11": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p01": "Super Rare"
       },
       "guideNames": [],
       "name": "Axe of Despair",
@@ -16194,7 +16797,8 @@ window.catalogData = {
       "jaText": "①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの攻撃力はターン終了時まで７００アップする。",
       "packs": {
         "p11": "Rare",
-        "pn02": "Rare"
+        "pn02": "Rare",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Rush Recklessly",
@@ -16211,7 +16815,8 @@ window.catalogData = {
       "jaText": "装備モンスターの攻撃力は４００ポイントアップする。装備モンスターが守備表示モンスターを攻撃した時、その守備力を攻撃力が超えていれば、その数値だけ相手ライフに戦闘ダメージを与える。このカードがフィールド上から離れた時、装備モンスターをゲームから除外する。",
       "packs": {
         "p11": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p11": "Super Rare"
       },
       "guideNames": [],
       "name": "Big Bang Shot",
@@ -16228,7 +16833,8 @@ window.catalogData = {
       "jaText": "①：フィールドの表側表示モンスター２体を対象として発動できる。ターン終了時まで、対象のモンスター１体の攻撃力を半分にし、その数値分もう１体のモンスターの攻撃力をアップする。",
       "packs": {
         "p11": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Riryoku",
@@ -16244,7 +16850,8 @@ window.catalogData = {
       "enText": "Tribute 2 \"Cyber Dragons\". Special Summon 1 \"Cyber Laser Dragon\" from your hand, Deck, or Graveyard.",
       "jaText": "自分フィールド上の「サイバー・ドラゴン」２体を生け贄に捧げて発動する。自分の手札・デッキ・墓地から「サイバー・レーザー・ドラゴン」１体を特殊召喚する。",
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Photon Generator Unit",
@@ -16261,7 +16868,8 @@ window.catalogData = {
       "jaText": "①：装備モンスターの攻撃力・守備力は、自分フィールドの魔法・罠カードの数×５００アップする。",
       "packs": {
         "p11": "Rare",
-        "pn17": "Rare"
+        "pn17": "Rare",
+        "ss-p08": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Mage Power",
@@ -16294,7 +16902,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの表側表示モンスター１体を対象として発動できる。その自分の表側表示モンスターをエンドフェイズまで除外する。",
       "packs": {
         "p11": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Interdimensional Matter Transporter",
@@ -16343,7 +16952,8 @@ window.catalogData = {
       "jaText": "このカードのコントローラーは自分スタンバイフェイズ毎に２０００LPを払う。またはLPを払わずにこのカードを破壊する。①：このカードが魔法＆罠ゾーンに存在する限り、相手の攻撃モンスターの攻撃力は半分になる。",
       "packs": {
         "p11": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p06": "Rare"
       },
       "guideNames": [
         "Mirro Wall"
@@ -16362,7 +16972,8 @@ window.catalogData = {
       "jaText": "①：以下の効果から１つ、または両方を選択してこのカードを発動できる。\n●相手モンスターの攻撃宣言時に、その攻撃モンスター１体を対象として発動できる。その攻撃モンスターを守備表示にする。\n●自分フィールドの表側表示モンスター１体を対象として発動できる。このカードを攻撃力５００アップの装備カード扱いとして、その自分のモンスターに装備する。",
       "packs": {
         "p11": "Rare",
-        "pn04": "Ultra Rare"
+        "pn04": "Ultra Rare",
+        "ss-p02": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Kunai with Chain",
@@ -16379,7 +16990,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの表側表示モンスターは、攻撃表示になり、表示形式を変更できない。",
       "packs": {
         "p11": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Final Attack Orders",
@@ -16460,7 +17072,8 @@ window.catalogData = {
       "jaText": "相手の攻撃宣言時に発動する事ができる。自分フィールド上の表側表示モンスター１体を選択する。発動ターン相手は選択したモンスターしか攻撃対象にできず、全ての表側攻撃表示モンスターで選択したモンスターを攻撃しなければならない。",
       "packs": {
         "p11": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Staunch Defender",
@@ -16477,7 +17090,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時に発動できる。自分の手札１枚を相手がランダムに選ぶ。それがモンスターだった場合、自分フィールドに特殊召喚し、違った場合は墓地へ送る。",
       "packs": {
         "p11": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "A Hero Emerges",
@@ -16526,7 +17140,8 @@ window.catalogData = {
       "jaText": "①：フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。このカードを攻撃力・守備力３００アップの装備カード扱いでそのモンスターに装備する。\n②：このカードの効果でこのカードを装備したモンスターの攻撃力は、モンスターに攻撃するダメージ計算時のみ、その攻撃対象モンスターの攻撃力の半分だけアップする。",
       "packs": {
         "p11": "Rare",
-        "pn03": "Super Rare"
+        "pn03": "Super Rare",
+        "ss-p05": "Super Rare"
       },
       "guideNames": [],
       "name": "Metalmorph",
@@ -16543,7 +17158,8 @@ window.catalogData = {
       "jaText": "このターン自分のモンスターが守備表示モンスターを攻撃した時にその守備力を攻撃力が越えていれば、その数値だけ相手に戦闘ダメージを与える。",
       "packs": {
         "p11": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Meteorain",
@@ -16559,7 +17175,8 @@ window.catalogData = {
       "enText": "Discard 1 card, then target 1 face-up monster on the field; that target gains 1500 ATK until the end of this turn.",
       "jaText": "①：手札を１枚捨て、フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの攻撃力はターン終了時まで１５００アップする。",
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Rising Energy",
@@ -16591,7 +17208,8 @@ window.catalogData = {
       "enText": "Change all face-up Level 3 or lower monsters to Attack Position.",
       "jaText": "フィールド上に表側表示で存在するレベル３以下のモンスターは全て攻撃表示になる。",
       "packs": {
-        "p11": "Common"
+        "p11": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [
         "レベル制限Ａ地区"
@@ -16610,7 +17228,8 @@ window.catalogData = {
       "jaText": "手札からカードを１枚捨てる。ターン終了時まで相手フィールド上の全モンスターの攻撃力・守備力は５００ポイントダウンする。",
       "packs": {
         "p11": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Curse of Aging",
@@ -16655,7 +17274,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Invitation to a Dark Sleep",
@@ -16719,7 +17339,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Rare",
-        "pn16": "Rare"
+        "pn16": "Rare",
+        "ss-p16": "Super Rare"
       },
       "guideNames": [],
       "name": "Guardian Sphinx",
@@ -16762,7 +17383,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Super Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p14": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Morphing Jar #2",
@@ -16847,7 +17469,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Rare",
-        "pn04": "Super Rare"
+        "pn04": "Super Rare",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Wall of Illusion",
@@ -16952,7 +17575,8 @@ window.catalogData = {
         "def": 200
       },
       "packs": {
-        "p12": "Rare"
+        "p12": "Rare",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Raging Flame Sprite",
@@ -16974,7 +17598,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn15": "Super Rare"
+        "pn15": "Super Rare",
+        "ss-p10": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Satellite Cannon",
@@ -17038,7 +17663,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [
         "Ｘ・Ｅ・Ｎ・Ｏ"
@@ -17125,7 +17751,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Timeater",
@@ -17147,7 +17774,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Ultra Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Super Rare"
       },
       "guideNames": [],
       "name": "Spirit Reaper",
@@ -17232,7 +17860,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Dream Clown",
@@ -17254,7 +17883,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Ultra Rare",
-        "pn14": "Super Rare"
+        "pn14": "Super Rare",
+        "ss-p18": "Super Rare"
       },
       "guideNames": [
         "Night Assaliant"
@@ -17278,7 +17908,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Newdoria",
@@ -17364,7 +17995,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Rare",
-        "pn01": "Super Rare"
+        "pn01": "Super Rare",
+        "ss-p08": "Super Rare"
       },
       "guideNames": [],
       "name": "Man-Eater Bug",
@@ -17428,7 +18060,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Super Rare",
-        "pn06": "Super Rare"
+        "pn06": "Super Rare",
+        "ss-p09": "Super Rare"
       },
       "guideNames": [],
       "name": "Penguin Soldier",
@@ -17450,7 +18083,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Penguin Knight",
@@ -17472,7 +18106,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn08": "Rare"
+        "pn08": "Rare",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "Obnoxious Celtic Guard",
@@ -17494,7 +18129,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Crass Clown",
@@ -17516,7 +18152,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Ultra Rare",
-        "pn17": "Super Rare"
+        "pn17": "Super Rare",
+        "ss-p21": "Super Rare"
       },
       "guideNames": [],
       "name": "Marshmallon",
@@ -17689,7 +18326,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p14": "Super Rare"
       },
       "guideNames": [],
       "name": "Revival Jam",
@@ -17711,7 +18349,8 @@ window.catalogData = {
       },
       "packs": {
         "p12": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p15": "Super Rare"
       },
       "guideNames": [],
       "name": "Rocket Warrior",
@@ -17728,7 +18367,8 @@ window.catalogData = {
       "jaText": "このカードは発動後、フィールドに残り続け、相手ターンで数えて２ターン後の相手エンドフェイズに破壊される。①：このカードが魔法＆罠ゾーンに存在する限り、モンスターは攻撃できない。",
       "packs": {
         "p12": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Nightmare's Steelcage",
@@ -17745,7 +18385,8 @@ window.catalogData = {
       "jaText": "お互いのプレイヤーはそれぞれの墓地のモンスター１体を選択し、それぞれのフィールド上に裏側守備表示でセットする。",
       "packs": {
         "p12": "Rare",
-        "pn07": "Rare"
+        "pn07": "Rare",
+        "ss-p07": "Super Rare"
       },
       "guideNames": [],
       "name": "The Shallow Grave",
@@ -17762,7 +18403,8 @@ window.catalogData = {
       "jaText": "①：お互いのプレイヤーはバトルフェイズにモンスター１体でしか攻撃できない。",
       "packs": {
         "p12": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "The Dark Door",
@@ -17779,7 +18421,8 @@ window.catalogData = {
       "jaText": "自分の墓地に魔法カードが存在しない場合、お互いのプレイヤーはバトルフェイズを行う事ができない。",
       "packs": {
         "p12": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [
         "D. D. Borderline"
@@ -17830,7 +18473,8 @@ window.catalogData = {
       "jaText": "召喚・反転召喚・特殊召喚されたモンスターは、そのターンに攻撃する事ができない。",
       "packs": {
         "p12": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Vengeful Bog Spirit",
@@ -17847,7 +18491,8 @@ window.catalogData = {
       "jaText": "攻撃された守備表示モンスターの守備力が相手攻撃モンスターの攻撃力を越えていた場合、その攻撃モンスターを破壊する。",
       "packs": {
         "p12": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Continuous Destruction Punch",
@@ -17864,7 +18509,8 @@ window.catalogData = {
       "jaText": "カード名を１つ宣言してこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、宣言されたカード名を元々のカード名とするお互いのカードに以下を適用する（この効果の適用前からフィールドに存在するカードには適用されない）。\n●フィールドに出す事ができない。\n●カードの発動及び効果の発動と適用ができない。\n●通常召喚・反転召喚・特殊召喚できない。\n●攻撃及び表示形式の変更ができない。\n●素材を必要とする特殊召喚のための素材にできない。",
       "packs": {
         "p12": "Rare",
-        "pn08": "Rare"
+        "pn08": "Rare",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "Prohibition",
@@ -17881,7 +18527,8 @@ window.catalogData = {
       "jaText": "レベル１のモンスターのみ装備可能。装備モンスターは相手プレイヤーに直接攻撃をする事ができる。",
       "packs": {
         "p12": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "Opti-Camouflage Armor",
@@ -17898,7 +18545,8 @@ window.catalogData = {
       "jaText": "使用していないメインモンスターゾーンを２ヵ所指定してこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、指定したゾーンは使用できない。",
       "packs": {
         "p12": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [],
       "name": "Ground Collapse",
@@ -17915,7 +18563,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側守備表示で存在する全てのモンスターの守備力は５００ポイントアップする。",
       "packs": {
         "p12": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Chorus of Sanctuary",
@@ -17932,7 +18581,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する、「罠の効果を無効にする効果」を持つカード１枚を破壊する。",
       "packs": {
         "p12": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Double Snare",
@@ -17949,7 +18599,8 @@ window.catalogData = {
       "jaText": "お互いのプレイヤーは５００ライフポイントを払わなければ、攻撃宣言をする事ができない。",
       "packs": {
         "p12": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Toll",
@@ -17966,7 +18617,8 @@ window.catalogData = {
       "jaText": "召喚・反転召喚・特殊召喚に成功したモンスターは守備表示になる。",
       "packs": {
         "p12": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Stumbling",
@@ -17983,7 +18635,8 @@ window.catalogData = {
       "jaText": "このカードは発動後、フィールドに残り続け、相手ターンで数えて３ターン後の相手エンドフェイズに破壊される。\n①：このカードの発動時の効果処理として、相手フィールドに裏側表示モンスターが存在する場合、それらを全て表側表示にする。\n②：このカードが魔法＆罠ゾーンに存在する限り、相手モンスターは攻撃宣言できない。",
       "packs": {
         "p12": "Ultra Rare",
-        "pn02": "Super Rare"
+        "pn02": "Super Rare",
+        "ss-p01": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Swords of Revealing Light",
@@ -18000,7 +18653,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する攻撃力１５００以上のモンスターは攻撃宣言をする事ができない。このカードのコントローラーは自分のスタンバイフェイズ毎に１００ライフポイントを払う。または、１００ライフポイント払わずにこのカードを破壊する。",
       "packs": {
         "p12": "Super Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Messenger of Peace",
@@ -18016,7 +18670,8 @@ window.catalogData = {
       "enText": "Select 1 Spell Card that remains face-up on the field and put 1 counter on it. If the selected card would be destroyed, the counter is removed instead.",
       "jaText": "自分フィールド上に表側表示で存在する魔法カード１枚を選択して発動する。選択したカードにカウンターを１つ置く。選択したカードが破壊される場合、代わりにそのカウンターを１つ取り除く。",
       "packs": {
-        "p12": "Common"
+        "p12": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Magic Reflector",
@@ -18033,7 +18688,8 @@ window.catalogData = {
       "jaText": "自分のモンスターカードゾーン上に「マシュマロン」が存在する限り、相手は「マシュマロン」以外を攻撃対象に選択できない。",
       "packs": {
         "p12": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Marshmallon Glasses",
@@ -18049,7 +18705,8 @@ window.catalogData = {
       "enText": "The equipped monster cannot be destroyed by battle.",
       "jaText": "装備モンスターは戦闘では破壊されない。",
       "packs": {
-        "p12": "Common"
+        "p12": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Mist Body",
@@ -18066,7 +18723,8 @@ window.catalogData = {
       "jaText": "装備モンスターは、戦闘及び装備モンスターを対象とするカードの効果では破壊されない。装備モンスターの攻撃力が１３００以上の場合、このカードを破壊する。",
       "packs": {
         "p12": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Heart of Clear Water",
@@ -18099,7 +18757,8 @@ window.catalogData = {
       "jaText": "このカードを装備したモンスターをコントロールしている限り、相手は装備モンスター以外のモンスターには攻撃できない。",
       "packs": {
         "p12": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Raregold Armor",
@@ -18116,7 +18775,8 @@ window.catalogData = {
       "jaText": "フィールド上のレベル４以上のモンスターは守備表示になる。",
       "packs": {
         "p12": "Ultra Rare",
-        "pn17": "Rare"
+        "pn17": "Rare",
+        "ss-p09": "Ultra Rare"
       },
       "guideNames": [
         "レベル制限Ｂ地区"
@@ -18135,7 +18795,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨てる。相手がコントロールする「フィールド上の魔法・罠カードを破壊する」効果を持つ魔法カードの発動と効果を無効にし破壊する。その後、相手フィールド上の表側表示モンスター１体を破壊し、そのモンスターの攻撃力分のダメージを相手プレイヤーに与える事ができる。",
       "packs": {
         "p12": "Rare",
-        "pn13": "Rare"
+        "pn13": "Rare",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Judgment of Anubis",
@@ -18152,7 +18813,8 @@ window.catalogData = {
       "jaText": "①：このターン相手は攻撃宣言できない。",
       "packs": {
         "p12": "Super Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Threatening Roar",
@@ -18169,7 +18831,8 @@ window.catalogData = {
       "jaText": "それぞれのフィールド上に存在しているカードが５枚以下の場合に発動する事ができる。お互いにフィールド上に出せるカードの合計枚数は５枚までになる。",
       "packs": {
         "p12": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Spatial Collapse",
@@ -18185,7 +18848,8 @@ window.catalogData = {
       "enText": "Remove from play 1 Monster Card in your hand to activate this card. Your opponent's monsters that have the same Attribute as the monster removed by this effect cannot declare an attack.",
       "jaText": "手札のモンスターカード１枚をゲームから除外する。この効果によって除外したモンスターと同じ属性を持つ相手モンスターは、このカードがフィールド上に存在する限り攻撃宣言をする事ができない。",
       "packs": {
-        "p12": "Common"
+        "p12": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Elemental Absorber",
@@ -18202,7 +18866,8 @@ window.catalogData = {
       "jaText": "①：フィールドの魔法・罠カード１枚のみを対象として、そのカードを破壊する魔法・罠カードが発動した時に発動できる。その発動を無効にし破壊する。",
       "packs": {
         "p12": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Curse of Royal",
@@ -18219,7 +18884,8 @@ window.catalogData = {
       "jaText": "フィールド上に守備表示で存在するモンスターが相手モンスターに攻撃され、その守備力が攻撃モンスターの攻撃力を超えていた場合、ダメージ計算時に発動する事ができる。その攻撃モンスターをダメージステップ終了時に破壊する。",
       "packs": {
         "p12": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Destruction Punch",
@@ -18236,7 +18902,8 @@ window.catalogData = {
       "jaText": "①：フィールドのモンスター１体を対象として発動できる。そのモンスターを手札に戻す。",
       "packs": {
         "p12": "Super Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Compulsory Evacuation Device",
@@ -18253,7 +18920,8 @@ window.catalogData = {
       "jaText": "フィールド上のレベル４以上のモンスターは攻撃できない。",
       "packs": {
         "p12": "Ultra Rare",
-        "pn12": "Rare"
+        "pn12": "Rare",
+        "ss-p13": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Gravity Bind",
@@ -18270,7 +18938,8 @@ window.catalogData = {
       "jaText": "攻撃された守備表示モンスターの守備力が、相手攻撃モンスターの攻撃力を越えていた場合、相手に与える戦闘ダメージは倍になる。ダメージ計算後にその攻撃モンスターを破壊する。",
       "packs": {
         "p12": "Common",
-        "pn20": "Rare"
+        "pn20": "Rare",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Cross Counter",
@@ -18334,7 +19003,8 @@ window.catalogData = {
       "enText": "When an opponent's monster declares an attack: You choose the target of the attack.",
       "jaText": "①：相手モンスターの攻撃宣言時に発動できる。その攻撃対象を自分が選択し直す。",
       "packs": {
-        "p12": "Common"
+        "p12": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Call of the Earthbound",
@@ -18351,7 +19021,8 @@ window.catalogData = {
       "jaText": "自分フィールド上のモンスター１体が相手の魔法・罠カードの効果の対象になった時、または相手モンスターの攻撃対象になった時に発動できる。その対象を、自分フィールド上の正しい対象となる他のモンスター１体に移し替える。",
       "packs": {
         "p12": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "Shift",
@@ -18368,7 +19039,8 @@ window.catalogData = {
       "jaText": "相手モンスターの攻撃宣言時に発動する事ができる。相手フィールド上に守備表示で存在するモンスターを全てゲームから除外する。",
       "packs": {
         "p12": "Common",
-        "pn17": "Rare"
+        "pn17": "Rare",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Dark Mirror Force",
@@ -18385,7 +19057,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時に発動できる。フィールドの魔法・罠カードを全て破壊する。",
       "packs": {
         "p12": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [
         "Calamity of the Wicked"
@@ -18404,7 +19077,8 @@ window.catalogData = {
       "jaText": "①：フィールドの全ての表側表示モンスターの表示形式を変更する。",
       "packs": {
         "p12": "Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Zero Gravity",
@@ -18421,7 +19095,8 @@ window.catalogData = {
       "jaText": "フィールドの裏側表示の魔法・罠カード２枚を対象としてこのカードを発動できる。\n①：このカードが魔法＆罠ゾーンに存在する限り、対象の魔法・罠カードは発動できない。",
       "packs": {
         "p12": "Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Xing Zhen Hu",
@@ -18454,7 +19129,8 @@ window.catalogData = {
       "jaText": "自分フィールド上にモンスターが存在する限り、このカードのコントローラーへの戦闘ダメージは０になる。",
       "packs": {
         "p12": "Common",
-        "pn20": "Super Rare"
+        "pn20": "Super Rare",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Spirit Barrier",
@@ -18471,7 +19147,8 @@ window.catalogData = {
       "jaText": "自分のスタンバイフェイズに発動する事ができる。手札からカードを１枚捨てる。相手は次の相手ターンに通常召喚・特殊召喚ができない。",
       "packs": {
         "p12": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Non Aggression Area",
@@ -18504,7 +19181,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時に１度、この効果を発動できる。自分の手札１枚を相手がランダムに選び、相手はそのカードの種類（モンスター・魔法・罠）を当てる。ハズレの場合、その攻撃モンスターを持ち主の手札に戻す。",
       "packs": {
         "p12": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Ordeal of a Traveler",
@@ -18537,7 +19215,8 @@ window.catalogData = {
       "jaText": "相手モンスターが自分のモンスターに攻撃した時、自分のフィールド上に「リバイバルスライム」が表側表示で存在している場合、攻撃対象を「リバイバルスライム」に移し替える事ができる。",
       "packs": {
         "p12": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [
         "Ham Defender"
@@ -18556,7 +19235,8 @@ window.catalogData = {
       "jaText": "直接攻撃によってプレイヤーに戦闘ダメージを与えたモンスターを破壊する。",
       "packs": {
         "p12": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Des Counterblow",
@@ -18573,7 +19253,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時に発動できる。相手フィールドの表側攻撃表示モンスターの内、攻撃力が一番高いモンスター１体を破壊する。",
       "packs": {
         "p12": "Rare",
-        "pn08": "Rare"
+        "pn08": "Rare",
+        "ss-p03": "Super Rare"
       },
       "guideNames": [],
       "name": "Widespread Ruin",
@@ -18590,7 +19271,8 @@ window.catalogData = {
       "jaText": "１０００の倍数のライフポイントを払って発動する。このカードがフィールド上に存在する限り、払った数値以下の攻撃力を持つ相手モンスターは攻撃をする事ができない。",
       "packs": {
         "p12": "Ultra Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Super Rare"
       },
       "guideNames": [],
       "name": "Wall of Revealing Light",
@@ -18607,7 +19289,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨てる。このカードを発動したターン、相手から受ける全てのダメージを０にする。",
       "packs": {
         "p12": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Hallowed Life Barrier",
@@ -18624,7 +19307,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、お互いに魔法カードはセットしなければ発動できず、セットしたプレイヤーから見て次の自分ターンが来るまで発動できない。",
       "packs": {
         "p12": "Super Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Anti-Spell Fragrance",
@@ -18641,7 +19325,8 @@ window.catalogData = {
       "jaText": "このカードのコントローラーは自分スタンバイフェイズ毎に５００LPを払う。またはLPを払わずにこのカードを破壊する。①：相手モンスターの攻撃宣言時に発動する。コイントスを１回行い、裏表を当てる。当たった場合、その攻撃モンスターの攻撃力は、このカードが魔法＆罠ゾーンに存在する限り、バトルフェイズ終了時まで０になる。",
       "packs": {
         "p12": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p07": "Super Rare"
       },
       "guideNames": [
         "モンスターＢＯＸ"
@@ -18660,7 +19345,8 @@ window.catalogData = {
       "jaText": "①：このカードが既に魔法＆罠ゾーンに存在する状態で、モンスターがプレイヤーに戦闘ダメージを与えた場合に発動する。そのモンスターを持ち主の手札に戻す。",
       "packs": {
         "p12": "Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Begone, Knave!",
@@ -18677,7 +19363,8 @@ window.catalogData = {
       "jaText": "①：このターン、自分のモンスターは戦闘では破壊されず、自分が受ける戦闘ダメージは０になる。",
       "packs": {
         "p12": "Super Rare",
-        "pn05": "Rare"
+        "pn05": "Rare",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Waboku",
@@ -18804,7 +19491,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Rare",
-        "pn05": "Rare"
+        "pn05": "Rare",
+        "ss-p05": "Super Rare"
       },
       "guideNames": [
         "Dimensional Warrior"
@@ -18891,7 +19579,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "King Tiger Wanghu",
@@ -18912,7 +19601,8 @@ window.catalogData = {
         "def": 1500
       },
       "packs": {
-        "p13": "Common"
+        "p13": "Common",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Golden Homunculus",
@@ -19122,7 +19812,8 @@ window.catalogData = {
         "def": "?"
       },
       "packs": {
-        "p13": "Common"
+        "p13": "Common",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Helios - The Primordial Sun",
@@ -19249,7 +19940,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Common",
-        "pn11": "Rare"
+        "pn11": "Rare",
+        "ss-p13": "Super Rare"
       },
       "guideNames": [
         "Kinetic Soldier"
@@ -19315,7 +20007,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p17": "Super Rare"
       },
       "guideNames": [],
       "name": "Jowgen the Spiritualist",
@@ -19336,7 +20029,8 @@ window.catalogData = {
         "def": 1800
       },
       "packs": {
-        "p13": "Ultra Rare"
+        "p13": "Ultra Rare",
+        "ss-p21": "Super Rare"
       },
       "guideNames": [],
       "name": "Doomcaliber Knight",
@@ -19400,7 +20094,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Super Rare",
-        "pn14": "Ultra Rare"
+        "pn14": "Ultra Rare",
+        "ss-p12": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Jinzo",
@@ -19464,7 +20159,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Common",
-        "pn16": "Ultra Rare"
+        "pn16": "Ultra Rare",
+        "ss-p19": "Super Rare"
       },
       "guideNames": [],
       "name": "Protector of the Sanctuary",
@@ -19635,7 +20331,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Common",
-        "pn11": "Rare"
+        "pn11": "Rare",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Strike Ninja",
@@ -19678,7 +20375,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Luminous Soldier",
@@ -19721,7 +20419,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Rare",
-        "pn18": "Super Rare"
+        "pn18": "Super Rare",
+        "ss-p20": "Super Rare"
       },
       "guideNames": [
         "Ｄ.Ｄ.アサイラント",
@@ -19960,7 +20659,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "Banisher of the Light",
@@ -20086,7 +20786,8 @@ window.catalogData = {
         "def": "?"
       },
       "packs": {
-        "p13": "Common"
+        "p13": "Common",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Helios Duo Megistus",
@@ -20107,7 +20808,8 @@ window.catalogData = {
         "def": "?"
       },
       "packs": {
-        "p13": "Common"
+        "p13": "Common",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Helios Trice Megistus",
@@ -20129,7 +20831,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Spell Canceller",
@@ -20214,7 +20917,8 @@ window.catalogData = {
       },
       "packs": {
         "p13": "Rare",
-        "pn13": "Rare"
+        "pn13": "Rare",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Kycoo the Ghost Destroyer",
@@ -20247,7 +20951,8 @@ window.catalogData = {
       "jaText": "自分のカードが７枚以上ゲームから除外されている場合に発動する事ができる。フィールド上に存在する全てのモンスターカードを破壊する。",
       "packs": {
         "p13": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Chaos End",
@@ -20264,7 +20969,8 @@ window.catalogData = {
       "jaText": "自分のカードが４枚以上ゲームから除外されており、自分の墓地にカードが存在しない場合に発動する事ができる。自分のデッキからカードを２枚ドローする。",
       "packs": {
         "p13": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Chaos Greed",
@@ -20312,7 +21018,8 @@ window.catalogData = {
       "enText": "If you control \"Macro Cosmos\": Inflict 300 damage to your opponent, and if you do, destroy all monsters on the field.",
       "jaText": "自分フィールド上に「マクロコスモス」が存在する時に発動する事ができる。相手ライフに３００ポイントダメージを与え、フィールド上のモンスターを全て破壊する。",
       "packs": {
-        "p13": "Common"
+        "p13": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Grand Convergence",
@@ -20344,7 +21051,8 @@ window.catalogData = {
       "enText": "Any monster sent to the GY is banished instead.",
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、墓地へ送られるモンスターは墓地へは行かず除外される。",
       "packs": {
-        "p13": "Rare"
+        "p13": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Dimensional Fissure",
@@ -20456,7 +21164,8 @@ window.catalogData = {
       "enText": "If a card(s) is banished: Gain 500 LP for each.",
       "jaText": "このカードのコントローラーはカードがゲームから除外される度に、１枚につき５００ライフポイント回復する。",
       "packs": {
-        "p13": "Common"
+        "p13": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Soul Absorption",
@@ -20473,7 +21182,8 @@ window.catalogData = {
       "jaText": "①：自分・相手の墓地のカードを合計５枚まで対象として発動できる。そのカードを除外する。",
       "packs": {
         "p13": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Soul Release",
@@ -20490,7 +21200,8 @@ window.catalogData = {
       "jaText": "「人造人間－サイコ・ショッカー」にのみ装備可能。このカードの発動と効果は無効化されない。①：装備モンスターの持つ、「お互いにフィールドの罠カードの効果を発動できず、フィールドの罠カードの効果は無効化される」効果は、「相手はフィールドの罠カードの効果を発動できず、相手フィールドの罠カードの効果は無効化される」として適用される。②：このカードがフィールドから離れた時に装備モンスターは破壊される。",
       "packs": {
         "p13": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Amplifier",
@@ -20507,7 +21218,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、お互いのプレイヤーはデッキを裏返しにしてデュエルを進行する。",
       "packs": {
         "p13": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Convulsion of Nature",
@@ -20540,7 +21252,8 @@ window.catalogData = {
       "jaText": "相手はデッキの一番上のカード１枚を墓地へ送らなければ、攻撃宣言をする事ができない。",
       "packs": {
         "p13": "Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p04": "Rare"
       },
       "guideNames": [
         "Gravekeeper's Servent"
@@ -20607,7 +21320,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、お互いにカードをリリースできない。",
       "packs": {
         "p13": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [
         "<ask of Restrict"
@@ -20626,7 +21340,8 @@ window.catalogData = {
       "jaText": "ライフポイントを半分払って発動できる。ゲームから除外されている自分のモンスターを可能な限り自分フィールド上に特殊召喚する。この効果で特殊召喚したモンスターはエンドフェイズ時にゲームから除外される。",
       "packs": {
         "p13": "Ultra Rare",
-        "pn19": "Super Rare"
+        "pn19": "Super Rare",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Return from the Different Dimension",
@@ -20675,7 +21390,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの他の罠カードの効果は無効化される。",
       "packs": {
         "p13": "Ultra Rare",
-        "pn04": "Rare"
+        "pn04": "Rare",
+        "ss-p04": "Super Rare"
       },
       "guideNames": [],
       "name": "Royal Decree",
@@ -20692,7 +21408,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、全てのリバース効果モンスターの発動及び効果は無効化される。",
       "packs": {
         "p13": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p12": "Super Rare"
       },
       "guideNames": [],
       "name": "Royal Command",
@@ -20708,7 +21425,8 @@ window.catalogData = {
       "enText": "Either player can pay 800 Life Points to negate the Special Summon of a monster(s), and/or an effect that Special Summons a monster(s), and destroy those cards.",
       "jaText": "８００ライフポイントを払う事で、モンスターの特殊召喚及び、モンスターの特殊召喚を含む効果を無効にし破壊する。この効果は相手プレイヤーも使用する事ができる。",
       "packs": {
-        "p13": "Super Rare"
+        "p13": "Super Rare",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Royal Oppression",
@@ -20837,7 +21555,8 @@ window.catalogData = {
       "jaText": "１０００LPを払ってこのカードを発動できる。\n①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの表側表示モンスターの効果は無効化される。",
       "packs": {
         "p13": "Ultra Rare",
-        "pn13": "Rare"
+        "pn13": "Rare",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Skill Drain",
@@ -20854,7 +21573,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、モンスターをセットする事はできない。また、モンスターをセットする場合は表側守備表示にしなければならない。",
       "packs": {
         "p13": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Light of Intervention",
@@ -20886,7 +21606,8 @@ window.catalogData = {
       "enText": "You can only activate this card when your opponent activates a card that targets a monster in the Graveyard. Remove from play all monsters in both players' Graveyards.",
       "jaText": "相手が墓地のモンスターを対象にするカードを発動した時に発動する事ができる。お互いの墓地のモンスターを全てゲームから除外する。",
       "packs": {
-        "p13": "Common"
+        "p13": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Big Burn",
@@ -21030,7 +21751,8 @@ window.catalogData = {
       "enText": "Pay 500 Life Points. Destroy all face-up Attack Position Level 3 monsters.",
       "jaText": "５００ライフポイントを払う。フィールド上に表側攻撃表示で存在する、全てのレベル３モンスターを破壊する。",
       "packs": {
-        "p13": "Common"
+        "p13": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Weed Out",
@@ -21046,7 +21768,8 @@ window.catalogData = {
       "enText": "When this card is activated: You can Special Summon 1 \"Helios - The Primordial Sun\" from your hand or Deck. While this card is face-up on the field, any card sent to the GY is banished instead.",
       "jaText": "①：このカードの発動時の効果処理として、手札・デッキから「原始太陽ヘリオス」１体を特殊召喚できる。\n②：このカードが魔法＆罠ゾーンに存在する限り、墓地へ送られるカードは墓地へは行かず除外される。",
       "packs": {
-        "p13": "Rare"
+        "p13": "Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Macro Cosmos",
@@ -21079,7 +21802,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する全てのレベル３以下のモンスターは、召喚・反転召喚したターンのエンドフェイズ時に破壊される。",
       "packs": {
         "p13": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Infinite Dismissal",
@@ -21149,7 +21873,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn05": "Super Rare"
+        "pn05": "Super Rare",
+        "ss-p02": "Super Rare"
       },
       "guideNames": [],
       "name": "Left Leg of the Forbidden One",
@@ -21171,7 +21896,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn05": "Super Rare"
+        "pn05": "Super Rare",
+        "ss-p02": "Super Rare"
       },
       "guideNames": [],
       "name": "Left Arm of the Forbidden One",
@@ -21193,7 +21919,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn05": "Super Rare"
+        "pn05": "Super Rare",
+        "ss-p02": "Super Rare"
       },
       "guideNames": [],
       "name": "Right Leg of the Forbidden One",
@@ -21215,7 +21942,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn05": "Super Rare"
+        "pn05": "Super Rare",
+        "ss-p02": "Super Rare"
       },
       "guideNames": [],
       "name": "Right Arm of the Forbidden One",
@@ -21237,7 +21965,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Rare",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Hiro's Shadow Scout",
@@ -21259,7 +21988,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Ameba",
@@ -21281,7 +22011,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn20": "Ultra Rare"
+        "pn20": "Ultra Rare",
+        "ss-p20": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Exodia Necross",
@@ -21303,7 +22034,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Catapult Turtle",
@@ -21346,7 +22078,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Masked Sorcerer",
@@ -21368,7 +22101,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Super Rare",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "Cannon Soldier",
@@ -21453,7 +22187,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Helpoemer",
@@ -21496,7 +22231,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Super Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "Nimble Momonga",
@@ -21602,7 +22338,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [
         "Marie the Fallen One"
@@ -21647,7 +22384,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Rare",
-        "pn02": "Rare"
+        "pn02": "Rare",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "The Bistro Butcher",
@@ -21669,7 +22407,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Skull-Mark Ladybug",
@@ -21691,7 +22430,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Mysterious Puppeteer",
@@ -21713,7 +22453,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Super Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "Needle Worm",
@@ -21777,7 +22518,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Fire Princess",
@@ -21799,7 +22541,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Ultra Rare",
-        "pn05": "Ultra Rare"
+        "pn05": "Ultra Rare",
+        "ss-p02": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Exodia the Forbidden One",
@@ -21884,7 +22627,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "White Magical Hat",
@@ -21990,7 +22734,8 @@ window.catalogData = {
       },
       "packs": {
         "p14": "Common",
-        "pn04": "Super Rare"
+        "pn04": "Super Rare",
+        "ss-p21": "Common"
       },
       "guideNames": [
         "Rigras Leever"
@@ -22051,7 +22796,8 @@ window.catalogData = {
       "jaText": "①：「悪夢の拷問部屋」以外のカードの効果で相手がダメージを受ける度に発動する。相手に３００ダメージを与える。",
       "packs": {
         "p14": "Super Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Dark Room of Nightmare",
@@ -22068,7 +22814,8 @@ window.catalogData = {
       "jaText": "カード名を１つ宣言する。相手の手札を確認し、宣言したカードが相手の手札に存在する場合、そのカード１枚をゲームから除外する。宣言したカードが相手の手札に存在しなかった場合、自分の手札をランダムに１枚ゲームから除外する。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [
         "D. D. Designator"
@@ -22087,7 +22834,8 @@ window.catalogData = {
       "jaText": "①：自分の墓地に「封印されしエクゾディア」「封印されし者の右腕」「封印されし者の左腕」「封印されし者の右足」「封印されし者の左足」が存在する場合に発動できる。手札から「エクゾディア・ネクロス」１体を特殊召喚する。",
       "packs": {
         "p14": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Contract with Exodia",
@@ -22104,7 +22852,8 @@ window.catalogData = {
       "jaText": "お互いのプレイヤーは、それぞれ自分のエンドフェイズ時に１度だけ、自分フィールド上に表側表示で存在するモンスター１体を選び、そのモンスターをリリースし、リリースしたそのモンスターの元々の攻撃力の半分のダメージを相手ライフに与える。",
       "packs": {
         "p14": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p01": "Super Rare"
       },
       "guideNames": [],
       "name": "Ectoplasmer",
@@ -22120,7 +22869,8 @@ window.catalogData = {
       "enText": "Increase your Life Points by 500 points every time monsters return from the field to the owner's hand.",
       "jaText": "フィールド上に存在するモンスターが持ち主の手札に戻った時、自分は５００ライフポイント回復する。",
       "packs": {
-        "p14": "Common"
+        "p14": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Spring of Rebirth",
@@ -22153,7 +22903,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在する全ての魔法・罠カードを破壊する。自分は破壊したカードの数×５００ライフポイント回復する。",
       "packs": {
         "p14": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Gryphon's Feather Duster",
@@ -22170,7 +22921,8 @@ window.catalogData = {
       "jaText": "自分のスタンバイフェイズ毎にお互いのライフに２００ポイントダメージを与える。２ターン目以降自分のスタンバイフェイズ毎にダメージは倍になる。",
       "packs": {
         "p14": "Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Dark Snake Syndrome",
@@ -22187,7 +22939,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在する全てのモンスターを破壊する。相手ライフに破壊したモンスターの数×３００ポイントダメージを与える。",
       "packs": {
         "p14": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p12": "Super Rare"
       },
       "guideNames": [],
       "name": "Thunder Crash",
@@ -22204,7 +22957,8 @@ window.catalogData = {
       "jaText": "このカードは「ウィジャ盤」の効果でしかフィールドに出す事ができない。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [
         "死のメッセージ「Ｅ」"
@@ -22223,7 +22977,8 @@ window.catalogData = {
       "jaText": "このカードは「ウィジャ盤」の効果でしかフィールドに出す事ができない。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [
         "死のメッセージ「Ｈ」"
@@ -22242,7 +22997,8 @@ window.catalogData = {
       "jaText": "このカードは「ウィジャ盤」の効果でしかフィールドに出す事ができない。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [
         "死のメッセージ「Ａ」"
@@ -22261,7 +23017,8 @@ window.catalogData = {
       "jaText": "このカードは「ウィジャ盤」の効果でしかフィールドに出す事ができない。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p15": "Rare"
       },
       "guideNames": [
         "死のメッセージ「Ｔ」"
@@ -22280,7 +23037,8 @@ window.catalogData = {
       "jaText": "①：２０００LPを払って発動できる。発動したターンを１ターン目として数えて２０ターン目のターン終了時に自分はデュエルに勝利する。",
       "packs": {
         "p14": "Ultra Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Final Countdown",
@@ -22297,7 +23055,8 @@ window.catalogData = {
       "jaText": "１０００ライフポイントを払う。種族と属性を１つずつ宣言する。相手は宣言された種族・属性を両方とも満たすモンスターを手札またはデッキから１枚墓地へ送る。",
       "packs": {
         "p14": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Abyssal Designator",
@@ -22314,7 +23073,8 @@ window.catalogData = {
       "jaText": "自分フィールド上のモンスター１体を生け贄に捧げる。生け贄に捧げたモンスターの攻撃力か守備力を選択し、その数値だけ自分のライフポイントを回復する。",
       "packs": {
         "p14": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Mystik Wok",
@@ -22347,7 +23107,8 @@ window.catalogData = {
       "jaText": "①：自分のモンスターが直接攻撃によって相手に戦闘ダメージを与えた時に発動できる。その数値分だけ自分のLPを回復する。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Sebek's Blessing",
@@ -22364,7 +23125,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドの表側表示モンスター１体を対象として発動できる。その相手の表側表示モンスターを破壊する。その後、相手は１０００LP回復する。",
       "packs": {
         "p14": "Rare",
-        "pn14": "Rare"
+        "pn14": "Rare",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Soul Taker",
@@ -22381,7 +23143,8 @@ window.catalogData = {
       "jaText": "①：手札があるプレイヤーは、その手札を全て捨てる。その後、そのプレイヤーは自身が捨てた枚数分ドローする。",
       "packs": {
         "p14": "Ultra Rare",
-        "pn09": "Super Rare"
+        "pn09": "Super Rare",
+        "ss-p03": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Card Destruction",
@@ -22398,7 +23161,8 @@ window.catalogData = {
       "jaText": "メインフェイズ１でのみ発動する事ができる。フィールド上に表側表示で存在するモンスターを１体選択する。このターン、選択したモンスターが相手プレイヤーに戦闘ダメージを与える度に、相手はランダムにカードを１枚捨てる。",
       "packs": {
         "p14": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "The Secret of the Bandit",
@@ -22415,7 +23179,8 @@ window.catalogData = {
       "jaText": "フィールド上のトークンを全て破壊する。破壊したトークンの数×８００ライフポイントを回復する。",
       "packs": {
         "p14": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Token Thanksgiving",
@@ -22432,7 +23197,8 @@ window.catalogData = {
       "jaText": "①：自分は１枚ドローする。その後、相手は１０００LP回復する。",
       "packs": {
         "p14": "Super Rare",
-        "pn07": "Rare"
+        "pn07": "Rare",
+        "ss-p04": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Upstart Goblin",
@@ -22449,7 +23215,8 @@ window.catalogData = {
       "jaText": "①：相手に５００ダメージを与える。自分は５００LP回復する。",
       "packs": {
         "p14": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Goblin Thief",
@@ -22466,7 +23233,8 @@ window.catalogData = {
       "jaText": "モンスターに装備されているこのカードがカードの効果によって破壊された時、相手の手札を確認して１枚捨てる。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Smoke Grenade of the Thief",
@@ -22483,7 +23251,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、自分または相手が魔法カードを発動する度に、自分は５００LP回復する。",
       "packs": {
         "p14": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Spell Absorption",
@@ -22500,7 +23269,8 @@ window.catalogData = {
       "jaText": "お互いのプレイヤーは５００ライフポイントを払わなければ、手札からカードを召喚・特殊召喚・発動・セットする事ができない。",
       "packs": {
         "p14": "Super Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Chain Energy",
@@ -22517,7 +23287,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する魔法カード１枚を選択して発動する。自分のスタンバイフェイズ毎に、選択した魔法カードのコントローラーに５００ポイントダメージを与える。選択したカードがフィールド上に存在しなくなった時、このカードを破壊する。",
       "packs": {
         "p14": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Mask of Dispel",
@@ -22550,7 +23321,8 @@ window.catalogData = {
       "jaText": "このカードの発動時に、フィールド上のフィールド魔法カードを全て破壊する。また、お互いのスタンバイフェイズ時、ターンプレイヤーは５００ポイントダメージを受ける。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Burning Land",
@@ -22567,7 +23339,8 @@ window.catalogData = {
       "jaText": "モンスターカード名を１つ宣言する。宣言したカードが相手のデッキにある場合、そのカード１枚を相手の手札に加える。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Dark Designator",
@@ -22584,7 +23357,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、自分または相手が魔法カードを発動する度にその発動したプレイヤーに１０００ダメージを与える。",
       "packs": {
         "p14": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Curse of Darkness",
@@ -22601,7 +23375,8 @@ window.catalogData = {
       "jaText": "自分フィールド上のモンスターを１体選択して墓地に送る。このモンスターの元々の攻撃力分のライフポイントを回復する。",
       "packs": {
         "p14": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [
         "Alter for Tribute"
@@ -22620,7 +23395,8 @@ window.catalogData = {
       "jaText": "このカードと「死のメッセージ」カード４種類が自分フィールドに揃った時、自分はデュエルに勝利する。①：相手エンドフェイズにこの効果を発動する。手札・デッキから、「死のメッセージ」カード１枚を「E」「A」「T」「H」の順番で自分の魔法＆罠ゾーンに出す。②：自分フィールドの「ウィジャ盤」または「死のメッセージ」カードがフィールドから離れた時に自分フィールドの「ウィジャ盤」及び「死のメッセージ」カードは全て墓地へ送られる。",
       "packs": {
         "p14": "Rare",
-        "pn11": "Ultra Rare"
+        "pn11": "Ultra Rare",
+        "ss-p15": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Destiny Board",
@@ -22653,7 +23429,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するモンスターが相手ライフに戦闘ダメージを与えた時、相手の手札をランダムに１枚捨てる。",
       "packs": {
         "p14": "Super Rare",
-        "pn07": "Rare"
+        "pn07": "Rare",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Robbin' Goblin",
@@ -22670,7 +23447,8 @@ window.catalogData = {
       "jaText": "自分フィールド上のモンスターが相手プレイヤーに戦闘ダメージを与える度に、相手はデッキの一番上のカードを１枚墓地へ送る。",
       "packs": {
         "p14": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "Robbin' Zombie",
@@ -22687,7 +23465,8 @@ window.catalogData = {
       "jaText": "相手は手札をデッキに加えてシャッフルした後、元の手札の数だけデッキからカードをドローする。",
       "packs": {
         "p14": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Disturbance Strategy",
@@ -22704,7 +23483,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、自分がカードをドローする度に、自分は５００LP回復する。",
       "packs": {
         "p14": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "Solemn Wishes",
@@ -22720,7 +23500,8 @@ window.catalogData = {
       "enText": "Each time a monster(s) is sent to your opponent's GY: Inflict 300 damage to your opponent.",
       "jaText": "モンスターカードが相手の墓地に送られる度に、相手ライフに３００ポイントダメージを与える。",
       "packs": {
-        "p14": "Common"
+        "p14": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Coffin Seller",
@@ -22785,7 +23566,8 @@ window.catalogData = {
       "jaText": "カードの効果でドローを行ったプレイヤーは、そのターンのエンドフェイズ終了時にカードの効果でドローしたカードの枚数×５００ポイントダメージを受ける。",
       "packs": {
         "p14": "Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Greed",
@@ -22802,7 +23584,8 @@ window.catalogData = {
       "jaText": "相手のライフポイントが３０００ポイント以下の場合に発動する事ができる。相手のスタンバイフェイズ毎に相手ライフに５００ポイントダメージを与える。",
       "packs": {
         "p14": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Minor Goblin Official",
@@ -22851,7 +23634,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、相手ライフを回復する効果は、相手ライフにダメージを与える効果になる。",
       "packs": {
         "p14": "Super Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Bad Reaction to Simochi",
@@ -22868,7 +23652,8 @@ window.catalogData = {
       "jaText": "カードが墓地へ送られる度に、そのカードの持ち主は１枚につき３００ポイントダメージを受ける。",
       "packs": {
         "p14": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Skull Invitation",
@@ -22885,7 +23670,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、相手は手札を公開し続ける。相手のスタンバイフェイズ時に相手の手札に魔法カードがある場合、相手は１０００ライフポイント回復する。",
       "packs": {
         "p14": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "The Eye of Truth",
@@ -22902,7 +23688,8 @@ window.catalogData = {
       "jaText": "自分のスタンバイフェイズ毎に、直前の自分のターンに払ったライフポイントの半分が回復する。",
       "packs": {
         "p14": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Life Absorbing Machine",
@@ -22919,7 +23706,8 @@ window.catalogData = {
       "jaText": "フィールド上の全ての裏側守備表示モンスターを表側表示にする。この時、リバース効果モンスターの効果は発動しない。自分はフィールド上の効果モンスター１体につき４００ライフポイント回復する。",
       "packs": {
         "p14": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "The Spell Absorbing Life",
@@ -22936,7 +23724,8 @@ window.catalogData = {
       "jaText": "手札の魔法カード１枚を捨てる事で、相手ライフに５００ポイントダメージを与える。",
       "packs": {
         "p14": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Type Zero Magic Crusher",
@@ -22969,7 +23758,8 @@ window.catalogData = {
       "jaText": "相手の手札が８枚以上ある時に発動する事ができる。相手は手札を全てデッキに加えてシャッフルした後、カードを２枚ドローする。",
       "packs": {
         "p14": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Heavy Slump",
@@ -22986,7 +23776,8 @@ window.catalogData = {
       "jaText": "①：自分が２０００以上の戦闘ダメージを受ける場合、そのダメージ計算時に発動できる。自分は４０００LP回復する。",
       "packs": {
         "p14": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [
         "体力増強剤スーパーＺ"
@@ -23005,7 +23796,8 @@ window.catalogData = {
       "jaText": "罠カードを発動したプレイヤーに１０００ポイントダメージを与える。",
       "packs": {
         "p14": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Chain Burst",
@@ -23022,7 +23814,8 @@ window.catalogData = {
       "jaText": "フィールド上に存在するモンスターが墓地へ送られる度に、そのモンスターの持ち主は１枚につき５００ポイントダメージを受ける。",
       "packs": {
         "p14": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Fatal Abacus",
@@ -23039,7 +23832,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時、攻撃モンスター１体を対象として発動できる。その攻撃モンスターの攻撃を無効にし、そのモンスターの攻撃力分だけ自分はLPを回復する。",
       "packs": {
         "p14": "Rare",
-        "pn18": "Super Rare"
+        "pn18": "Super Rare",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "Draining Shield",
@@ -23056,7 +23850,8 @@ window.catalogData = {
       "jaText": "自分のスタンバイフェイズ毎に、ゲームから除外されている相手モンスターの数×１００ポイントダメージを相手ライフに与える。",
       "packs": {
         "p14": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Graverobber's Retribution",
@@ -23073,7 +23868,8 @@ window.catalogData = {
       "jaText": "自分が戦闘またはカードの効果によってダメージを受けた時に発動する事ができる。自分は１０００ライフポイント回復する。自分の墓地に「白衣の天使」が存在する場合、さらにその枚数分だけ５００ライフポイント回復する。",
       "packs": {
         "p14": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [
         "Nunimous Healer"
@@ -23092,7 +23888,8 @@ window.catalogData = {
       "jaText": "相手のドローフェイズ時に、相手が通常のドローをした時に発動する事ができる。相手はドローしたカード１枚をそのまま墓地へ捨てる。",
       "packs": {
         "p14": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Drop Off",
@@ -23108,7 +23905,8 @@ window.catalogData = {
       "enText": "This card can only be activated when any player has 6 or more cards on the field and/or in their hand. The player(s) then select and send cards to their respective Graveyards until the amount remaining on the field and in their hand is 5.",
       "jaText": "手札・フィールド上のカードの合計が６枚以上あるプレイヤーは、その合計が５枚になるようにカードを墓地へ送る。",
       "packs": {
-        "p14": "Common"
+        "p14": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Bubble Crash",
@@ -23125,7 +23923,8 @@ window.catalogData = {
       "jaText": "①：自分スタンバイフェイズに発動する。相手の手札をランダムに１枚選び、そのカードの種類（モンスター・魔法・罠）を当てる。当たった場合、相手に７００ダメージを与える。",
       "packs": {
         "p14": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Ominous Fortunetelling",
@@ -23142,7 +23941,8 @@ window.catalogData = {
       "jaText": "①：自分はフィールドのモンスターの数×３００LP回復する。",
       "packs": {
         "p14": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [
         "Gift of the Mystical Elf"
@@ -23161,7 +23961,8 @@ window.catalogData = {
       "jaText": "相手モンスターの攻撃宣言時に発動する事ができる。その攻撃モンスター１体の攻撃力分だけ自分のライフポイントを回復する。",
       "packs": {
         "p14": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Enchanted Javelin",
@@ -23178,7 +23979,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するモンスター１体を選択して発動する。選択したカードを破壊した後、相手のデッキのカードを上から２枚墓地に送る。",
       "packs": {
         "p14": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Assault on GHQ",
@@ -23195,7 +23997,8 @@ window.catalogData = {
       "jaText": "①：カード名を１つ宣言して発動できる。宣言したカードが相手の手札にある場合、相手は手札のそのカードを全て捨てる。宣言したカードが相手の手札に無い場合、自分の手札をランダムに１枚選んで捨てる。",
       "packs": {
         "p14": "Ultra Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Mind Crush",
@@ -23228,7 +24031,8 @@ window.catalogData = {
       "jaText": "相手の手札が墓地へ捨てられた時、捨てたカードの数×５００ポイントダメージを相手ライフに与える。",
       "packs": {
         "p14": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Magical Thorn",
@@ -23578,7 +24382,8 @@ window.catalogData = {
       },
       "packs": {
         "p15": "Rare",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "Giant Germ",
@@ -23663,7 +24468,8 @@ window.catalogData = {
       },
       "packs": {
         "p15": "Super Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Blast Sphere",
@@ -23706,7 +24512,8 @@ window.catalogData = {
       },
       "packs": {
         "p15": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [
         "Jigan Bakudan"
@@ -23772,7 +24579,8 @@ window.catalogData = {
       },
       "packs": {
         "p15": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Princess of Tsurugi",
@@ -24004,7 +24812,8 @@ window.catalogData = {
       },
       "packs": {
         "p15": "Rare",
-        "pn13": "Ultra Rare"
+        "pn13": "Ultra Rare",
+        "ss-p20": "Super Rare"
       },
       "guideNames": [],
       "name": "Reflect Bounder",
@@ -24188,7 +24997,8 @@ window.catalogData = {
       "enText": "Activate only as Chain Link 3 or higher. Destroy 1 Spell or Trap Card on the field. You cannot activate this card if multiple cards/effects with the same name are in that Chain.",
       "jaText": "チェーン３以降に発動する事ができる。フィールド上の魔法または罠カード１枚を破壊する。同一チェーン上に複数回同名カードの効果が発動されている場合、このカードは発動できない。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Mystical Wind Typhoon",
@@ -24205,7 +25015,8 @@ window.catalogData = {
       "jaText": "相手ライフに１０００ポイントダメージを与え、自分は５００ポイントダメージを受ける。",
       "packs": {
         "p15": "Rare",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Tremendous Fire",
@@ -24222,7 +25033,8 @@ window.catalogData = {
       "jaText": "相手の手札の枚数×２００ポイントダメージを相手ライフに与える。",
       "packs": {
         "p15": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Restructer Revolution",
@@ -24239,7 +25051,8 @@ window.catalogData = {
       "jaText": "①：以下の効果から１つを選択して発動できる。\n●自分は１２００LP回復する。\n●相手に８００ダメージを与える。",
       "packs": {
         "p15": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Poison of the Old Man",
@@ -24271,7 +25084,8 @@ window.catalogData = {
       "enText": "Activate only as Chain Link 2 or higher; inflict 400 damage to your opponent times the Chain Link number of this card. You cannot activate this card if multiple cards/effects with the same name are in that Chain.",
       "jaText": "チェーン２以降に発動できる。このカードの発動時に積まれているチェーンの数×４００ポイントダメージを相手ライフに与える。同一チェーン上に複数回同名カードの効果が発動している場合、このカードは発動できない。",
       "packs": {
-        "p15": "Ultra Rare"
+        "p15": "Ultra Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Chain Strike",
@@ -24288,7 +25102,8 @@ window.catalogData = {
       "jaText": "相手ライフに８００ポイントダメージを与える。",
       "packs": {
         "p15": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Ookazi",
@@ -24305,7 +25120,8 @@ window.catalogData = {
       "jaText": "①：自分は１０００LP回復する。",
       "packs": {
         "p15": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Dian Keto the Cure Master",
@@ -24322,7 +25138,8 @@ window.catalogData = {
       "jaText": "相手ライフに１０００ポイントダメージを与える。相手ライフが３０００ポイント以下の場合このカードは発動できない。",
       "packs": {
         "p15": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Meteor of Destruction",
@@ -24339,7 +25156,8 @@ window.catalogData = {
       "jaText": "相手フィールド上モンスターにのみ装備可能。装備モンスターを戦闘によって破壊し墓地へ送った時、装備モンスターの攻撃力分のダメージを相手ライフに与える。",
       "packs": {
         "p15": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Nitro Unit",
@@ -24356,7 +25174,8 @@ window.catalogData = {
       "jaText": "①：このカード以外の自分フィールドの魔法・罠カードを任意の数だけ墓地へ送って発動できる。自分はこのカードを発動するために墓地へ送ったカードの数×１０００LP回復する。",
       "packs": {
         "p15": "Rare",
-        "pn13": "Super Rare"
+        "pn13": "Super Rare",
+        "ss-p09": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Emergency Provisions",
@@ -24372,7 +25191,8 @@ window.catalogData = {
       "enText": "Select 1 face-up monster your opponent controls. Inflict damage to your opponent equal to half that monster's original ATK. Your monsters cannot attack this turn.",
       "jaText": "相手フィールド上に表側表示で存在するモンスター１体を選択して発動する。選択したモンスターの元々の攻撃力の半分のダメージを相手ライフに与える。このターン自分のモンスターは攻撃する事ができない。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Misfortune",
@@ -24388,7 +25208,8 @@ window.catalogData = {
       "enText": "Activate only as Chain Link 4 or higher. Select 1 monster from either player's Graveyard and Special Summon it. You cannot activate this card if multiple cards/effects with the same name are in that Chain.",
       "jaText": "チェーン４以降に発動できる。自分または相手の墓地のモンスター１体を選択し、自分フィールド上に特殊召喚する。同一チェーン上に複数回同名カードの効果が発動している場合、このカードは発動できない。",
       "packs": {
-        "p15": "Rare"
+        "p15": "Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Miraculous Rebirth",
@@ -24405,7 +25226,8 @@ window.catalogData = {
       "jaText": "ライフポイントを２００ポイント回復する。",
       "packs": {
         "p15": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Mooyan Curry",
@@ -24421,7 +25243,8 @@ window.catalogData = {
       "enText": "Tribute 1 monster and inflict damage to your opponent equal to half that monster's original ATK. If you activate this card, you cannot activate any other Spell Cards this turn.",
       "jaText": "自分フィールド上に存在するモンスター１体を生け贄に捧げ、そのモンスターの元々の攻撃力の半分のダメージを相手ライフに与える。このカードを発動する場合、このターン中に他の魔法カードを発動する事はできない。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Linear Accelerator Cannon",
@@ -24437,7 +25260,8 @@ window.catalogData = {
       "enText": "When your opponent activates a Spell/Trap Card or monster effect that would destroy a monster(s) on the field: Pay 1500 LP; negate the activation, and if you do, destroy it.",
       "jaText": "１５００ライフポイントを払って発動する。相手が発動した「フィールド上のモンスターを破壊する効果」を持つカードの発動を無効にし破壊する。",
       "packs": {
-        "p15": "Super Rare"
+        "p15": "Super Rare",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "My Body as a Shield",
@@ -24485,7 +25309,8 @@ window.catalogData = {
       "enText": "You can only activate this card during your opponent's turn. Select 1 face-up monster on your opponent's side of the field. When you Normal Summon a monster that is 1 Level lower than the selected monster during your next turn, inflict damage to your opponent's Life Points equal to the Level of the selected monster x 500 points.",
       "jaText": "相手ターンのみ発動する事ができる。相手フィールド上に表側表示で存在するモンスター１体を選択する。次の自分ターン、選択したモンスターより１つレベルが低いモンスターの召喚に成功した時、相手ライフに選択したモンスターのレベル×５００ポイントダメージを与える。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Dora of Fate",
@@ -24502,7 +25327,8 @@ window.catalogData = {
       "jaText": "相手が永続罠カードを発動した時に発動する事ができる。そのカードの発動と効果を無効にし破壊する。",
       "packs": {
         "p15": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Royal Surrender",
@@ -24518,7 +25344,8 @@ window.catalogData = {
       "enText": "Activate only during your opponent's Standby Phase. Select 1 random card from your opponent's hand and look at it. Unless the selected card or a card with the same name is Normal Summoned or activated by the end of your next turn, inflict 1000 damage to your opponent. If the selected card or a card with the same name is Normal Summoned or activated by the end of your next turn, you take 1000 damage.",
       "jaText": "相手のスタンバイフェイズ時に発動できる。相手の手札をランダムに１枚確認する。確認したカードまたは同名カードが次の自分のエンドフェイズ終了時までに召喚または発動されなかった場合、相手ライフに１０００ポイントダメージを与える。召喚または発動された場合、自分は１０００ポイントダメージを受ける。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Royal Writ of Taxation",
@@ -24583,7 +25410,8 @@ window.catalogData = {
       "jaText": "①：LPを半分払って以下の効果を発動できる。\n●魔法・罠カードが発動した時に発動できる。その発動を無効にし破壊する。\n●自分か相手がモンスターを召喚・反転召喚・特殊召喚する際に発動できる。それを無効にし、そのモンスターを破壊する。",
       "packs": {
         "p15": "Ultra Rare",
-        "pn08": "Super Rare"
+        "pn08": "Super Rare",
+        "ss-p04": "Super Rare"
       },
       "guideNames": [],
       "name": "Solemn Judgment",
@@ -24616,7 +25444,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時に、その攻撃モンスター１体を対象として発動できる。その攻撃を無効にする。その後、バトルフェイズを終了する。",
       "packs": {
         "p15": "Rare",
-        "pn02": "Rare"
+        "pn02": "Rare",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Negate Attack",
@@ -24633,7 +25462,8 @@ window.catalogData = {
       "jaText": "①：自分はデッキから１枚ドローする。",
       "packs": {
         "p15": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Jar of Greed",
@@ -24649,7 +25479,8 @@ window.catalogData = {
       "enText": "When an effect that inflicts damage to your Life Points is activated (except Battle Damage), negate the damage to your Life Points. Your opponent then selects 1 card from his/her hand and discards it to his/her Graveyard.",
       "jaText": "ダメージを与える効果が発動した時に発動する事ができる。自分が受けるその効果ダメージを無効にし、相手は手札を１枚選択して捨てる。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Trap of Board Eraser",
@@ -24665,7 +25496,8 @@ window.catalogData = {
       "enText": "Pay 500 Life Points. Negate the activation of a Spell Card and return it to the owner's hand.",
       "jaText": "５００ライフポイントを払う。魔法カードの発動を無効にし、そのカードを持ち主の手札に戻す。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Goblin Out of the Frying Pan",
@@ -24682,7 +25514,8 @@ window.catalogData = {
       "jaText": "自分の墓地に存在する「ゴブリンのやりくり上手」の枚数＋１枚を自分のデッキからドローし、自分の手札を１枚選択してデッキの一番下に戻す。",
       "packs": {
         "p15": "Rare",
-        "pn19": "Rare"
+        "pn19": "Rare",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Good Goblin Housekeeping",
@@ -24699,7 +25532,8 @@ window.catalogData = {
       "jaText": "自分の墓地のカードが３０枚以上存在する場合に発動する事ができる。相手ライフに３０００ポイントダメージを与える。",
       "packs": {
         "p15": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Blasting the Ruins",
@@ -24716,7 +25550,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドのモンスターの数×５００ダメージを相手に与える。",
       "packs": {
         "p15": "Ultra Rare",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Just Desserts",
@@ -24732,7 +25567,8 @@ window.catalogData = {
       "enText": "When a Spell/Trap Card, or monster effect, is activated that would inflict damage to you: Your opponent takes the damage instead.",
       "jaText": "ダメージを与える効果が発動した時に発動する事ができる。自分が受けるその効果ダメージを相手に与える。",
       "packs": {
-        "p15": "Rare"
+        "p15": "Rare",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Barrel Behind the Door",
@@ -24749,7 +25585,8 @@ window.catalogData = {
       "jaText": "①：相手の手札・フィールドのカードの数×２００ダメージを相手に与える。",
       "packs": {
         "p15": "Super Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Secret Barrel",
@@ -24766,7 +25603,8 @@ window.catalogData = {
       "jaText": "自分のライフポイントが相手より７０００以上少ない時に発動する事ができる。お互いのライフポイントは０になる。",
       "packs": {
         "p15": "Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [
         "Self-Desturct Button"
@@ -24785,7 +25623,8 @@ window.catalogData = {
       "jaText": "手札からカードを２枚捨てる。魔法カードの発動を無効にし、それを破壊する。さらに相手の手札とデッキを確認し、破壊した魔法カードと同名のカードがあった場合全て墓地へ送る。",
       "packs": {
         "p15": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Spell Vanishing",
@@ -24801,7 +25640,8 @@ window.catalogData = {
       "enText": "When your opponent would Special Summon exactly 1 monster: Negate the Special Summon, and if you do, destroy it.",
       "jaText": "①：相手がモンスター１体のみを特殊召喚する際に発動できる。その特殊召喚を無効にし、そのモンスターを破壊する。",
       "packs": {
-        "p15": "Rare"
+        "p15": "Rare",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Black Horn of Heaven",
@@ -24866,7 +25706,8 @@ window.catalogData = {
       "jaText": "相手の墓地のカードの数×１００ポイントダメージを相手に与える。",
       "packs": {
         "p15": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Cemetary Bomb",
@@ -24916,7 +25757,8 @@ window.catalogData = {
       "enText": "Gain 500 Life Points. If this card was activated as Chain Link 2 or 3, add this card to the Deck and shuffle it. If this card was activated as Chain Link 4 or higher, return this card to the hand.",
       "jaText": "自分は５００ライフポイント回復する。このカードがチェーン２またはチェーン３で発動した場合、このカードをデッキに加えてシャッフルする。このカードがチェーン４以降に発動した場合、このカードを手札に戻す。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Chain Healing",
@@ -24932,7 +25774,8 @@ window.catalogData = {
       "enText": "Inflict 500 damage to your opponent. If this card was activated as Chain Link 2 or 3, add this card to the Deck and shuffle it. If this card was activated as Chain Link 4 or higher, return this card to the hand.",
       "jaText": "相手ライフに５００ポイントダメージを与える。このカードをチェーン２またはチェーン３で発動した場合、発動後このカードは墓地へ送らず、持ち主のデッキに戻す。チェーン４以降に発動した場合、持ち主の手札に戻す。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Chain Detonation",
@@ -24964,7 +25807,8 @@ window.catalogData = {
       "enText": "Activate only as Chain Link 4 or higher. Draw 2 cards. You cannot activate this card if multiple cards/effects with the same name are in that Chain.",
       "jaText": "チェーン４以降に発動できる。デッキからカードを２枚ドローする。同一チェーン上に複数回同名カードの効果が発動している場合、このカードは発動できない。",
       "packs": {
-        "p15": "Super Rare"
+        "p15": "Super Rare",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Accumulated Fortune",
@@ -24980,7 +25824,8 @@ window.catalogData = {
       "enText": "Inflict 300 damage to your opponent for each of their removed from play cards.",
       "jaText": "相手が除外しているカードの数×３００ポイントダメージを相手ライフに与える。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [
         "Ｄ.Ｄ.ダイナマイト"
@@ -24999,7 +25844,8 @@ window.catalogData = {
       "jaText": "①：フィールドに効果モンスターまたは裏側守備表示モンスターが存在する場合に発動できる。フィールドの裏側守備表示モンスターを全て表側守備表示にする。この時、リバースモンスターの効果は発動しない。フィールドの効果モンスターの数×５００ダメージを相手に与える。",
       "packs": {
         "p15": "Ultra Rare",
-        "pn09": "Super Rare"
+        "pn09": "Super Rare",
+        "ss-p05": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Ceasefire",
@@ -25032,7 +25878,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨てて発動する。効果モンスターの効果の発動を無効にし破壊する。",
       "packs": {
         "p15": "Super Rare",
-        "pn20": "Super Rare"
+        "pn20": "Super Rare",
+        "ss-p17": "Super Rare"
       },
       "guideNames": [],
       "name": "Divine Wrath",
@@ -25049,7 +25896,8 @@ window.catalogData = {
       "jaText": "トークンが特殊召喚された時に発動する事ができる。フィールド上に存在する全てのトークンを破壊し、相手ライフに破壊したトークンの数×３００ポイントダメージを与える。",
       "packs": {
         "p15": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Token Feastevil",
@@ -25082,7 +25930,8 @@ window.catalogData = {
       "jaText": "バトルフェイズ中のみ発動する事ができる。相手が発動した罠カードの発動を無効にし破壊する。",
       "packs": {
         "p15": "Common",
-        "pn18": "Rare"
+        "pn18": "Rare",
+        "ss-p13": "Super Rare"
       },
       "guideNames": [],
       "name": "Trap Jammer",
@@ -25131,7 +25980,8 @@ window.catalogData = {
       "jaText": "自分が戦闘またはカードの効果によってダメージを受けた時に発動する事ができる。相手ライフに７００ポイントダメージを与える。自分の墓地に「白兵戦」が存在する場合、さらにその枚数分だけ相手ライフに３００ポイントダメージを与える。",
       "packs": {
         "p15": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Attack and Receive",
@@ -25148,7 +25998,8 @@ window.catalogData = {
       "jaText": "次の効果から１つを選択して発動する。\n●フィールド上のモンスター１体を対象にした魔法の発動と効果を無効にし、そのカードを破壊する。\n●手札から魔法カード１枚を墓地に送る事で魔法の発動と効果を無効にし、そのカードを破壊する。",
       "packs": {
         "p15": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Spell Shield Type-8",
@@ -25180,7 +26031,8 @@ window.catalogData = {
       "enText": "Activate only as Chain Link 4 or higher. Pay half your Life Points. Negate the activation and effects of all other cards in the same Chain, and destroy them.",
       "jaText": "チェーン４以降にライフポイントを半分払って発動できる。このカードの発動時に積まれていたチェーン上の全てのカードの発動を無効にし破壊する。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Vanity's Call",
@@ -25197,7 +26049,8 @@ window.catalogData = {
       "jaText": "手札から魔法カードを１枚捨てる。魔法カードの発動と効果を無効にし、それを破壊する。相手はこのデュエル中、この効果で破壊された魔法カード及び同名カードを発動する事ができない。",
       "packs": {
         "p15": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [
         "Dursed Seal of the Forbidden Spell"
@@ -25215,7 +26068,8 @@ window.catalogData = {
       "enText": "When this card resolves, send your entire hand to the Graveyard. Inflict 200 damage to your opponent for each card you sent to the Graveyard by this effect.",
       "jaText": "このカードの発動後、手札を全て墓地へ送る。墓地に送ったカードの枚数×２００ポイントダメージを相手ライフに与える。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Full Salvo",
@@ -25247,7 +26101,8 @@ window.catalogData = {
       "enText": "When a face-up monster you control is destroyed and sent to the Graveyard: Destroy the 1 face-up monster on the field that has the lowest ATK (your choice, if tied), and if you do, inflict damage to both players equal to half of that monster's ATK.",
       "jaText": "自分フィールド上に表側表示で存在するモンスターが破壊され墓地へ送られた時に発動する事ができる。フィールド上の攻撃力が一番低い表側表示モンスター１体を破壊し、お互いにその攻撃力の半分のダメージを受ける。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Chthonian Blast",
@@ -25296,7 +26151,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時に、攻撃モンスター１体を対象として発動できる。その攻撃モンスターの攻撃を無効にし、その攻撃力分のダメージを相手に与える。",
       "packs": {
         "p15": "Ultra Rare",
-        "pn14": "Super Rare"
+        "pn14": "Super Rare",
+        "ss-p07": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Magic Cylinder",
@@ -25313,7 +26169,8 @@ window.catalogData = {
       "jaText": "相手が魔法カードを発動した時に発動する事ができる。相手は手札から魔法カード１枚を捨ててこのカードの効果を無効にする事ができる。捨てなかった場合、相手の魔法カードの発動を無効にし破壊する。",
       "packs": {
         "p15": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "Magic Drain",
@@ -25330,7 +26187,8 @@ window.catalogData = {
       "jaText": "相手が永続魔法カードを発動した時に発動する事ができる。そのカードの発動と効果を無効にし破壊する。",
       "packs": {
         "p15": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Spell-Stopping Statute",
@@ -25346,7 +26204,8 @@ window.catalogData = {
       "enText": "Pay 500 Life Points. Negate the activation of a Trap Card and return it to its original position.",
       "jaText": "５００ライフポイントを払う。罠カードの発動を無効にし、そのカードを元に戻す。",
       "packs": {
-        "p15": "Common"
+        "p15": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Malfunction",
@@ -25368,7 +26227,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [
         "Ｘ－ヘッド・キャノン"
@@ -25435,7 +26295,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p16": "Common"
+        "p16": "Common",
+        "ss-p15": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Asura Priest",
@@ -25666,7 +26527,8 @@ window.catalogData = {
         "def": 500
       },
       "packs": {
-        "p16": "Rare"
+        "p16": "Rare",
+        "ss-p21": "Super Rare"
       },
       "guideNames": [],
       "name": "Heavy Mech Support Platform",
@@ -25897,7 +26759,8 @@ window.catalogData = {
         "def": 0
       },
       "packs": {
-        "p16": "Common"
+        "p16": "Common",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Giant Orc",
@@ -26024,7 +26887,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [
         "Ｚ－メタル・キャタピラー"
@@ -26218,7 +27082,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Toon Masked Sorcerer",
@@ -26240,7 +27105,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Toon Cannon Soldier",
@@ -26262,7 +27128,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p17": "Super Rare"
       },
       "guideNames": [],
       "name": "Toon Goblin Attack Force",
@@ -26284,7 +27151,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Toon Gemini Elf",
@@ -26306,7 +27174,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn09": "Rare"
+        "pn09": "Rare",
+        "ss-p10": "Super Rare"
       },
       "guideNames": [],
       "name": "Toon Summoned Skull",
@@ -26328,7 +27197,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Manga Ryu-Ran",
@@ -26350,7 +27220,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Rare",
-        "pn14": "Ultra Rare"
+        "pn14": "Ultra Rare",
+        "ss-p17": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Toon Dark Magician Girl",
@@ -26372,7 +27243,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Toon Mermaid",
@@ -26562,7 +27434,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn09": "Rare"
+        "pn09": "Rare",
+        "ss-p10": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Blue-Eyes Toon Dragon",
@@ -26836,7 +27709,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [
         "Ｙ－ドラゴン・ヘッド"
@@ -26860,7 +27734,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn15": "Rare"
+        "pn15": "Rare",
+        "ss-p18": "Rare"
       },
       "guideNames": [
         "ＸＺ－キャタピラー・キャノン"
@@ -26884,7 +27759,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Rare",
-        "pn15": "Super Rare"
+        "pn15": "Super Rare",
+        "ss-p18": "Ultra Rare"
       },
       "guideNames": [
         "ＸＹＺ－ドラゴン・キャノン"
@@ -26908,7 +27784,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn15": "Rare"
+        "pn15": "Rare",
+        "ss-p18": "Super Rare"
       },
       "guideNames": [
         "ＸＹ－ドラゴン・キャノン"
@@ -26999,7 +27876,8 @@ window.catalogData = {
       },
       "packs": {
         "p16": "Common",
-        "pn15": "Rare"
+        "pn15": "Rare",
+        "ss-p18": "Rare"
       },
       "guideNames": [
         "ＹＺ－キャタピラー・ドラゴン"
@@ -27071,7 +27949,8 @@ window.catalogData = {
       "jaText": "ユニオンモンスターを装備したモンスターが戦闘を行ったバトルフェイズ時にのみ発動する事ができる。ユニオンモンスターを装備して戦闘を行ったモンスター１体を選択し、装備されたユニオンを解除する。選択したモンスターはこのターンもう１度攻撃する事ができる。",
       "packs": {
         "p16": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Combination Attack",
@@ -27120,7 +27999,8 @@ window.catalogData = {
       "jaText": "１ターンに１度、自分のメインフェイズ時に手札からレベル４以下のユニオンモンスター１体を特殊召喚する事ができる。",
       "packs": {
         "p16": "Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Frontline Base",
@@ -27153,7 +28033,8 @@ window.catalogData = {
       "jaText": "①：デッキから「トゥーン」カード１枚を手札に加える。",
       "packs": {
         "p16": "Super Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [
         "Toon Table of Contests"
@@ -27172,7 +28053,8 @@ window.catalogData = {
       "jaText": "１０００LPを払ってこのカードを発動できる。",
       "packs": {
         "p16": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p10": "Super Rare"
       },
       "guideNames": [],
       "name": "Toon World",
@@ -27205,7 +28087,8 @@ window.catalogData = {
       "jaText": "相手の手札を見る。スピリットモンスターが手札に存在する場合、スピリットモンスター１体を選択して墓地に捨てる。",
       "packs": {
         "p16": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Fengsheng Mirror",
@@ -27254,7 +28137,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、スピリットモンスターはフィールド上に残り続ける。自分のエンドフェイズ時に手札を１枚捨てる。捨てなければ、このカードを破壊する。また、このカードがフィールド上から離れた時、フィールド上に存在する表側表示のスピリットモンスターは全て持ち主の手札に戻る。",
       "packs": {
         "p16": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Spiritual Energy Settle Machine",
@@ -27270,7 +28154,8 @@ window.catalogData = {
       "enText": "Target 1 Union monster in your GY; equip that target to an appropriate monster you control for that Union monster's effect.",
       "jaText": "自分の墓地のユニオンモンスター１体を選択し、自分フィールド上の装備可能なモンスターに装備する。",
       "packs": {
-        "p16": "Ultra Rare"
+        "p16": "Ultra Rare",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Roll Out!",
@@ -27287,7 +28172,8 @@ window.catalogData = {
       "jaText": "このカードのコントローラーは自分のスタンバイフェイズ毎に５００ライフポイントを払う。または、５００ライフポイント払わずにこのカードを破壊する。フィールド上に表側表示で存在するスピリットモンスターが自分の手札に戻った時、相手フィールド上に存在するモンスター１体を相手が選択して持ち主の手札に戻す。",
       "packs": {
         "p16": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [
         "地縛霊の誘い",
@@ -27339,7 +28225,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターが自分のレベル４以下のトゥーンモンスターに攻撃宣言した時にこの効果を発動できる。その相手モンスターの攻撃を自分への直接攻撃にする。",
       "packs": {
         "p16": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Toon Defense",
@@ -27372,7 +28259,8 @@ window.catalogData = {
       "jaText": "次の効果から１つを選択して発動する。●自分フィールド上に表側表示で存在するユニオンモンスター１体を選択し、自分フィールド上に表側表示で存在する装備可能なモンスターに装備する。●自分フィールド上に存在する装備カード扱いのユニオンモンスター１体の装備を解除して、自分フィールド上に表側攻撃表示で特殊召喚する。",
       "packs": {
         "p16": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Formation Union",
@@ -27389,7 +28277,8 @@ window.catalogData = {
       "jaText": "次の効果から１つを選択して発動する。\n●自分のデッキからカードを１枚ドローする。\n●相手フィールド上にスピリットモンスターが表側表示で存在する場合に発動する事ができる。自分のデッキからカードを２枚ドローする。",
       "packs": {
         "p16": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [
         "Corpse of Yata-Garasu"
@@ -27434,7 +28323,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [
         "Aqua Maddor"
@@ -27541,7 +28431,8 @@ window.catalogData = {
         "def": 1400
       },
       "packs": {
-        "p17": "Common"
+        "p17": "Common",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Luster Dragon #2",
@@ -27563,7 +28454,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Ojama Yellow",
@@ -27585,7 +28477,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Ojama Green",
@@ -27607,7 +28500,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Ojama Black",
@@ -27650,7 +28544,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Grand Tiki Elder",
@@ -27672,7 +28567,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Robotic Knight",
@@ -27694,7 +28590,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Mushroom Man",
@@ -27716,7 +28613,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Gil Garth",
@@ -27779,7 +28677,8 @@ window.catalogData = {
         "def": 2450
       },
       "packs": {
-        "p17": "Common"
+        "p17": "Common",
+        "ss-p10": "Super Rare"
       },
       "guideNames": [],
       "name": "Cosmo Queen",
@@ -27801,7 +28700,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn09": "Rare"
+        "pn09": "Rare",
+        "ss-p07": "Super Rare"
       },
       "guideNames": [],
       "name": "Cyber-Tech Alligator",
@@ -27823,7 +28723,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Luster Dragon",
@@ -27845,7 +28746,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Giant Red Seasnake",
@@ -27951,7 +28853,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Shining Abyss",
@@ -28057,7 +28960,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Thousand-Eyes Idol",
@@ -28079,7 +28983,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "Sengenjin",
@@ -28101,7 +29006,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p07": "Rare"
       },
       "guideNames": [
         "Millennium Sheild"
@@ -28293,7 +29199,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn03": "Super Rare"
+        "pn03": "Super Rare",
+        "ss-p07": "Super Rare"
       },
       "guideNames": [],
       "name": "Zoa",
@@ -28335,7 +29242,8 @@ window.catalogData = {
         "def": 2350
       },
       "packs": {
-        "p17": "Common"
+        "p17": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Tri-Horned Dragon",
@@ -28504,7 +29412,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Amphibian Beast",
@@ -28526,7 +29435,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Humanoid Slime",
@@ -28548,7 +29458,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Prevent Rat",
@@ -28654,7 +29565,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "The Gross Ghost of Fled Dreams",
@@ -28676,7 +29588,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Labyrinth Wall",
@@ -28719,7 +29632,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [
         "Melchid the Four-Faced Breast"
@@ -28784,7 +29698,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p17": "Common"
+        "p17": "Common",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "7 Colored Fish",
@@ -28827,7 +29742,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Wall Shadow",
@@ -29103,7 +30019,8 @@ window.catalogData = {
       },
       "packs": {
         "p17": "Rare",
-        "pn18": "Super Rare"
+        "pn18": "Super Rare",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Ojama King",
@@ -29204,7 +30121,8 @@ window.catalogData = {
       "enText": "If this card is sent from the hand or field to the GY: Add 1 each of \"Ojama Green\", \"Ojama Yellow\", and \"Ojama Black\" from your Deck to your hand.",
       "jaText": "①：このカードが手札・フィールドから墓地へ送られた場合に発動する。デッキから「おジャマ・グリーン」「おジャマ・イエロー」「おジャマ・ブラック」を１体ずつ手札に加える。",
       "packs": {
-        "p17": "Rare"
+        "p17": "Rare",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Ojamagic",
@@ -29220,7 +30138,8 @@ window.catalogData = {
       "enText": "(This card is always treated as a \"Ojama\" card.)Select 1 face-up \"Ojama King\". Destroy all \"Ojama\" monsters on the field, except the selected \"Ojama King\". It gains 1000 ATK for each monster destroyed this way.",
       "jaText": "フィールド上に表側表示で存在する「おジャマ・キング」１体を選択する。選択した「おジャマ・キング」以外の「おジャマ」と名のついたモンスターを全て破壊する。破壊したモンスター１体につき、選択した「おジャマ・キング」１体の攻撃力は１０００ポイントアップする。",
       "packs": {
-        "p17": "Common"
+        "p17": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Ojamuscle",
@@ -29237,7 +30156,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に「おジャマ・グリーン」「おジャマ・イエロー」「おジャマ・ブラック」が表側表示で存在する場合に発動する事ができる。相手フィールド上に存在するカードを全て破壊する。",
       "packs": {
         "p17": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Ojama Delta Hurricane!!",
@@ -29286,7 +30206,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に表側表示で存在する、全てのレベル２通常モンスター（トークンを除く）の元々の攻撃力と守備力は１０００ポイントアップする。エンドフェイズ時に自分フィールド上に存在するレベル２通常モンスターを全て破壊する。",
       "packs": {
         "p17": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Thousand Energy",
@@ -29302,7 +30223,8 @@ window.catalogData = {
       "enText": "Face-up Normal Monsters on the field are unaffected by your opponent's Spell Cards. This card is destroyed during your second Standby Phase after activation.",
       "jaText": "フィールド上に表側表示で存在する通常モンスターは相手の魔法カードの効果を受けない。このカードは発動後、２回目の自分のスタンバイフェイズ時に破壊される。",
       "packs": {
-        "p17": "Common"
+        "p17": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Dust Barrier",
@@ -29319,7 +30241,8 @@ window.catalogData = {
       "jaText": "自分フィールド上にレベル２以下の通常モンスターが表側表示で５体存在する時に発動する事ができる。お互いのプレイヤーは手札を全て捨て、レベル２以下の通常モンスターを除くフィールド上に存在するカードを全て破壊する。",
       "packs": {
         "p17": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "The Law of the Normal",
@@ -29352,7 +30275,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する全ての効果モンスター以外のモンスターは魔法の効果を受けない。",
       "packs": {
         "p17": "Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Non-Spellcasting Area",
@@ -29385,7 +30309,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するレベル３以下の通常モンスターに装備する事ができる。このカードの発動時、装備モンスター以外の自分フィールド上に存在する通常モンスター（トークンを除く）を全て生け贄に捧げる。生け贄に捧げた通常モンスター１体につき、装備モンスターの攻撃力は１０００ポイントアップする。",
       "packs": {
         "p17": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Sword of the Soul-Eater",
@@ -29402,7 +30327,8 @@ window.catalogData = {
       "jaText": "各プレイヤーは自分のターンのエンドフェイズ時に１度だけ、レベル４通常モンスター１体を手札から特殊召喚する事ができる。",
       "packs": {
         "p17": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Two-Man Cell Battle",
@@ -29419,7 +30345,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に同名通常モンスター（トークンを除く）が３体存在する時に発動する事ができる。発動ターンのみ、３体の同名通常モンスターは相手プレイヤーに直接攻撃をする事ができる。",
       "packs": {
         "p17": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Delta Attacker",
@@ -29436,7 +30363,8 @@ window.catalogData = {
       "jaText": "①：トークン以外の自分フィールドの通常モンスター１体を対象として発動できる。その通常モンスターをリリースし、相手フィールドのモンスター１体を選んで破壊する。",
       "packs": {
         "p17": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Order to Charge",
@@ -29453,7 +30381,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に表側表示で存在する、全てのレベル１通常モンスター（トークンを除く）の元々の攻撃力と守備力は２０００ポイントアップする。エンドフェイズ時に自分フィールド上に存在するレベル１通常モンスターを全て破壊する。",
       "packs": {
         "p17": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Triangle Power",
@@ -29502,7 +30431,8 @@ window.catalogData = {
       "jaText": "ドローフェイズにドローしたカードが通常モンスターだった場合、そのカードを相手に見せる事で、自分はカードをもう１枚ドローする事ができる。",
       "packs": {
         "p17": "Ultra Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p19": "Super Rare"
       },
       "guideNames": [],
       "name": "Heart of the Underdog",
@@ -29519,7 +30449,8 @@ window.catalogData = {
       "jaText": "このカードを発動するターン、自分はバトルフェイズを行えない。①：自分のモンスターゾーンの、「デーモンの召喚」または雷族モンスター１体を対象として発動できる。そのモンスターの攻撃力以下の守備力を持つ、相手フィールドのモンスターを全て破壊する。",
       "packs": {
         "p17": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [
         "Makiu"
@@ -29538,7 +30469,8 @@ window.catalogData = {
       "jaText": "８００ライフポイントを払う。自分のデッキの上からカードを４枚めくり、その中のレベル３以下の通常モンスターを自分フィールド上に特殊召喚する。それ以外のカードはデッキに戻してシャッフルする。",
       "packs": {
         "p17": "Ultra Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Enchanting Fitting Room",
@@ -29555,7 +30487,8 @@ window.catalogData = {
       "jaText": "「迷宮壁－ラビリンス・ウォール－」に装備する。「迷宮壁－ラビリンス・ウォール－」と装備したこのカードを生け贄に捧げる事で、デッキから「ウォール・シャドウ」を特殊召喚する。",
       "packs": {
         "p17": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Magical Labyrinth",
@@ -29572,7 +30505,8 @@ window.catalogData = {
       "jaText": "①：自分の墓地の通常モンスター１体を対象として発動できる。そのモンスターを守備表示で特殊召喚する。この効果で特殊召喚したモンスターは攻撃できない。",
       "packs": {
         "p17": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [
         "Silent Fiend"
@@ -29591,7 +30525,8 @@ window.catalogData = {
       "jaText": "①：自分の墓地の通常モンスター２体を対象として発動できる。そのモンスターを手札に加える。",
       "packs": {
         "p17": "Super Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Dark Factory of Mass Production",
@@ -29672,7 +30607,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドに「おジャマトークン」（獣族・光・星２・攻０／守１０００）３体を守備表示で特殊召喚する。このトークンはアドバンス召喚のためにはリリースできない。「おジャマトークン」が破壊された時にそのコントローラーは１体につき３００ダメージを受ける。",
       "packs": {
         "p17": "Ultra Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Ojama Trio",
@@ -29705,7 +30641,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在するレベル２以下の通常モンスター（トークンを除く）１体を選択して発動する。発動後、選択した通常モンスターを生け贄に捧げ、相手フィールド上の魔法・罠カードを２枚まで破壊する事ができる。",
       "packs": {
         "p17": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Order to Smash",
@@ -29721,7 +30658,8 @@ window.catalogData = {
       "enText": "When your opponent's monster declares an attack on your Normal Monster: Destroy all monsters on the field, except Attack Position Normal Monsters.",
       "jaText": "自分フィールド上の通常モンスターを攻撃対象とした相手モンスターの攻撃宣言時に発動できる。表側攻撃表示で存在する通常モンスター以外のフィールド上のモンスターを全て破壊する。",
       "packs": {
-        "p17": "Rare"
+        "p17": "Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Justi-Break",
@@ -29738,7 +30676,8 @@ window.catalogData = {
       "jaText": "各ターンのエンドフェイズ時、そのターンで戦闘によって破壊された自分のレベル２以下の通常モンスターの数だけ、デッキからレベル２以下の通常モンスターを選択して自分フィールド上に特殊召喚する。その後デッキをシャッフルする。",
       "packs": {
         "p17": "Super Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Human-Wave Tactics",
@@ -29786,7 +30725,8 @@ window.catalogData = {
       "enText": "Select 1 face-up Level 2 or lower Normal Monster you control to activate this card. Special Summon as many cards as possible from your Deck with the same name as the selected monster.",
       "jaText": "自分フィールド上に表側表示で存在する、レベル２以下の通常モンスター１体を選択して発動する。自分のデッキから、選択したカードと同名のカードを可能な限り自分フィールド上に特殊召喚する。",
       "packs": {
-        "p17": "Common"
+        "p17": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "The League of Uniform Nomenclature",
@@ -29819,7 +30759,8 @@ window.catalogData = {
       "jaText": "自分の墓地にモンスターが５体以上存在する場合に発動する事ができる。自分の墓地に存在する効果モンスター以外の攻撃力１５００以下のモンスターを３体まで選択して手札に加える。",
       "packs": {
         "p17": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p06": "Super Rare"
       },
       "guideNames": [],
       "name": "Backup Soldier",
@@ -29852,7 +30793,8 @@ window.catalogData = {
       "jaText": "①：自分の墓地の通常モンスター１体を対象としてこのカードを発動できる。そのモンスターを守備表示で特殊召喚する。このカードがフィールドから離れた時にそのモンスターは破壊される。そのモンスターが破壊された時にこのカードは破壊される。",
       "packs": {
         "p17": "Rare",
-        "pn18": "Rare"
+        "pn18": "Rare",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Soul Resurrection",
@@ -29874,7 +30816,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Big Koala",
@@ -29938,7 +30881,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Mystical Sheep #1",
@@ -29959,7 +30903,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p18": "Common"
+        "p18": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Etoile Cyber",
@@ -30001,7 +30946,8 @@ window.catalogData = {
         "def": 900
       },
       "packs": {
-        "p18": "Super Rare"
+        "p18": "Super Rare",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Summoner of Illusions",
@@ -30044,7 +30990,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Goddess with the Third Eye",
@@ -30066,7 +31013,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Zombyra the Dark",
@@ -30088,7 +31036,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [
         "Des Kangeroo"
@@ -30112,7 +31061,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Super Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Des Koala",
@@ -30133,7 +31083,8 @@ window.catalogData = {
         "def": 1100
       },
       "packs": {
-        "p18": "Common"
+        "p18": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Beastking of the Swamps",
@@ -30154,7 +31105,8 @@ window.catalogData = {
         "def": 1100
       },
       "packs": {
-        "p18": "Ultra Rare"
+        "p18": "Ultra Rare",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "King of the Swamp",
@@ -30176,7 +31128,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Versago the Destroyer",
@@ -30302,7 +31255,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p18": "Super Rare"
+        "p18": "Super Rare",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "The Earth - Hex-Sealed Fusion",
@@ -30323,7 +31277,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p18": "Super Rare"
+        "p18": "Super Rare",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "The Light - Hex-Sealed Fusion",
@@ -30344,7 +31299,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p18": "Super Rare"
+        "p18": "Super Rare",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "The Dark - Hex-Sealed Fusion",
@@ -30429,7 +31385,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Zombie Warrior",
@@ -30451,7 +31408,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p11": "Ultra Rare"
       },
       "guideNames": [],
       "name": "The Last Warrior from Another Planet",
@@ -30662,7 +31620,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Crimson Sunbird",
@@ -30705,7 +31664,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn07": "Super Rare"
+        "pn07": "Super Rare",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Thousand Dragon",
@@ -30895,7 +31855,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn03": "Super Rare"
+        "pn03": "Super Rare",
+        "ss-p09": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Twin-Headed Thunder Dragon",
@@ -30937,7 +31898,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p18": "Rare"
+        "p18": "Rare",
+        "ss-p21": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Fiend Skull Dragon",
@@ -30980,7 +31942,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Bickuribox",
@@ -31044,7 +32007,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn07": "Ultra Rare"
+        "pn07": "Ultra Rare",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "Alligator's Sword Dragon",
@@ -31108,7 +32072,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Humanoid Worm Drake",
@@ -31151,7 +32116,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [
         "Bracchio-Raidus"
@@ -31258,7 +32224,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p18": "Rare"
+        "p18": "Rare",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Flame Swordsman",
@@ -31301,7 +32268,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Super Rare",
-        "pn17": "Rare"
+        "pn17": "Rare",
+        "ss-p19": "Rare"
       },
       "guideNames": [
         "マスター・オブ・ＯＺ",
@@ -31410,7 +32378,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Rabid Horseman",
@@ -31453,7 +32422,8 @@ window.catalogData = {
       },
       "packs": {
         "p18": "Rare",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [
         "Layrinth Tank"
@@ -31597,7 +32567,8 @@ window.catalogData = {
       "enText": "Pay 1000 LP; Special Summon 1 Level 5 or lower Fusion Monster from your Extra Deck, but it cannot attack, also it is destroyed during the End Phase. (This is treated as a Fusion Summon.) You can only activate 1 \"Instant Fusion\" per turn.",
       "jaText": "このカード名のカードは１ターンに１枚しか発動できない。\n①：１０００LPを払って発動できる。レベル５以下の融合モンスター１体を融合召喚扱いでEXデッキから特殊召喚する。この効果で特殊召喚したモンスターは攻撃できず、エンドフェイズに破壊される。",
       "packs": {
-        "p18": "Ultra Rare"
+        "p18": "Ultra Rare",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Instant Fusion",
@@ -31614,7 +32585,8 @@ window.catalogData = {
       "jaText": "融合モンスターがカードの効果で破壊され墓地へ送られた時、その融合モンスターに記されている融合素材モンスター１体を自分の墓地から選択し、自分フィールド上に特殊召喚する。",
       "packs": {
         "p18": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Centrifugal Field",
@@ -31631,7 +32603,8 @@ window.catalogData = {
       "jaText": "①：８００LPを払い、自分の墓地の融合モンスター１体を対象としてこのカードを発動できる。そのモンスターを特殊召喚し、このカードを装備する。このカードが破壊された時にそのモンスターは除外される。",
       "packs": {
         "p18": "Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Re-Fusion",
@@ -31680,7 +32653,8 @@ window.catalogData = {
       "jaText": "レベル６以下の融合モンスターのみ装備可能。装備モンスターの攻撃力と守備力は１５００ポイントアップする。",
       "packs": {
         "p18": "Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Fusion Weapon",
@@ -31697,7 +32671,8 @@ window.catalogData = {
       "jaText": "①：お互いのプレイヤーは、自分メインフェイズに発動できる。自分の手札・フィールドから、融合モンスターカードによって決められた融合素材モンスターを除外し、その融合モンスター１体をEXデッキから融合召喚する。",
       "packs": {
         "p18": "Super Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Fusion Gate",
@@ -31713,7 +32688,8 @@ window.catalogData = {
       "enText": "Target 1 \"Polymerization\" in your GY, and 1 monster in your GY that was used as material for a Fusion Summon; add them to your hand.",
       "jaText": "①：自分の墓地の、「融合」１枚と融合召喚に使用した融合素材モンスター１体を対象として発動できる。そのカードを手札に加える。",
       "packs": {
-        "p18": "Super Rare"
+        "p18": "Super Rare",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Fusion Recovery",
@@ -31745,7 +32721,8 @@ window.catalogData = {
       "enText": "During your 1st Standby Phase after this card's activation: Show 1 Fusion Monster in your Extra Deck and send the Fusion Materials listed on it from your Main Deck to the GY. During your 2nd Standby Phase after this card's activation: Fusion Summon 1 Fusion Monster from your Extra Deck with the same name as the monster you showed, and target it with this card. When this card leaves the field, destroy that target. When that target is destroyed, destroy this card.",
       "jaText": "①：このカードの発動後１回目の自分スタンバイフェイズに発動する。EXデッキの融合モンスター１体を相手に見せ、そのモンスターによって決められた融合素材モンスターをデッキから墓地へ送る。\n②：このカードの発動後２回目の自分スタンバイフェイズに発動する。このカードの①の効果で見せたモンスターと同名の融合モンスター１体を融合召喚する。このカードがフィールドから離れる時にそのモンスターは破壊される。そのモンスターが破壊される時にこのカードは破壊される。",
       "packs": {
-        "p18": "Ultra Rare"
+        "p18": "Ultra Rare",
+        "ss-p26": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Future Fusion",
@@ -31762,7 +32739,8 @@ window.catalogData = {
       "jaText": "①：自分の手札・フィールドのモンスターを融合素材とし、融合モンスター１体を融合召喚する。",
       "packs": {
         "p18": "Rare",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Polymerization",
@@ -31779,7 +32757,8 @@ window.catalogData = {
       "jaText": "①：フィールドの融合モンスター１体を対象として発動できる。その融合モンスターを持ち主のEXデッキに戻す。その後、EXデッキに戻したそのモンスターの融合召喚に使用した融合素材モンスター一組が自分の墓地に揃っていれば、その一組を自分フィールドに特殊召喚できる。",
       "packs": {
         "p18": "Super Rare",
-        "pn08": "Rare"
+        "pn08": "Rare",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "De-Fusion",
@@ -31796,7 +32775,8 @@ window.catalogData = {
       "jaText": "自分のデッキから「融合」魔法カード１枚を手札に加える。",
       "packs": {
         "p18": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Fusion Sage",
@@ -31828,7 +32808,8 @@ window.catalogData = {
       "enText": "Send 2 random Fusion Monsters from your opponent's Extra Deck to the Graveyard.",
       "jaText": "相手の融合デッキから融合モンスター２体をランダムに墓地に送る。",
       "packs": {
-        "p18": "Common"
+        "p18": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Success Probability 0%",
@@ -31876,7 +32857,8 @@ window.catalogData = {
       "enText": "Activate only when your opponent Fusion Summons a Fusion Monster. Tribute 1 monster to take control of that Fusion Monster.",
       "jaText": "相手が融合モンスターを融合召喚した時に発動する事ができる。自分フィールド上のモンスター１体を生け贄に捧げる事で、その融合モンスター１体のコントロールを得る。",
       "packs": {
-        "p18": "Common"
+        "p18": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Chthonian Polymer",
@@ -31892,7 +32874,8 @@ window.catalogData = {
       "enText": "Neither player can Fusion Summon.",
       "jaText": "お互いのプレイヤーは融合召喚をする事ができない。",
       "packs": {
-        "p18": "Common"
+        "p18": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Non-Fusion Area",
@@ -31909,7 +32892,8 @@ window.catalogData = {
       "jaText": "融合モンスターが特殊召喚された時に発動する事ができる。フィールド上に存在する全ての融合モンスターを融合デッキに戻す。",
       "packs": {
         "p18": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Mispolymerization",
@@ -31946,7 +32930,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ クレイマン"
@@ -31969,7 +32954,8 @@ window.catalogData = {
         "def": 1400
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ スパークマン"
@@ -31992,7 +32978,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ バーストレディ"
@@ -32015,7 +33002,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ フェザーマン"
@@ -32149,7 +33137,8 @@ window.catalogData = {
         "def": 300
       },
       "packs": {
-        "p19": "Ultra Rare"
+        "p19": "Ultra Rare",
+        "ss-p24": "Super Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ エアーマン"
@@ -32172,7 +33161,8 @@ window.catalogData = {
         "def": 1800
       },
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ エッジマン"
@@ -32287,7 +33277,8 @@ window.catalogData = {
         "def": 1800
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ ネクロダークマン"
@@ -32310,7 +33301,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p24": "Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ バブルマン"
@@ -32333,7 +33325,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ バブルマン・ネオ"
@@ -32494,7 +33487,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p22": "Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ ワイルドマン"
@@ -32559,7 +33553,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Wroughtweiler",
@@ -32764,7 +33759,8 @@ window.catalogData = {
         "def": 2600
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Ultra Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ エリクシーラー"
@@ -32879,7 +33875,8 @@ window.catalogData = {
         "def": 1500
       },
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p08": "Super Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ サンダー・ジャイアント"
@@ -32948,7 +33945,8 @@ window.catalogData = {
         "def": 2100
       },
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p25": "Ultra Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ シャイニング・フレア・ウィングマン"
@@ -32971,7 +33969,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ スチーム・ヒーラー"
@@ -33040,7 +34039,8 @@ window.catalogData = {
         "def": 2800
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Super Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ テンペスター"
@@ -33155,7 +34155,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Super Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ フレイム・ウィングマン"
@@ -33201,7 +34202,8 @@ window.catalogData = {
         "def": 3000
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ マッドボールマン"
@@ -33224,7 +34226,8 @@ window.catalogData = {
         "def": 2500
       },
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Super Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ ランパートガンナー"
@@ -33270,7 +34273,8 @@ window.catalogData = {
         "def": 2300
       },
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p22": "Super Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ ワイルドジャギーマン"
@@ -33401,7 +34405,8 @@ window.catalogData = {
       "enText": "Destroy Spells/Traps on the field equal to the number of \"Elemental HERO\" cards you control.",
       "jaText": "①：自分フィールドの「E・HERO」カードの数だけ、フィールドの魔法・罠カードを選んで破壊する。",
       "packs": {
-        "p19": "Super Rare"
+        "p19": "Super Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [
         "Ｒ－ライトジャスティス"
@@ -33419,7 +34424,8 @@ window.catalogData = {
       "enText": "Add 1 \"Elemental HERO\" monster from your Deck to your hand.",
       "jaText": "①：デッキから「E・HERO」モンスター１体を手札に加える。",
       "packs": {
-        "p19": "Ultra Rare"
+        "p19": "Ultra Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [
         "Ｅ－エマージェンシーコール"
@@ -33437,7 +34443,8 @@ window.catalogData = {
       "enText": "Target 1 face-up monster you control; until the end of this turn, it gains 500 ATK, and if it attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
       "jaText": "①：自分フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの攻撃力はターン終了時まで５００アップし、このターンそのモンスターが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。",
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [
         "Ｈ－ヒートハート"
@@ -33455,7 +34462,8 @@ window.catalogData = {
       "enText": "Target 1 \"Elemental HERO\" Normal Monster in your GY; Special Summon that target.",
       "jaText": "①：自分の墓地の「E・HERO」通常モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [
         "Ｏ－オーバーソウル"
@@ -33473,7 +34481,8 @@ window.catalogData = {
       "enText": "Equip only to \"Elemental HERO Wildheart\". It gains 500 ATK. When the equipped monster is destroyed by a card effect and sent to the Graveyard: Destroy all Spell and Trap Cards on the field, then inflict 100 damage to your opponent for each Spell/Trap Card destroyed by this effect.",
       "jaText": "「E・HERO ワイルドマン」にのみ装備可能。装備モンスターの攻撃力は５００ポイントアップする。装備モンスターが他のカードの効果によって破壊され墓地へ送られた時、フィールド上の魔法・罠カードを全て破壊する。破壊した魔法・罠カードの枚数×１００ポイントダメージを相手ライフに与える。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Cyclone Boomerang",
@@ -33489,7 +34498,8 @@ window.catalogData = {
       "enText": "Equip only to \"Elemental HERO Sparkman\". During your Main Phase: You can target 1 face-up monster; change the battle position of that target. After you use this effect 3 times, destroy this card.",
       "jaText": "「E・HERO スパークマン」にのみ装備可能。自分のターンのメインフェイズ時に表側表示モンスター１体の表示形式を変更する事ができる。この効果を３回使用した後、このカードを破壊する。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Spark Blaster",
@@ -33537,7 +34547,8 @@ window.catalogData = {
       "enText": "If you control a face-up \"Elemental HERO Burstinatrix\": Return all face-up \"Elemental HERO\" monsters on the field to the hand, except \"Elemental HERO Burstinatrix\".",
       "jaText": "「E・HERO バーストレディ」が自分フィールド上に表側表示で存在する時のみ発動する事ができる。フィールド上の「E・HERO バーストレディ」以外の「E・HERO」と名のついたモンスターを全て持ち主の手札に戻す。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Burst Return",
@@ -33553,7 +34564,8 @@ window.catalogData = {
       "enText": "You can only activate this card while there is a face-up \"Elemental Hero Bubbleman\" on your side of the field. During this turn, you can activate 1 Trap Card from your hand.",
       "jaText": "「E・HERO バブルマン」が自分フィールド上に表側表示で存在する時のみ発動する事ができる。このターン、自分は手札から罠カード１枚を発動する事ができる。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Bubble Illusion",
@@ -33569,7 +34581,8 @@ window.catalogData = {
       "enText": "Target 1 face-up Attack Position \"Elemental HERO Bubbleman\" you control and 1 face-up Attack Position monster your opponent controls; change both those targets to Defense Position, then Tribute that \"Elemental HERO Bubbleman\", then Special Summon 1 \"Elemental HERO\" monster from your hand.",
       "jaText": "「E・HERO バブルマン」がフィールド上に表側表示で存在する時のみ発動する事ができる。自分フィールド上に表側攻撃表示で存在する「E・HERO バブルマン」１体と相手フィールド上に表側攻撃表示で存在するモンスター１体を守備表示にする。守備表示にした「E・HERO バブルマン」１体を生け贄に捧げ、「E・HERO」と名のつくモンスター１体を手札から特殊召喚する。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Bubble Shuffle",
@@ -33585,7 +34598,8 @@ window.catalogData = {
       "enText": "You can only equip this card to \"Elemental Hero Bubbleman\". Increase the ATK of the equipped monster by 800 points. If the equipped monster would be destroyed as a result of battle, destroy this card instead, and make the Battle Damage to the controller of the equipped monster 0.",
       "jaText": "「E・HERO バブルマン」にのみ装備可能。装備モンスターの攻撃力は８００ポイントアップする。装備モンスターが戦闘で破壊される場合、代わりにこのカードを破壊し、装備モンスターのコントローラーへの戦闘ダメージを０にする。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Bubble Blaster",
@@ -33651,7 +34665,8 @@ window.catalogData = {
       "enText": "Target 1 face-up \"Elemental HERO\" monster you control; halve its ATK until the end of this turn, but it can attack twice during this turn's Battle Phase.",
       "jaText": "自分フィールド上に表側表示で存在する「E・HERO」と名のついたモンスター１体を選択して発動する。このターン選択したモンスターの攻撃力は半分になり、１度のバトルフェイズ中に２回攻撃する事ができる。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Hero Heart",
@@ -33667,7 +34682,8 @@ window.catalogData = {
       "enText": "Banish \"H - Heated Heart\", \"E - Emergency Call\", \"R - Righteous Justice\" and \"O - Oversoul\" from your GY; Special Summon 1 \"Elemental HERO\" Normal Monster from your Deck. All \"Elemental HERO\" Normal Monsters you currently control can attack your opponent directly this turn.",
       "jaText": "自分の墓地の「H－ヒートハート」「E－エマージェンシーコール」「R－ライトジャスティス」「O－オーバーソウル」をゲームから除外して発動する。自分のデッキから「E・HERO」と名のついた通常モンスター１体を特殊召喚する。このターン自分フィールド上の「E・HERO」と名のついた通常モンスターは、相手プレイヤーに直接攻撃をする事ができる。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Hero Flash!!",
@@ -33699,7 +34715,8 @@ window.catalogData = {
       "enText": "Special Summon 1 \"Elemental HERO\" monster from your hand, but it cannot attack, also return it to the hand during the End Phase.",
       "jaText": "手札から「E・HERO」と名のついたモンスター１体を特殊召喚する。この効果で特殊召喚したモンスターは攻撃できず、このターンのエンドフェイズ時に持ち主の手札に戻る。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Fake Hero",
@@ -33715,7 +34732,8 @@ window.catalogData = {
       "enText": "Target 1 face-up \"Elemental HERO Avian\" you control; during this turn, that target can attack a number of times equal to the number of monsters you control when this card resolves, but cannot attack directly, and other monsters you control cannot attack this turn.",
       "jaText": "自分フィールド上に表側表示で存在する「E・HERO フェザーマン」１体を選択して発動する。このターン、選択したカードは自分フィールド上のモンスターの数だけ攻撃する事ができる。その場合、相手プレイヤーに直接攻撃をする事はできず、他の自分のモンスターは攻撃する事ができない。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Feather Shot",
@@ -33779,7 +34797,8 @@ window.catalogData = {
       "enText": "If an \"Elemental HERO\" monster attacks a monster that has a higher ATK, the attacking monster gains 1000 ATK during damage calculation only.",
       "jaText": "①：「E・HERO」モンスターの攻撃力は、自身の攻撃力より高い攻撃力を持つモンスターに攻撃するダメージ計算時のみ１０００アップする。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Skyscraper",
@@ -33811,7 +34830,8 @@ window.catalogData = {
       "enText": "Fusion Summon 1 \"Elemental HERO\" Fusion Monster from your Extra Deck, by banishing Fusion Materials mentioned on it from your field or GY.",
       "jaText": "①：自分のフィールド・墓地のモンスターを融合素材として除外し、「E・HERO」融合モンスター１体を融合召喚する。",
       "packs": {
-        "p19": "Ultra Rare"
+        "p19": "Ultra Rare",
+        "ss-p25": "Super Rare"
       },
       "guideNames": [],
       "name": "Miracle Fusion",
@@ -33859,7 +34879,8 @@ window.catalogData = {
       "enText": "Tribute 1 \"Elemental HERO Bladedge\" to target 1 monster your opponent controls; destroy that target and inflict damage to your opponent equal to that target's original ATK.",
       "jaText": "自分フィールド上に存在する「E・HERO エッジマン」１体を生け贄に捧げる。相手フィールド上に存在するモンスター１体を破壊し、そのモンスターの元々の攻撃力分のダメージを相手ライフに与える。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Edge Hammer",
@@ -33875,7 +34896,8 @@ window.catalogData = {
       "enText": "Gain 1000 Life Points for each face-up \"Elemental HERO\" monster you control.",
       "jaText": "自分フィールド上に表側表示で存在する「E・HERO」と名のついたモンスター１体につき、自分は１０００ライフポイント回復する。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Elemental Recharge",
@@ -33907,7 +34929,8 @@ window.catalogData = {
       "enText": "When an \"Elemental HERO Clayman\" you control is targeted for an attack (even if it is face-down, but reveal it to your opponent in that case): Destroy the attacking monster and that \"Elemental HERO Clayman\", and inflict 800 damage to your opponent.",
       "jaText": "自分フィールド上の「E・HERO クレイマン」が攻撃対象に選択された時に発動する事ができる（選択されたカードがセットされている場合、そのカードをめくって確認する）。攻撃モンスターと選択された「E・HERO クレイマン」を破壊し、相手ライフに８００ポイントダメージを与える。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Clay Charge",
@@ -33955,7 +34978,8 @@ window.catalogData = {
       "enText": "When a monster you control is destroyed by battle and sent to the GY: Special Summon 1 Level 4 or lower \"Elemental HERO\" monster from your hand or Deck.",
       "jaText": "①：自分フィールドのモンスターが戦闘で破壊され墓地へ送られた時に発動できる。手札・デッキからレベル４以下の「E・HERO」モンスター１体を特殊召喚する。",
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Hero Signal",
@@ -33971,7 +34995,8 @@ window.catalogData = {
       "enText": "During the Battle Phase, if an \"Elemental HERO\" monster you controlled was destroyed by battle this turn: Make the Battle Damage from 1 of your opponent's monsters 0.",
       "jaText": "自分フィールド上の「E・HERO」と名のついたモンスターが戦闘によって破壊された場合、そのターンのバトルフェイズ中に発動する事ができる。相手モンスター１体からの戦闘ダメージを０にする。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Hero Spirit",
@@ -33987,7 +35012,8 @@ window.catalogData = {
       "enText": "Negate 1 attack from an opponent's monster. You must control a face-up \"Elemental HERO\" monster to resolve this effect.",
       "jaText": "自分フィールド上に「E・HERO」と名のついたモンスターが表側表示で存在する場合、相手モンスターの攻撃を１度だけ無効にする。",
       "packs": {
-        "p19": "Common"
+        "p19": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Hero Barrier",
@@ -34019,7 +35045,8 @@ window.catalogData = {
       "enText": "When a Spell/Trap Card is activated while you control a face-up \"Elemental HERO Avian\": Negate the activation and destroy it.",
       "jaText": "自分フィールド上に「E・HERO フェザーマン」が表側表示で存在する場合に発動する事ができる。魔法・罠の発動を無効にし、そのカードを破壊する。",
       "packs": {
-        "p19": "Rare"
+        "p19": "Rare",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Feather Wind",
@@ -34181,7 +35208,8 @@ window.catalogData = {
       },
       "packs": {
         "p20": "Common",
-        "pn06": "Rare"
+        "pn06": "Rare",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Mechanicalchaser",
@@ -34371,7 +35399,8 @@ window.catalogData = {
       },
       "packs": {
         "p20": "Ultra Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Manju of the Ten Thousand Hands",
@@ -34393,7 +35422,8 @@ window.catalogData = {
       },
       "packs": {
         "p20": "Common",
-        "pn07": "Ultra Rare"
+        "pn07": "Ultra Rare",
+        "ss-p03": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Black Luster Soldier",
@@ -34436,7 +35466,8 @@ window.catalogData = {
       },
       "packs": {
         "p20": "Rare",
-        "pn07": "Ultra Rare"
+        "pn07": "Ultra Rare",
+        "ss-p14": "Ultra Rare"
       },
       "guideNames": [],
       "name": "The Masked Beast",
@@ -34521,7 +35552,8 @@ window.catalogData = {
       },
       "packs": {
         "p20": "Super Rare",
-        "pn08": "Ultra Rare"
+        "pn08": "Ultra Rare",
+        "ss-p10": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Relinquished",
@@ -34563,7 +35595,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p20": "Ultra Rare"
+        "p20": "Ultra Rare",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Demise, King of Armageddon",
@@ -34626,7 +35659,8 @@ window.catalogData = {
         "def": 2300
       },
       "packs": {
-        "p20": "Common"
+        "p20": "Common",
+        "ss-p06": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Zera the Mant",
@@ -34753,7 +35787,8 @@ window.catalogData = {
       },
       "packs": {
         "p20": "Rare",
-        "pn19": "Super Rare"
+        "pn19": "Super Rare",
+        "ss-p20": "Ultra Rare"
       },
       "guideNames": [
         "Shinato, King of a Higher Plaine"
@@ -34818,7 +35853,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p20": "Super Rare"
+        "p20": "Super Rare",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Ruin, Queen of Oblivion",
@@ -34861,7 +35897,8 @@ window.catalogData = {
       },
       "packs": {
         "p20": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Fortress Whale",
@@ -34936,7 +35973,8 @@ window.catalogData = {
       "jaText": "「サクリファイス」の降臨に必要。①：レベルの合計が１以上になるように、自分の手札・フィールドのモンスターをリリースし、手札から「サクリファイス」を儀式召喚する。",
       "packs": {
         "p20": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Black Illusion Ritual",
@@ -34952,7 +35990,8 @@ window.catalogData = {
       "enText": "This card is used to Ritual Summon \"Ruin, Queen of Oblivion\" or \"Demise, King of Armageddon\". You must also Tribute monsters from your hand or field whose total Levels exactly equal the Level of the Ritual Monster you Ritual Summon.",
       "jaText": "①：レベルの合計が儀式召喚するモンスターと同じになるように、自分の手札・フィールドのモンスターをリリースし、手札から「破滅の女神ルイン」か「終焉の王デミス」を儀式召喚する。",
       "packs": {
-        "p20": "Common"
+        "p20": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "End of the World",
@@ -34985,7 +36024,8 @@ window.catalogData = {
       "jaText": "「カオス・ソルジャー」の降臨に必要。①：自分の手札・フィールドから、レベルの合計が８以上になるようにモンスターをリリースし、手札から「カオス・ソルジャー」を儀式召喚する。",
       "packs": {
         "p20": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Black Luster Ritual",
@@ -35034,7 +36074,8 @@ window.catalogData = {
       "jaText": "「仮面魔獣マスクド・ヘルレイザー」の降臨に必要。①：自分の手札・フィールドから、レベルの合計が８以上になるようにモンスターをリリースし、手札から「仮面魔獣マスクド・ヘルレイザー」を儀式召喚する。",
       "packs": {
         "p20": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Curse of the Masked Beast",
@@ -35099,7 +36140,8 @@ window.catalogData = {
       "jaText": "「天界王 シナト」の降臨に必要。フィールドか手札から、レベルが８以上になるようカードを生け贄に捧げなければならない。",
       "packs": {
         "p20": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Shinato's Ark",
@@ -35132,7 +36174,8 @@ window.catalogData = {
       "jaText": "８００ライフポイントを払う。自分の墓地から儀式モンスター１体を選択して自分フィールド上に特殊召喚し、このカードを装備する。このカードが破壊された時、装備モンスターをゲームから除外する。",
       "packs": {
         "p20": "Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Fulfillment of the Contract",
@@ -35148,7 +36191,8 @@ window.catalogData = {
       "enText": "Pay 1000 Life Points. Special Summon 1 Ritual Monster from your hand. The Ritual Monster Special Summoned by this effect cannot attack, and is destroyed during the End Phase. Only 1 \"Ritual Foregone\" can be activated per turn.",
       "jaText": "１０００ライフポイントを払って発動できる。手札から儀式モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターは攻撃できず、エンドフェイズ時に破壊される。「限定解除」は１ターンに１枚しか発動できない。",
       "packs": {
-        "p20": "Rare"
+        "p20": "Rare",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Ritual Foregone",
@@ -35244,7 +36288,8 @@ window.catalogData = {
       "enText": "This card is used to Ritual Summon \"Zera the Mant\". You must also Tribute monsters from your hand or field whose total Levels equal 8 or more.",
       "jaText": "「ゼラ」の降臨に必要。場か手札から、星の数が合計８個以上になるようカードを生け贄に捧げなければならない。",
       "packs": {
-        "p20": "Common"
+        "p20": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Zera Ritual",
@@ -35277,7 +36322,8 @@ window.catalogData = {
       "jaText": "地属性の儀式モンスターの降臨に使用する事ができる。フィールドか手札から、儀式召喚する地属性モンスターと同じレベルになるように生け贄を捧げなければならない。",
       "packs": {
         "p20": "Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Earth Chant",
@@ -35326,7 +36372,8 @@ window.catalogData = {
       "jaText": "闇属性の儀式モンスターの降臨に必要。①：レベルの合計が儀式召喚するモンスターと同じになるように、自分の手札・フィールドのモンスターをリリースし、手札から闇属性の儀式モンスター１体を儀式召喚する。",
       "packs": {
         "p20": "Ultra Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Contract with the Abyss",
@@ -35391,7 +36438,8 @@ window.catalogData = {
       "jaText": "「要塞クジラ」の降臨に必要。場か手札から、星の数が合計７個以上になるようカードを生け贄に捧げなければならない。",
       "packs": {
         "p20": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Fortress Whale's Oath",
@@ -35424,7 +36472,8 @@ window.catalogData = {
       "jaText": "レベル６以下の儀式モンスターのみ装備可能。装備モンスターの攻撃力と守備力は１５００ポイントアップする。",
       "packs": {
         "p20": "Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Ritual Weapon",
@@ -35440,7 +36489,8 @@ window.catalogData = {
       "enText": "Monster Cards Tributed for a Ritual Summon are returned to the owner's Deck instead of being sent to the Graveyard.",
       "jaText": "儀式召喚の生け贄にしたモンスターカードは墓地へは行かず、持ち主のデッキに戻る。その後デッキをシャッフルする。",
       "packs": {
-        "p20": "Common"
+        "p20": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Samsara",
@@ -35515,14 +36565,18 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Rare",
-        "pn15": "Ultra Rare"
+        "pn15": "Ultra Rare",
+        "ss-p01": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Blue-Eyes White Dragon",
       "japanese": "青眼の白龍",
       "reading": "ブルーアイズ・ホワイト・ドラゴン",
       "databaseKey": "Blue-Eyes White Dragon",
-      "artwork": "89631139"
+      "artwork": "89631139",
+      "alternateArtPacks": {
+        "ss-p07": "Ultra Rare"
+      }
     },
     {
       "id": "red-eyes",
@@ -35537,7 +36591,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Rare",
-        "pn03": "Ultra Rare"
+        "pn03": "Ultra Rare",
+        "ss-p05": "Ultra Rare"
       },
       "guideNames": [
         "Red-Eyes B. Dragon"
@@ -35602,7 +36657,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p21": "Common"
+        "p21": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Element Dragon",
@@ -35728,7 +36784,8 @@ window.catalogData = {
         "def": 500
       },
       "packs": {
-        "p21": "Super Rare"
+        "p21": "Super Rare",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Black Dragon's Chick",
@@ -35749,7 +36806,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p21": "Common"
+        "p21": "Common",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Cyberdark Edge",
@@ -35770,7 +36828,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p21": "Common"
+        "p21": "Common",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Cyberdark Keel",
@@ -35791,7 +36850,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p21": "Common"
+        "p21": "Common",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Cyberdark Horn",
@@ -35855,7 +36915,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Common",
-        "pn11": "Rare"
+        "pn11": "Rare",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Spear Dragon",
@@ -35897,7 +36958,8 @@ window.catalogData = {
         "def": 700
       },
       "packs": {
-        "p21": "Super Rare"
+        "p21": "Super Rare",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Kaibaman",
@@ -35939,7 +37001,8 @@ window.catalogData = {
         "def": 2500
       },
       "packs": {
-        "p21": "Common"
+        "p21": "Common",
+        "ss-p16": "Super Rare"
       },
       "guideNames": [],
       "name": "Tyrant Dragon",
@@ -36067,7 +37130,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Dragon Seeker",
@@ -36110,7 +37174,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Rare",
-        "pn11": "Super Rare"
+        "pn11": "Super Rare",
+        "ss-p15": "Rare"
       },
       "guideNames": [],
       "name": "Twin-Headed Behemoth",
@@ -36236,7 +37301,8 @@ window.catalogData = {
         "def": 2500
       },
       "packs": {
-        "p21": "Common"
+        "p21": "Common",
+        "ss-p22": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Blue-Eyes Shining Dragon",
@@ -36362,7 +37428,8 @@ window.catalogData = {
         "def": 1400
       },
       "packs": {
-        "p21": "Rare"
+        "p21": "Rare",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "White-Horned Dragon",
@@ -36425,7 +37492,8 @@ window.catalogData = {
         "def": 1100
       },
       "packs": {
-        "p21": "Super Rare"
+        "p21": "Super Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Masked Dragon",
@@ -36614,7 +37682,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p21": "Common"
+        "p21": "Common",
+        "ss-p24": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Red-Eyes Darkness Dragon",
@@ -36678,7 +37747,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Rare",
-        "pn04": "Rare"
+        "pn04": "Rare",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "Lord of D.",
@@ -36720,7 +37790,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p21": "Common"
+        "p21": "Common",
+        "ss-p26": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Cyberdark Dragon",
@@ -36765,7 +37836,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p05": "Ultra Rare"
       },
       "guideNames": [
         "B. Skull Dragon"
@@ -36789,7 +37861,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Common",
-        "pn15": "Ultra Rare"
+        "pn15": "Ultra Rare",
+        "ss-p07": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Blue-Eyes Ultimate Dragon",
@@ -36811,7 +37884,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Common",
-        "pn17": "Ultra Rare"
+        "pn17": "Ultra Rare",
+        "ss-p18": "Ultra Rare"
       },
       "guideNames": [
         "Master of Dragon Soldier"
@@ -36835,7 +37909,8 @@ window.catalogData = {
       },
       "packs": {
         "p21": "Common",
-        "pn06": "Ultra Rare"
+        "pn06": "Ultra Rare",
+        "ss-p08": "Ultra Rare"
       },
       "guideNames": [
         "Meteor B. Dragon"
@@ -36896,7 +37971,8 @@ window.catalogData = {
       "jaText": "自分フィールド上にドラゴン族モンスターが表側表示で存在する場合、次の効果から１つを選択して発動する。\n●相手ライフに８００ポイントダメージを与える。\n●フィールド上に表側表示で存在する守備力８００以下のモンスター１体を選択して破壊する。",
       "packs": {
         "p21": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Dragon's Gunfire",
@@ -36913,7 +37989,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドのレベル５以上のドラゴン族モンスター１体を選んで持ち主の手札に戻し、フィールドの魔法・罠カードを全て破壊する。",
       "packs": {
         "p21": "Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "A Wingbeat of Giant Dragon",
@@ -36930,7 +38007,8 @@ window.catalogData = {
       "jaText": "このカードを発動するターン、「真紅眼の黒竜」は攻撃できない。\n①：自分のモンスターゾーンの「真紅眼の黒竜」１体を対象として発動できる。その「真紅眼の黒竜」の元々の攻撃力分のダメージを相手に与える。",
       "packs": {
         "p21": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Inferno Fire Blast",
@@ -36963,7 +38041,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドにドラゴン族モンスターが存在する場合、フィールドの魔法・罠カード１枚を対象として発動できる。そのカードを破壊し、そのコントローラーに５００ダメージを与える。",
       "packs": {
         "p21": "Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Stamping Destruction",
@@ -36980,7 +38059,8 @@ window.catalogData = {
       "jaText": "①：このカードを発動したターンのエンドフェイズに、このターン自分の手札から捨てられたドラゴン族モンスター、及びこのターン自分の手札・フィールドからリリースされたドラゴン族モンスターの数だけ、自分はデッキからドローする。",
       "packs": {
         "p21": "Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Super Rejuvenation",
@@ -37012,7 +38092,8 @@ window.catalogData = {
       "enText": "Fusion Summon 1 Dragon Fusion Monster from your Extra Deck, by banishing Fusion Materials listed on it from your field or GY.",
       "jaText": "①：自分のフィールド・墓地から、ドラゴン族の融合モンスターカードによって決められた融合素材モンスターを除外し、その融合モンスター１体をEXデッキから融合召喚する。",
       "packs": {
-        "p21": "Ultra Rare"
+        "p21": "Ultra Rare",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Dragon's Mirror",
@@ -37029,7 +38110,8 @@ window.catalogData = {
       "jaText": "ドラゴン族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p21": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Dragon Treasure",
@@ -37046,7 +38128,8 @@ window.catalogData = {
       "jaText": "①：手札からドラゴン族モンスターを２体まで特殊召喚する。この効果はフィールドに「ロード・オブ・ドラゴン－ドラゴンの支配者－」が存在する場合に発動と処理ができる。",
       "packs": {
         "p21": "Common",
-        "pn04": "Rare"
+        "pn04": "Rare",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "The Flute of Summoning Dragon",
@@ -37079,7 +38162,8 @@ window.catalogData = {
       "jaText": "このカードを発動するターン、自分は「青眼の白龍」で攻撃できない。\n①：自分フィールドに「青眼の白龍」が存在する場合に発動できる。相手フィールドのモンスターを全て破壊する。",
       "packs": {
         "p21": "Rare",
-        "pn15": "Rare"
+        "pn15": "Rare",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "Burst Stream of Destruction",
@@ -37096,7 +38180,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、フィールド上に表側表示で存在する全てのドラゴン族モンスターは守備表示になり、表示形式を変更する事ができない。",
       "packs": {
         "p21": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Dragon Capture Jar",
@@ -37113,7 +38198,8 @@ window.catalogData = {
       "jaText": "手札を１枚捨てる。表側表示のドラゴン族モンスター１体を対象とする罠カードの効果を無効にし破壊する。",
       "packs": {
         "p21": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "The Dragon's Bead",
@@ -37130,7 +38216,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドのドラゴン族モンスター１体をリリースして発動できる。リリースしたモンスターの攻撃力以下の守備力を持つフィールドのモンスターを全て破壊する。",
       "packs": {
         "p21": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Burst Breath",
@@ -37147,7 +38234,8 @@ window.catalogData = {
       "jaText": "①：このカードが魔法＆罠ゾーンに存在する限り、自分フィールドのドラゴン族モンスターが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。",
       "packs": {
         "p21": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Dragon's Rage",
@@ -37164,7 +38252,8 @@ window.catalogData = {
       "jaText": "自分フィールド上の全てのモンスターは、エンドフェイズ時までドラゴン族になる。",
       "packs": {
         "p21": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "D. Tribe",
@@ -37186,7 +38275,8 @@ window.catalogData = {
       },
       "packs": {
         "p22": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p06": "Rare"
       },
       "guideNames": [
         "La jinn the Mystical Genie of the Lamp"
@@ -37252,7 +38342,8 @@ window.catalogData = {
       },
       "packs": {
         "p22": "Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p19": "Super Rare"
       },
       "guideNames": [],
       "name": "Royal Magical Library",
@@ -37441,7 +38532,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p22": "Common"
+        "p22": "Common",
+        "ss-p22": "Rare"
       },
       "guideNames": [
         "サイレント・マジシャン ＬＶ８"
@@ -37464,7 +38556,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p22": "Super Rare"
+        "p22": "Super Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [
         "サイレント・マジシャン ＬＶ４"
@@ -37487,7 +38580,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p22": "Ultra Rare"
+        "p22": "Ultra Rare",
+        "ss-p23": "Rare"
       },
       "guideNames": [
         "ＴＨＥ トリッキー"
@@ -37637,7 +38731,8 @@ window.catalogData = {
       },
       "packs": {
         "p22": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Gravekeeper's Assailant",
@@ -37847,7 +38942,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p22": "Common"
+        "p22": "Common",
+        "ss-p17": "Rare"
       },
       "guideNames": [],
       "name": "Gravekeeper's Spear Soldier",
@@ -37932,7 +39028,8 @@ window.catalogData = {
       },
       "packs": {
         "p22": "Common",
-        "pn14": "Rare"
+        "pn14": "Rare",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Hannibal Necromancer",
@@ -37975,7 +39072,8 @@ window.catalogData = {
       },
       "packs": {
         "p22": "Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "A Cat of Ill Omen",
@@ -38186,7 +39284,8 @@ window.catalogData = {
       },
       "packs": {
         "p22": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Ancient Lamp",
@@ -38291,7 +39390,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p22": "Super Rare"
+        "p22": "Super Rare",
+        "ss-p16": "Super Rare"
       },
       "guideNames": [],
       "name": "Apprentice Magician",
@@ -38434,7 +39534,8 @@ window.catalogData = {
       "jaText": "「王家の眠る谷－ネクロバレー」が自分フィールド上に存在している時に発動する事ができる。お互いの手札にあるモンスターカードを全て墓地に捨てる。",
       "packs": {
         "p22": "Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Royal Tribute",
@@ -38451,7 +39552,8 @@ window.catalogData = {
       "jaText": "①：フィールドの「墓守」モンスターの攻撃力・守備力は５００アップする。②：このカードがフィールドゾーンに存在する限り、お互いに墓地のカードを除外できず、墓地のカードへ及ぶ効果は無効化され、適用されない。",
       "packs": {
         "p22": "Ultra Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Necrovalley",
@@ -38500,7 +39602,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドに魔法使い族モンスターが存在する場合、自分フィールドのモンスター１体を対象として発動できる。その自分のモンスターをリリースし、手札から魔法使い族モンスター１体を特殊召喚する。その後、フィールドのモンスター１体を破壊できる。",
       "packs": {
         "p22": "Super Rare",
-        "pn12": "Rare"
+        "pn12": "Rare",
+        "ss-p13": "Super Rare"
       },
       "guideNames": [
         "Dimension Magic"
@@ -38518,7 +39621,8 @@ window.catalogData = {
       "enText": "Send 1 face-up \"The Tricky\" you control to the Graveyard; Special Summon \"Tricky Tokens\" (Spellcaster-Type/WIND/Level 5/ATK 2000/DEF 1200) in Defense Position, equal to the number of monsters your opponent controls. \"Tricky Tokens\" cannot declare an attack.",
       "jaText": "①：自分フィールドの表側表示の「THE トリッキー」１体を墓地へ送って発動できる。相手フィールドのモンスターの数だけ、自分フィールドに「トリッキートークン」（魔法使い族・風・星５・攻２０００／守１２００）を守備表示で特殊召喚する。このトークンは攻撃宣言できない。",
       "packs": {
-        "p22": "Common"
+        "p22": "Common",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "Tricky Spell 4",
@@ -38551,7 +39655,8 @@ window.catalogData = {
       "jaText": "魔法使い族モンスターにのみ装備可能。装備モンスターの攻撃力・守備力は３００ポイントアップする。",
       "packs": {
         "p22": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Book of Secret Arts",
@@ -38567,7 +39672,8 @@ window.catalogData = {
       "enText": "If you control 2 or more Attack Position Spellcaster monsters: Target 1 of them; its ATK becomes 3000 until the end of this turn, also for the rest of this turn after this card resolves, other Spellcaster monsters you control cannot attack.",
       "jaText": "①：自分フィールドに攻撃表示の魔法使い族モンスターが２体以上存在する場合、その内の１体を対象として発動できる。そのモンスターの攻撃力はターン終了時まで３０００になる。このカードの発動後、ターン終了時までそのモンスター以外の魔法使い族モンスターは攻撃できない。",
       "packs": {
-        "p22": "Common"
+        "p22": "Common",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Magicians Unite",
@@ -38583,7 +39689,8 @@ window.catalogData = {
       "enText": "Inflict 200 damage to your opponent for each Spellcaster monster you control. During your Draw Phase, if this card is in your GY, before you draw: You can give up your normal draw this turn, and if you do, add this card to your hand.",
       "jaText": "①：自分フィールドの魔法使い族モンスターの数×２００ダメージを相手に与える。②：このカードが墓地に存在する場合、自分ドローフェイズのドロー前に発動できる。このターン通常のドローを行う代わりに、このカードを手札に加える。",
       "packs": {
-        "p22": "Rare"
+        "p22": "Rare",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Magical Blast",
@@ -38600,7 +39707,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する魔法使い族モンスターを全て破壊する。",
       "packs": {
         "p22": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Last Day of Witch",
@@ -38681,7 +39789,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在する魔力カウンターを１０個取り除いて発動する。相手フィールド上に存在するカードを全て破壊する。",
       "packs": {
         "p22": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Mega Ton Magical Cannon",
@@ -38698,7 +39807,8 @@ window.catalogData = {
       "jaText": "自分フィールド上の魔力カウンターを２つ取り除いて発動できる。自分の墓地から「ブラック・マジシャン」または「バスター・ブレイダー」１体を選択して特殊召喚する。",
       "packs": {
         "p22": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Miracle Restoring",
@@ -38714,7 +39824,8 @@ window.catalogData = {
       "enText": "Target 1 \"Gravekeeper's\" monster in your GY; Special Summon that target. This card's activation and effect are unaffected by \"Necrovalley\".",
       "jaText": "指定した自分の墓地の「墓守の」という名のついたモンスターカード１枚を特殊召喚する。このカードの発動は「王家の眠る谷－ネクロバレー」によっては制限されない。",
       "packs": {
-        "p22": "Common"
+        "p22": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Rite of Spirit",
@@ -38731,7 +39842,8 @@ window.catalogData = {
       "jaText": "このカードを発動する場合、このカードに魔力カウンターを３つ置いて発動する。\n①：自分ターンに１度、魔力カウンターを置く事ができるフィールドの他のカード１枚を対象として発動できる。このカードの魔力カウンターを１つ取り除き、対象のカードに魔力カウンターを１つ置く。\n②：このカードの魔力カウンターが全て取り除かれた場合にこのカードは破壊される。",
       "packs": {
         "p22": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Pitch-Black Power Stone",
@@ -38748,7 +39860,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在する魔力カウンターを２つ取り除いて発動する。魔法カードの発動を無効にし破壊する。",
       "packs": {
         "p22": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Anti-Spell",
@@ -38765,7 +39878,8 @@ window.catalogData = {
       "jaText": "このカードがフィールド上に存在する限り、自分または相手が魔法カードを発動する度に、このカードに魔力カウンターを１つ置く。このカードに４つ目の魔力カウンターが乗った時にこのカードを破壊し、その時に魔法カードを発動したプレイヤーは３０００ポイントダメージを受ける。",
       "packs": {
         "p22": "Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Tower of Babel",
@@ -38781,7 +39895,8 @@ window.catalogData = {
       "enText": "When a Spellcaster monster declares an attack: Each player Special Summons 1 Spellcaster monster with 2000 or less ATK from their Deck in Attack Position.",
       "jaText": "①：自分または相手の魔法使い族モンスターの攻撃宣言時に発動できる。お互いのプレイヤーは、それぞれ自分のデッキから攻撃力２０００以下の魔法使い族モンスター１体を攻撃表示で特殊召喚する。",
       "packs": {
-        "p22": "Ultra Rare"
+        "p22": "Ultra Rare",
+        "ss-p24": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Magician's Circle",
@@ -38798,7 +39913,8 @@ window.catalogData = {
       "jaText": "自分と相手フィールド上に存在する魔力カウンターを全て取り除く。",
       "packs": {
         "p22": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [
         "Axhausting Spell"
@@ -38821,7 +39937,8 @@ window.catalogData = {
         "def": 1500
       },
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Blade Skater",
@@ -38927,7 +40044,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Super Rare",
-        "pn13": "Super Rare"
+        "pn13": "Super Rare",
+        "ss-p15": "Super Rare"
       },
       "guideNames": [
         "Marauding Captaim"
@@ -38972,7 +40090,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Super Rare",
-        "pn16": "Super Rare"
+        "pn16": "Super Rare",
+        "ss-p16": "Super Rare"
       },
       "guideNames": [],
       "name": "Dark Scorpion - Meanae the Thorn",
@@ -38994,7 +40113,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Common",
-        "pn16": "Rare"
+        "pn16": "Rare",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Dark Scorpion - Gorg the Strong",
@@ -39016,7 +40136,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Rare"
       },
       "guideNames": [
         "Dark Scorpion Burglers"
@@ -39040,7 +40161,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Common",
-        "pn16": "Super Rare"
+        "pn16": "Super Rare",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Dark Scorpion - Chick the Yellow",
@@ -39062,7 +40184,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Common",
-        "pn16": "Rare"
+        "pn16": "Rare",
+        "ss-p16": "Rare"
       },
       "guideNames": [
         "Cliff the Trap Remover"
@@ -39086,7 +40209,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p11": "Rare"
       },
       "guideNames": [],
       "name": "Command Knight",
@@ -39149,7 +40273,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Cyber Tutu",
@@ -39275,7 +40400,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Rare"
       },
       "guideNames": [
         "Ｄ－ＨＥＲＯ ダイハードガイ"
@@ -39298,7 +40424,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p23": "Super Rare"
+        "p23": "Super Rare",
+        "ss-p26": "Super Rare"
       },
       "guideNames": [
         "Ｄ－ＨＥＲＯ ダイヤモンドガイ"
@@ -39344,7 +40471,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p23": "Rare"
+        "p23": "Rare",
+        "ss-p26": "Common"
       },
       "guideNames": [
         "Ｄ－ＨＥＲＯ ダッシュガイ"
@@ -39505,7 +40633,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p23": "Rare"
+        "p23": "Rare",
+        "ss-p26": "Rare"
       },
       "guideNames": [
         "Ｄ－ＨＥＲＯ ドゥームガイ"
@@ -39551,7 +40680,8 @@ window.catalogData = {
         "def": "?"
       },
       "packs": {
-        "p23": "Rare"
+        "p23": "Rare",
+        "ss-p26": "Super Rare"
       },
       "guideNames": [
         "Ｄ－ＨＥＲＯ ドレッドガイ"
@@ -39642,7 +40772,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Rare",
-        "pn16": "Super Rare"
+        "pn16": "Super Rare",
+        "ss-p16": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Don Zaloog",
@@ -39685,7 +40816,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Armed Ninja",
@@ -39749,7 +40881,8 @@ window.catalogData = {
       },
       "packs": {
         "p23": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Crimson Ninja",
@@ -39770,7 +40903,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p23": "Rare"
+        "p23": "Rare",
+        "ss-p25": "Rare"
       },
       "guideNames": [],
       "name": "Cyber Blader",
@@ -39847,7 +40981,8 @@ window.catalogData = {
       "jaText": "戦士族モンスターにのみ装備可能。装備モンスターの攻撃力は８００ポイントアップし、フィールド上に表側表示で存在する全ての水属性モンスターの攻撃力は５００ポイントダウンする。",
       "packs": {
         "p23": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Lightning Blade",
@@ -39863,7 +40998,8 @@ window.catalogData = {
       "enText": "Target 1 \"Destiny HERO\" monster in your GY; Special Summon 1 \"Destiny HERO\" monster from your Deck whose Level is less than or equal to half of that target's Level, but destroy it during the End Phase of this turn.",
       "jaText": "①：自分の墓地の「D-HERO」モンスター１体を対象として発動できる。そのモンスターのレベルの半分以下のレベルを持つ「D-HERO」モンスター１体をデッキから特殊召喚する。この効果で特殊召喚したモンスターはこのターンのエンドフェイズに破壊される。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Over Destiny",
@@ -39880,7 +41016,8 @@ window.catalogData = {
       "jaText": "次の相手ターンのエンドフェイズまで、フィールド上にセットされた魔法・罠カードを破壊する事はできない。",
       "packs": {
         "p23": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Timidity",
@@ -39897,7 +41034,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に「首領・ザルーグ」が表側表示で存在する時に発動する事ができる。自分の手札から「黒蠍」という名のついたモンスターカードを全て特殊召喚する事ができる。（同名カードは１枚のみ）",
       "packs": {
         "p23": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Mustering of the Dark Scorpions",
@@ -39913,7 +41051,8 @@ window.catalogData = {
       "enText": "Equip only to a \"Destiny HERO\" monster. At the end of the Damage Step, if the equipped monster attacked: Target 1 Spell/Trap Card on the field; destroy that target.",
       "jaText": "「D-HERO」と名のついたモンスターにのみ装備可能。装備モンスターが攻撃を行ったダメージステップ終了時、フィールド上の魔法・罠カード１枚を選択して破壊する。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Cyclone Blade",
@@ -39929,7 +41068,8 @@ window.catalogData = {
       "enText": "Target 1 face-up monster you control; give control of it to your opponent until the End Phase of this turn.",
       "jaText": "自分フィールド上に表側表示で存在するモンスター１体を選択して発動する。このターンのエンドフェイズ時まで、選択したカードのコントロールを相手に移す。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Shien's Spy",
@@ -39945,7 +41085,8 @@ window.catalogData = {
       "enText": "Equip only to a Warrior monster. It gains 300 ATK. During your Main Phase, if this card is in your GY: You can banish 2 Warrior monsters from your GY; add this card to your hand.",
       "jaText": "戦士族モンスターにのみ装備可能。装備モンスターの攻撃力は３００ポイントアップする。自分のメインフェイズ時、自分の墓地に存在する戦士族モンスター２体をゲームから除外する事で、このカードを自分の墓地から手札に加える。",
       "packs": {
-        "p23": "Super Rare"
+        "p23": "Super Rare",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Divine Sword - Phoenix Blade",
@@ -39962,7 +41103,8 @@ window.catalogData = {
       "jaText": "①：自分の「暗黒騎士ガイア」「疾風の暗黒騎士ガイア」「竜騎士ガイア」が守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。②：このカードの①の効果の適用によって「竜騎士ガイア」が相手に戦闘ダメージを与えた場合に発動する。自分はデッキから２枚ドローし、その後手札を１枚選んで捨てる。",
       "packs": {
         "p23": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Spiral Spear Strike",
@@ -39979,7 +41121,8 @@ window.catalogData = {
       "jaText": "①：自分の墓地の戦士族モンスター１体を対象として発動できる。その戦士族モンスターを手札に加える。",
       "packs": {
         "p23": "Super Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "The Warrior Returning Alive",
@@ -39996,7 +41139,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する戦士族モンスターを全て破壊する。",
       "packs": {
         "p23": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Warrior Elimination",
@@ -40013,7 +41157,8 @@ window.catalogData = {
       "jaText": "①：デッキからレベル４以下の戦士族モンスター１体を手札に加える。",
       "packs": {
         "p23": "Ultra Rare",
-        "pn10": "Rare"
+        "pn10": "Rare",
+        "ss-p08": "Super Rare"
       },
       "guideNames": [],
       "name": "Reinforcement of the Army",
@@ -40029,7 +41174,8 @@ window.catalogData = {
       "enText": "If a \"Destiny HERO\" monster attacks a monster with a higher ATK, the attacking monster gains 1000 ATK during damage calculation only.",
       "jaText": "①：「D-HERO」モンスターがその攻撃力より高い攻撃力を持つモンスターを攻撃した場合、攻撃モンスターの攻撃力はダメージ計算時のみ１０００アップする。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Dark City",
@@ -40045,7 +41191,8 @@ window.catalogData = {
       "enText": "Special Summon 1 Level 4 or lower \"Destiny HERO\" monster from your hand. You must not control any \"Destiny HERO\" monsters to activate and to resolve this effect.",
       "jaText": "自分フィールド上に「D-HERO」と名のついたモンスターが表側表示で存在しない場合、手札からレベル４以下の「D-HERO」と名のついたモンスター１体を特殊召喚する。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [
         "Ｄ－スピリッツ"
@@ -40081,7 +41228,8 @@ window.catalogData = {
       "enText": "Discard 1 \"Destiny HERO\" card; draw 2 cards.",
       "jaText": "①：手札から「D-HERO」カード１枚を捨てて発動できる。自分はデッキから２枚ドローする。",
       "packs": {
-        "p23": "Ultra Rare"
+        "p23": "Ultra Rare",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Destiny Draw",
@@ -40098,7 +41246,8 @@ window.catalogData = {
       "jaText": "戦士族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p23": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [
         "Legenary Sword"
@@ -40117,7 +41266,8 @@ window.catalogData = {
       "jaText": "戦士族のみ装備可能。装備モンスターはドラゴン族となり、攻撃力・守備力がそれぞれ５００ポイントアップする。",
       "packs": {
         "p23": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Dragonic Attack",
@@ -40134,7 +41284,8 @@ window.catalogData = {
       "jaText": "「忍者」という名のついたモンスターのみ装備可能。装備モンスターは攻撃力が７００ポイントアップする。このカードがフィールド上から墓地に送られた時、相手ライフに７００ポイントダメージを与える。",
       "packs": {
         "p23": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Fuhma Shuriken",
@@ -40151,7 +41302,8 @@ window.catalogData = {
       "jaText": "戦士族モンスターにのみ装備可能。①：装備モンスターの攻撃力は８００アップする。②：モンスターに装備されているこのカードは効果では破壊されない。",
       "packs": {
         "p23": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Fusion Sword Murasame Blade",
@@ -40167,7 +41319,8 @@ window.catalogData = {
       "enText": "Once per turn, during your opponent's Standby Phase: Place 1 Clock Counter on this card. While there are 4 or more Clock Counters on this card, you do not take any battle damage. If this card with 4 or more Clock Counters is destroyed and sent to the GY: Special Summon 1 \"Destiny HERO - Dreadmaster\" from your hand or Deck.",
       "jaText": "相手ターンのスタンバイフェイズ時に、このカードに時計カウンターを１個乗せる。時計カウンターの合計が４個以上になった場合、このカードのコントローラーは戦闘ダメージを受けない。時計カウンターが４個以上乗ったこのカードが破壊され墓地へ送られた時、手札またはデッキから「D-HERO ドレッドガイ」１体を特殊召喚する。",
       "packs": {
-        "p23": "Rare"
+        "p23": "Rare",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Clock Tower Prison",
@@ -40183,7 +41336,8 @@ window.catalogData = {
       "enText": "Equip only to a LIGHT Warrior-Type monster. Remove from play any monsters that battle with it at the end of Damage Step.",
       "jaText": "光属性・戦士族モンスターにのみ装備可能。装備モンスターと戦闘を行ったモンスターを、そのダメージステップ終了時にゲームから除外する。",
       "packs": {
-        "p23": "Rare"
+        "p23": "Rare",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Light Laser",
@@ -40200,7 +41354,8 @@ window.catalogData = {
       "jaText": "戦士族モンスターにのみ装備可能。①：装備モンスターの攻撃力は７００アップする。②：装備モンスターがドラゴン族モンスターと戦闘を行ったダメージ計算後に発動する。装備モンスターと戦闘を行ったそのモンスターはそのバトルフェイズ終了時に破壊される。",
       "packs": {
         "p23": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Sword of Dragon's Soul",
@@ -40216,7 +41371,8 @@ window.catalogData = {
       "enText": "Place 2 Clock Counters on each \"Clock Tower Prison\".",
       "jaText": "「幽獄の時計塔」に時計カウンターを２個乗せる。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Eternal Dread",
@@ -40233,7 +41389,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する戦士族か魔法使い族モンスター１体を裏側守備表示にする。",
       "packs": {
         "p23": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Ready for Intercepting",
@@ -40250,7 +41407,8 @@ window.catalogData = {
       "jaText": "相手の手札が４枚以上の場合に発動する事ができる。相手の手札を確認してモンスターカード１枚を選択し、そのカードを持ち主のデッキに戻す。",
       "packs": {
         "p23": "Ultra Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Trap Dustshoot",
@@ -40266,7 +41424,8 @@ window.catalogData = {
       "enText": "When a face-up \"Destiny HERO\" monster you control is targeted for an attack: Destroy the attacking monster.",
       "jaText": "自分フィールド上に表側表示で存在する「D-HERO」と名のついたモンスターが攻撃対象に選択された時に発動する事ができる。攻撃モンスターを破壊する。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [
         "Ｄ－カウンター"
@@ -40284,7 +41443,8 @@ window.catalogData = {
       "enText": "When an Attack Position \"Destiny HERO\" monster you control is targeted for an attack: Target it; change it to Defense Position and equip it with this card. The equipped monster cannot be destroyed by battle.",
       "jaText": "自分フィールド上に攻撃表示で存在する「D-HERO」と名のついたモンスターが攻撃対象になった時に発動する事ができる。このカードは装備カードとなり、攻撃対象になったモンスターを守備表示にしてこのカードを装備する。装備モンスターは戦闘によっては破壊されない。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [
         "Ｄ－シールド"
@@ -40302,7 +41462,8 @@ window.catalogData = {
       "enText": "When a face-up \"Elemental HERO\" monster you control leaves the field: Add 1 \"Destiny HERO\" monster from your Deck to your hand whose Level is less than or equal to that \"Elemental HERO\" monster's original Level.",
       "jaText": "自分フィールド上に存在する「E・HERO」と名のついたモンスターがフィールド上から離れた時に発動する事ができる。そのモンスターのレベルと同じレベル以下の「D-HERO」と名のついたモンスター１体をデッキから手札に加える。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [
         "Ｄ－タイム"
@@ -40320,7 +41481,8 @@ window.catalogData = {
       "enText": "Target 1 \"Destiny HERO\" monster you control; equip this card to that target. It gains 500 ATK. If it destroys an opponent's monster by battle and sends it to the GY: Inflict 500 damage to your opponent.",
       "jaText": "①：自分フィールドの「D-HERO」モンスター１体を対象としてこのカードを発動できる。このカードを攻撃力５００アップの装備カード扱いとして、その自分のモンスターに装備する。②：装備モンスターが戦闘で相手モンスターを破壊し墓地へ送った場合に発動する。相手に５００ダメージを与える。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [
         "Ｄ－チェーン"
@@ -40356,7 +41518,8 @@ window.catalogData = {
       "enText": "When a monster you control is destroyed by battle and sent to the GY: Special Summon 1 Level 4 or lower \"Destiny HERO\" monster from your hand or Deck.",
       "jaText": "自分フィールド上のモンスターが戦闘によって破壊され墓地へ送られた時に発動する事ができる。自分の手札またはデッキから「D-HERO」と名のついたレベル４以下のモンスター１体を特殊召喚する。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Destiny Signal",
@@ -40372,7 +41535,8 @@ window.catalogData = {
       "enText": "Send 3 cards from the top of your Deck to the Graveyard, and take 1000 damage for each Spell or Trap Card sent to the Graveyard this way.",
       "jaText": "自分のデッキのカードを上から３枚墓地へ送る。この効果で墓地へ送った魔法・罠カード１枚につき、自分は１０００ポイントダメージを受ける。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Destruction of Destiny",
@@ -40388,7 +41552,8 @@ window.catalogData = {
       "enText": "When a \"Destiny HERO\" monster you control is destroyed and sent to the Graveyard by an opponent's card effect: Special Summon, to your side of the field, all \"Destiny HERO\" monsters that were destroyed and sent to either Graveyard this turn.",
       "jaText": "自分フィールド上の「D-HERO」と名のついたモンスターが相手のカードの効果によって破壊され墓地へ送られた時に発動する事ができる。このターンに破壊され墓地へ送られた「D-HERO」と名のついたモンスターを、全て自分フィールド上に特殊召喚する。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Destiny Mirage",
@@ -40405,7 +41570,8 @@ window.catalogData = {
       "jaText": "自分のスタンバイフェイズ時に１度だけ、サイコロを１回振る。相手のモンスターカードゾーンを、このカードのコントローラーから見て右から１～５とし、出た目のモンスターカードゾーンに存在するモンスターを破壊する。６の目が出た場合はサイコロを振り直す。",
       "packs": {
         "p23": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "Needle Wall",
@@ -40422,7 +41588,8 @@ window.catalogData = {
       "jaText": "自分フィールド上の「忍者」という名のついたモンスター１体を選択して発動する。このカードがフィールド上に存在する限り、選択したモンスターは戦闘によっては破壊されない。（ダメージ計算は適用する）",
       "packs": {
         "p23": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Ninjitsu Art of Decoy",
@@ -40438,7 +41605,8 @@ window.catalogData = {
       "enText": "Target 1 Warrior-Type monster with 1500 or less ATK; equip this card to that target. Monsters your opponent controls with 1900 or more ATK cannot attack that target.",
       "jaText": "発動後このカードは装備カードとなり、攻撃力１５００以下の戦士族モンスター１体に装備する。相手の攻撃力１９００以上のモンスターは、装備モンスターを攻撃する事ができない。",
       "packs": {
-        "p23": "Common"
+        "p23": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Hero Ring",
@@ -40455,7 +41623,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に「首領・ザルーグ」「黒蠍－罠はずしのクリフ」「黒蠍－逃げ足のチック」「黒蠍－強力のゴーグ」「黒蠍－棘のミーネ」が表側表示で存在する時に発動する事ができる。これらのカードは発動ターンのみ相手プレイヤーに直接攻撃をする事ができる。その場合、相手プレイヤーに与える戦闘ダメージはそれぞれ４００ポイントになる。",
       "packs": {
         "p23": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [
         "Dark Scorpion Compination"
@@ -40502,7 +41671,8 @@ window.catalogData = {
       },
       "packs": {
         "p24": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Gadget Soldier",
@@ -40628,7 +41798,8 @@ window.catalogData = {
         "def": 1500
       },
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "Ancient Gear Engineer",
@@ -40712,7 +41883,8 @@ window.catalogData = {
         "def": 3000
       },
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p23": "Super Rare"
       },
       "guideNames": [],
       "name": "Ancient Gear Golem",
@@ -40733,7 +41905,8 @@ window.catalogData = {
         "def": 1300
       },
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "Ancient Gear Soldier",
@@ -40796,7 +41969,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p24": "Super Rare"
       },
       "guideNames": [],
       "name": "Yellow Gadget",
@@ -40881,7 +42055,8 @@ window.catalogData = {
       },
       "packs": {
         "p24": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Machine King",
@@ -40965,7 +42140,8 @@ window.catalogData = {
         "def": 600
       },
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p24": "Super Rare"
       },
       "guideNames": [],
       "name": "Green Gadget",
@@ -41092,7 +42268,8 @@ window.catalogData = {
       },
       "packs": {
         "p24": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Electromagnetic Bagworm",
@@ -41136,7 +42313,8 @@ window.catalogData = {
         "def": 1800
       },
       "packs": {
-        "p24": "Super Rare"
+        "p24": "Super Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Submarineroid",
@@ -41178,7 +42356,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Gyroid",
@@ -41241,7 +42420,8 @@ window.catalogData = {
         "def": 1800
       },
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Steamroid",
@@ -41367,7 +42547,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p24": "Super Rare"
+        "p24": "Super Rare",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "Drillroid",
@@ -41493,7 +42674,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "UFOroid",
@@ -41535,7 +42717,8 @@ window.catalogData = {
         "def": 1500
       },
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p24": "Super Rare"
       },
       "guideNames": [],
       "name": "Red Gadget",
@@ -41640,7 +42823,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p23": "Super Rare"
       },
       "guideNames": [],
       "name": "Super Vehicroid Jumbo Drill",
@@ -41682,7 +42866,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "Steam Gyroid",
@@ -41703,7 +42888,8 @@ window.catalogData = {
         "def": "?"
       },
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Rare"
       },
       "guideNames": [],
       "name": "UFOroid Fighter",
@@ -41740,7 +42926,8 @@ window.catalogData = {
       "enText": "Target 1 \"Ancient Gear\" monster in your Graveyard; add that target to your hand.",
       "jaText": "①：自分の墓地の「アンティーク・ギア」モンスター１体を対象として発動できる。そのモンスターを手札に加える。",
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Ancient Gear Workshop",
@@ -41756,7 +42943,8 @@ window.catalogData = {
       "enText": "All \"Ancient Gear\" monsters gain 300 ATK. Each time a monster is Normal Summoned/Set, place 1 counter on this card. If you Tribute Summon an \"Ancient Gear\" monster face-up, you can Tribute this card instead, if the number of its counters is equal to or greater than the number of required Tribute(s).",
       "jaText": "①：フィールドの「アンティーク・ギア」モンスターの攻撃力は３００アップする。②：このカードが魔法＆罠ゾーンに存在する限り、モンスターが通常召喚される度に、このカードにカウンターを１つ置く。③：自分が「アンティーク・ギア」モンスターを表側表示でアドバンス召喚する場合、必要なリリースの数以上のカウンターが置かれたこのカードを代わりにリリースしてアドバンス召喚できる。",
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p23": "Super Rare"
       },
       "guideNames": [],
       "name": "Ancient Gear Castle",
@@ -41772,7 +42960,8 @@ window.catalogData = {
       "enText": "Equip only to an \"Ancient Gear\" monster. It gains 600 ATK. When this card is destroyed and sent to the Graveyard: Inflict 600 damage to your opponent.",
       "jaText": "「アンティーク・ギア」と名のついたモンスターにのみ装備可能。装備モンスターの攻撃力は６００ポイントアップする。このカードが破壊され墓地へ送られた時、相手ライフに６００ポイントダメージを与える。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Ancient Gear Tank",
@@ -41788,7 +42977,8 @@ window.catalogData = {
       "enText": "If you control an \"Ancient Gear\" monster: Discard 1 card; Set 1 Spell Card directly from your Deck. This turn, that Spell Card cannot be activated.",
       "jaText": "①：自分フィールドに「アンティーク・ギア」モンスターが存在する場合、手札を１枚捨てて発動できる。デッキから魔法カード１枚を選んで自分フィールドにセットする。この効果でセットしたカードはこのターン発動できない。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Ancient Gear Drill",
@@ -41804,7 +42994,8 @@ window.catalogData = {
       "enText": "Equip only to an \"Ancient Gear\" monster. At the end of the Damage Step, if the equipped monster battled a monster and is still on the field: Destroy the monster it battled.",
       "jaText": "「アンティーク・ギア」と名のついたモンスターにのみ装備可能。装備モンスターと戦闘を行ったモンスターを、そのダメージステップ終了時に破壊する。",
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Ancient Gear Fist",
@@ -41820,7 +43011,8 @@ window.catalogData = {
       "enText": "Reveal 1 Level 5 or higher \"Ancient Gear\" monster from your hand, then banish a number of \"Ancient Gear\" monsters from your Graveyard, whose combined Levels are double the revealed monster's, and if you do, if you Normal Summon the revealed monster this turn, you must Normal Smmon it without Tributing.",
       "jaText": "手札から「アンティーク・ギア」と名のついたモンスターカード１枚を選択する。選択したカードの倍のレベルになるように墓地の「アンティーク・ギア」と名のつくカードをゲームから除外する。選択したカードはこのターンに限り召喚時に生け贄は必要なくなる。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Ancient Gear Factory",
@@ -41836,7 +43028,8 @@ window.catalogData = {
       "enText": "Target 1 \"Ancient Gear\" monster you control; destroy it, and if you do, inflict damage to your opponent equal to half its original ATK.",
       "jaText": "自分フィールド上に表側表示で存在する「アンティーク・ギア」と名のついたモンスター１体を対象に発動する事ができる。対象のモンスターを破壊し、そのモンスターの元々の攻撃力の半分のダメージを相手ライフに与える。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Ancient Gear Explosive",
@@ -41869,7 +43062,8 @@ window.catalogData = {
       "jaText": "機械族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p24": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Machine Conversion Factory",
@@ -41886,7 +43080,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの攻撃力５００以下の機械族モンスター１体を対象として発動できる。そのモンスターの同名モンスターを２体までデッキから特殊召喚する。",
       "packs": {
         "p24": "Super Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [
         "Machine Dudlication"
@@ -41921,7 +43116,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する機械族モンスターを全て破壊する。",
       "packs": {
         "p24": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Acid Rain",
@@ -41937,7 +43133,8 @@ window.catalogData = {
       "enText": "Pay 1000 LP; banish all Machine-Type monsters your opponent controls and in their Graveyard.",
       "jaText": "１０００ライフポイントを払う。相手フィールド上と相手の墓地の機械族モンスターを全てゲームから除外する。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "System Down",
@@ -41954,7 +43151,8 @@ window.catalogData = {
       "jaText": "機械族モンスターのみ装備可能。装備モンスターの攻撃力または守備力は７００ポイントアップする。",
       "packs": {
         "p24": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "7 Completed",
@@ -41970,7 +43168,8 @@ window.catalogData = {
       "enText": "Fusion Summon 1 Machine Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Material, and it gains ATK equal to its original ATK. During the End Phase of the turn this card is activated, you take damage equal to the amount of ATK gained from this effect at the time of the Summon.",
       "jaText": "①：自分の手札・フィールドのモンスターを融合素材とし、機械族の融合モンスター１体を融合召喚する。この効果で特殊召喚したモンスターの攻撃力は、その元々の攻撃力分アップする。このカードを発動したターンのエンドフェイズに自分はこの効果でアップした数値分のダメージを受ける。",
       "packs": {
-        "p24": "Super Rare"
+        "p24": "Super Rare",
+        "ss-p25": "Super Rare"
       },
       "guideNames": [],
       "name": "Power Bond",
@@ -41986,7 +43185,8 @@ window.catalogData = {
       "enText": "Fusion Summon 1 \"Vehicroid\" Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Materials, and if you do, it cannot be destroyed by card effects, and its effects cannot be negated.",
       "jaText": "①：自分の手札・フィールドから、「ビークロイド」融合モンスターカードによって決められた融合素材モンスターを墓地へ送り、その融合モンスター１体をEXデッキから融合召喚する。この効果で特殊召喚したモンスターは効果では破壊されず、そのモンスターの効果は無効化されない。",
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Vehicroid Connection Zone",
@@ -42002,7 +43202,8 @@ window.catalogData = {
       "enText": "Special Summon 1 Level 2 or lower Machine-Type monster from your hand.",
       "jaText": "手札からレベル２以下の機械族モンスター１体を特殊召喚する。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [
         "磁力の召喚円 ＬＶ２"
@@ -42053,7 +43254,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの全ての機械族モンスターの攻撃力は、ターン終了時まで倍になる。このターンのエンドフェイズに、この効果が適用されているモンスターは破壊される。",
       "packs": {
         "p24": "Ultra Rare",
-        "pn10": "Rare"
+        "pn10": "Rare",
+        "ss-p07": "Super Rare"
       },
       "guideNames": [],
       "name": "Limiter Removal",
@@ -42087,7 +43289,8 @@ window.catalogData = {
       "enText": "Special Summon this card in Defense Position as an Effect Monster (Machine/EARTH/Level 4/ATK 0/DEF 2000). (This card is also still a Trap.) While you control \"Green Gadget\", \"Red Gadget\", and \"Yellow Gadget\", this card gains 3000 ATK.",
       "jaText": "①：このカードは発動後、効果モンスター（機械族・地・星４・攻０／守２０００）となり、モンスターゾーンに守備表示で特殊召喚する。このカードは罠カードとしても扱う。②：自分フィールドに「グリーン・ガジェット」「レッド・ガジェット」「イエロー・ガジェット」が存在する場合、このカードの効果で特殊召喚されたこのカードの攻撃力は３０００アップする。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Stronghold the Moving Fortress",
@@ -42103,7 +43306,8 @@ window.catalogData = {
       "enText": "Each time a Machine monster(s) is Special Summoned, while this card is already face-up in your Spell & Trap Zone: Inflict 300 damage to your opponent.",
       "jaText": "①：このカードが既に魔法＆罠ゾーンに存在する状態で、機械族モンスターが特殊召喚に成功する度に発動する。相手に３００ダメージを与える。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Cyber Summon Blaster",
@@ -42135,7 +43339,8 @@ window.catalogData = {
       "enText": "When your opponent declares an attack while the only monsters you control are Machine-Type \"roid\" monster(s): Draw 2 cards.",
       "jaText": "①：自分フィールドのモンスターが機械族の「ロイド」モンスターのみの場合、相手モンスターの攻撃宣言時に発動できる。自分はデッキから２枚ドローする。",
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Supercharge",
@@ -42167,7 +43372,8 @@ window.catalogData = {
       "enText": "Activate this card by targeting 1 Machine monster on the field; while this card is face-up on the field, that Machine monster gains 500 ATK, also negate the first Spell effect that targets that monster. When that monster leaves the field, destroy this card.",
       "jaText": "フィールド上の機械族モンスター１体を選択して発動できる。このカードがフィールド上に存在する限り、その機械族モンスターの攻撃力は５００ポイントアップし、そのモンスターを対象にする魔法カードの効果を１度だけ無効にする。選択したモンスターがフィールド上から離れた時、このカードを破壊する。",
       "packs": {
-        "p24": "Rare"
+        "p24": "Rare",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Rare Metalmorph",
@@ -42183,7 +43389,8 @@ window.catalogData = {
       "enText": "When this face-down card is destroyed and sent to the Graveyard, you can Special Summon 1 Level 4 or lower Machine-Type \"roid\" monster from your hand.",
       "jaText": "セットされたこのカードが破壊され墓地へ送られた時、手札からレベル４以下の「ロイド」と名のついた機械族モンスター１体を特殊召喚する事ができる。",
       "packs": {
-        "p24": "Common"
+        "p24": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Wonder Garage",
@@ -42268,7 +43475,8 @@ window.catalogData = {
       },
       "packs": {
         "p25": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Agido",
@@ -42627,7 +43835,8 @@ window.catalogData = {
       },
       "packs": {
         "p25": "Common",
-        "pn12": "Super Rare"
+        "pn12": "Super Rare",
+        "ss-p13": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Airknight Parshath",
@@ -43092,7 +44301,8 @@ window.catalogData = {
       },
       "packs": {
         "p25": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Zolga",
@@ -43513,7 +44723,8 @@ window.catalogData = {
       },
       "packs": {
         "p25": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p15": "Super Rare"
       },
       "guideNames": [],
       "name": "St. Joan",
@@ -43546,7 +44757,8 @@ window.catalogData = {
       "jaText": "天使族モンスターにのみ装備可能。装備モンスターの攻撃力・守備力は３００ポイントアップする。",
       "packs": {
         "p25": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Silver Bow and Arrow",
@@ -43578,7 +44790,8 @@ window.catalogData = {
       "enText": "Special Summon 1 Fairy monster from your hand. That monster's ATK is halved, also it is destroyed during the End Phase.",
       "jaText": "①：手札から天使族モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターの攻撃力は半分になり、エンドフェイズに破壊される。",
       "packs": {
-        "p25": "Rare"
+        "p25": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Celestial Transformation",
@@ -43643,7 +44856,8 @@ window.catalogData = {
       "jaText": "天使族のみ装備可能。装備モンスター１体の攻撃力は５００ポイントアップする。装備モンスターが戦闘によって相手プレイヤーにダメージを与えた時、その数値分、自分のライフポイントを回復する。",
       "packs": {
         "p25": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p09": "Rare"
       },
       "guideNames": [
         "Cestus of Dogla"
@@ -43662,7 +44876,8 @@ window.catalogData = {
       "jaText": "①：このカードがフィールドゾーンに存在する限り、天使族モンスターの戦闘で発生するそのコントローラーへの戦闘ダメージは０になる。",
       "packs": {
         "p25": "Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "The Sanctuary in the Sky",
@@ -43774,7 +44989,8 @@ window.catalogData = {
       "enText": "Target 1 of your banished Fairy monsters; Special Summon it. When this card leaves the field, destroy that monster. When that monster is destroyed, destroy this card.",
       "jaText": "①：除外されている自分の天使族モンスター１体を対象としてこのカードを発動できる。そのモンスターを特殊召喚する。このカードがフィールドから離れた時にそのモンスターは破壊される。そのモンスターが破壊された時にこのカードは破壊される。",
       "packs": {
-        "p25": "Rare"
+        "p25": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Miraculous Descent",
@@ -43807,7 +45023,8 @@ window.catalogData = {
       "jaText": "①：フィールドに「天空の聖域」が存在する場合に手札から光属性モンスター１体を墓地へ捨てて発動できる。以下の効果から１つを選んで適用する。\n●相手の手札を確認し、その中からカード１枚を選んで墓地へ送る。\n●相手フィールドのカード１枚を選んで墓地へ送る。",
       "packs": {
         "p25": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Light of Judgment",
@@ -43935,7 +45152,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Clown Zombie",
@@ -43957,7 +45175,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Rare",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [
         "Skull Servent"
@@ -44302,7 +45521,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Common",
-        "pn01": "Rare"
+        "pn01": "Rare",
+        "ss-p05": "Super Rare"
       },
       "guideNames": [],
       "name": "Reaper of the Cards",
@@ -44365,7 +45585,8 @@ window.catalogData = {
         "def": 0
       },
       "packs": {
-        "p26": "Super Rare"
+        "p26": "Super Rare",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Goblin King",
@@ -44492,7 +45713,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Pumpking the King of Ghosts",
@@ -44640,7 +45862,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Common",
-        "pn02": "Super Rare"
+        "pn02": "Super Rare",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Shadow Ghoul",
@@ -44724,7 +45947,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p26": "Common"
+        "p26": "Common",
+        "ss-p21": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Spirit of the Pharaoh",
@@ -44851,7 +46075,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Rare",
-        "pn11": "Ultra Rare"
+        "pn11": "Ultra Rare",
+        "ss-p15": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Dark Necrofear",
@@ -44915,7 +46140,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Big Eye",
@@ -45252,7 +46478,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Super Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Pyramid Turtle",
@@ -45315,7 +46542,8 @@ window.catalogData = {
         "def": 2100
       },
       "packs": {
-        "p26": "Common"
+        "p26": "Common",
+        "ss-p24": "Rare"
       },
       "guideNames": [],
       "name": "Vampire Genesis",
@@ -45526,7 +46754,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Castle of Dark Illusions",
@@ -45569,7 +46798,8 @@ window.catalogData = {
       },
       "packs": {
         "p26": "Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Despair from the Dark",
@@ -45632,7 +46862,8 @@ window.catalogData = {
         "def": 0
       },
       "packs": {
-        "p26": "Rare"
+        "p26": "Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "King of the Skull Servants",
@@ -45775,7 +47006,8 @@ window.catalogData = {
       "jaText": "フィールド上の悪魔族モンスターを全て破壊する。",
       "packs": {
         "p26": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Exile of the Wicked",
@@ -45808,7 +47040,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの攻撃力２０００以下のアンデット族モンスター１体を対象として発動できる。このターン、そのモンスターは直接攻撃できる。",
       "packs": {
         "p26": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Overpowering Eye",
@@ -45840,7 +47073,8 @@ window.catalogData = {
       "enText": "While you have at least 2 other cards in your hand, and control \"Uria, Lord of Searing Flames\" or \"Hamon, Lord of Striking Thunder\": Send your entire hand to the GY; Special Summon 3 \"Phantasmal Martyr Tokens\" (Fiend/DARK/Level 1/ATK 0/DEF 0) in Attack Position.",
       "jaText": "①：このカード以外の自分の手札が２枚以上存在し、自分フィールドに「神炎皇ウリア」または「降雷皇ハモン」が存在する場合、手札を全て墓地へ送って発動できる。自分フィールドに「幻魔の殉教者トークン」（悪魔族・闇・星１・攻／守０）３体を攻撃表示で特殊召喚する。",
       "packs": {
-        "p26": "Common"
+        "p26": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Phantasmal Martyrs",
@@ -45857,7 +47091,8 @@ window.catalogData = {
       "jaText": "①：自分の墓地のアンデット族モンスター１体と相手の墓地のモンスター１体を対象として発動できる。その自分のアンデット族モンスターを特殊召喚する。その相手のモンスターを除外する。",
       "packs": {
         "p26": "Super Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Book of Life",
@@ -45873,7 +47108,8 @@ window.catalogData = {
       "enText": "This card can only be placed on the field by the effect of \"The First Sarcophagus\".",
       "jaText": "このカードは「第一の棺」の効果でしかフィールドに出す事ができない。",
       "packs": {
-        "p26": "Common"
+        "p26": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "The Third Sarcophagus",
@@ -45889,7 +47125,8 @@ window.catalogData = {
       "enText": "This card can only be placed on the field by the effect of \"The First Sarcophagus\".",
       "jaText": "このカードは「第一の棺」の効果でしかフィールドに出す事ができない。",
       "packs": {
-        "p26": "Common"
+        "p26": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "The Second Sarcophagus",
@@ -45938,7 +47175,8 @@ window.catalogData = {
       "jaText": "①：１ターンに１度、自分メインフェイズに発動できる。手札からアンデット族モンスター１体を特殊召喚する。この効果は自分フィールドにモンスターが存在しない場合に発動と処理ができる。",
       "packs": {
         "p26": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Rare"
       },
       "guideNames": [],
       "name": "Call of the Mummy",
@@ -45955,7 +47193,8 @@ window.catalogData = {
       "jaText": "アンデット族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p26": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [
         "Voilet Crystal"
@@ -45973,7 +47212,8 @@ window.catalogData = {
       "enText": "Target 1 Fiend monster in your GY; banish face-up monsters you control whose total Levels exactly equal the Level of that monster, then Special Summon it.",
       "jaText": "自分の墓地に存在する悪魔族モンスター１体を選択して発動する。レベルの合計が選択したモンスターのレベルと同じになるように、自分フィールド上に存在するモンスターをゲームから除外する。その後、選択したモンスターを墓地から特殊召喚する。",
       "packs": {
-        "p26": "Common"
+        "p26": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "The Puppet Magic of Dark Ruler",
@@ -45990,7 +47230,8 @@ window.catalogData = {
       "jaText": "悪魔族モンスターにのみ装備可能。①：装備モンスターの攻撃力・守備力は３００アップする。",
       "packs": {
         "p26": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Dark Energy",
@@ -46022,7 +47263,8 @@ window.catalogData = {
       "enText": "If you control a Fiend monster: You can pay 500 LP, then each player targets 1 monster in their opponent's GY; banish those targets.",
       "jaText": "このカードがフィールド上に存在する限り、５００ライフポイントを払う事で、お互いに相手の墓地に存在するモンスター１体を選択してゲームから除外する。この効果は自分フィールド上に悪魔族モンスターが表側表示で存在する場合のみ発動する事ができる。",
       "packs": {
-        "p26": "Common"
+        "p26": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Soul Demolition",
@@ -46038,7 +47280,8 @@ window.catalogData = {
       "enText": "Once per turn, during your opponent's End Phase: Place 1 \"The Second Sarcophagus\" or (after you've done that) \"The Third Sarcophagus\" from your hand or Deck in your Spell & Trap Zone face-up. Then, if you control \"The First Sarcophagus\", \"The Second Sarcophagus\", and \"The Third Sarcophagus\", send all of them to the GY, and if you do, Special Summon 1 \"Spirit of the Pharaoh\" from your hand or Deck. If any of these cards, including this card, leaves your field, send all of them you control to the GY, including this card.",
       "jaText": "相手ターンのエンドフェイズ毎に「第二の棺」「第三の棺」の順にカードを１枚手札またはデッキから自分フィールド上に表側表示で出す。１枚でもフィールド上から離れると、これらのカードは全て墓地に送られる。全てのカードが自分フィールド上に揃った時、これらのカードを全て墓地へ送り、手札またはデッキから「スピリッツ・オブ・ファラオ」１体を特殊召喚する。",
       "packs": {
-        "p26": "Common"
+        "p26": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "The First Sarcophagus",
@@ -46055,7 +47298,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在するアンデット族モンスター１体を対象にする魔法・罠カードの発動を無効にし破壊する。",
       "packs": {
         "p26": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Tutan Mask",
@@ -46072,7 +47316,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に存在する悪魔族モンスターが戦闘を行う場合、そのダメージステップ時に１００の倍数のライフポイントを払って発動する。このターンのエンドフェイズ時まで、戦闘を行う相手モンスター１体の攻撃力・守備力は払った数値分ダウンする。",
       "packs": {
         "p26": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Bark of Dark Ruler",
@@ -46115,7 +47360,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Harpie Lady",
@@ -46158,7 +47404,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Ultra Rare",
-        "pn19": "Super Rare"
+        "pn19": "Super Rare",
+        "ss-p18": "Super Rare"
       },
       "guideNames": [],
       "name": "Manticore of Darkness",
@@ -46306,7 +47553,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Enraged Battle Ox",
@@ -46581,7 +47829,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Birdface",
@@ -46645,7 +47894,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Common",
-        "pn04": "Ultra Rare"
+        "pn04": "Ultra Rare",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "Harpie's Pet Dragon",
@@ -46688,7 +47938,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p16": "Rare"
       },
       "guideNames": [
         "ハーピィ・レディ・ＳＢ",
@@ -46713,7 +47964,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Common",
-        "pn04": "Ultra Rare"
+        "pn04": "Ultra Rare",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Harpie Lady Sisters",
@@ -46735,7 +47987,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Harpie Lady 3",
@@ -46757,7 +48010,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Harpie Lady 2",
@@ -46779,7 +48033,8 @@ window.catalogData = {
       },
       "packs": {
         "p27": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Harpie Lady 1",
@@ -47010,7 +48265,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p27": "Common"
+        "p27": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Maji-Gire Panda",
@@ -47115,7 +48371,8 @@ window.catalogData = {
         "def": 1800
       },
       "packs": {
-        "p27": "Ultra Rare"
+        "p27": "Ultra Rare",
+        "ss-p24": "Super Rare"
       },
       "guideNames": [],
       "name": "Green Baboon, Defender of the Forest",
@@ -47174,7 +48431,8 @@ window.catalogData = {
       "jaText": "「ハーピィ・レディ」または「ハーピィ・レディ三姉妹」にのみ装備可能。①：装備モンスターの攻撃力は５００アップする。",
       "packs": {
         "p27": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Cyber Shield",
@@ -47223,7 +48481,8 @@ window.catalogData = {
       "jaText": "①：フィールドの全ての「ハーピィ・レディ三姉妹」の攻撃力はターン終了時まで２７００になる。このターン、相手は罠カードを発動できず、相手フィールドの罠カードの効果は無効化される。",
       "packs": {
         "p27": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [
         "トライアングル・Ｘ・スパーク"
@@ -47258,7 +48517,8 @@ window.catalogData = {
       "jaText": "①：フィールドの鳥獣族モンスターの攻撃力・守備力は２００アップする。\n②：自分か相手が、「ハーピィ・レディ」か「ハーピィ・レディ三姉妹」を召喚・特殊召喚した場合、そのプレイヤーはフィールドの魔法・罠カード１枚を対象として発動する。そのカードを破壊する。",
       "packs": {
         "p27": "Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Harpies' Hunting Ground",
@@ -47291,7 +48551,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に表側表示で存在する獣族モンスターの攻撃力は、エンドフェイズ時まで自分フィールド上の獣族モンスターの数×２００ポイントアップする。",
       "packs": {
         "p27": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "The Big March of Animals",
@@ -47308,7 +48569,8 @@ window.catalogData = {
       "jaText": "鳥獣族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p27": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Follow Wind",
@@ -47325,7 +48587,8 @@ window.catalogData = {
       "jaText": "獣族モンスターが相手プレイヤーに戦闘ダメージを与える度に、相手ライフに５００ポイントダメージを与える。",
       "packs": {
         "p27": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Poison Fangs",
@@ -47438,7 +48701,8 @@ window.catalogData = {
       "jaText": "獣戦士族モンスターにのみ装備可能。装備モンスターの攻撃力・守備力は３００ポイントアップする。",
       "packs": {
         "p27": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Mystical Moon",
@@ -47455,7 +48719,8 @@ window.catalogData = {
       "jaText": "①：フィールドに「ハーピィ・レディ」が存在する場合に発動できる。手札・デッキから「ハーピィ・レディ」か「ハーピィ・レディ三姉妹」１体を特殊召喚する。",
       "packs": {
         "p27": "Common",
-        "pn04": "Rare"
+        "pn04": "Rare",
+        "ss-p03": "Rare"
       },
       "guideNames": [],
       "name": "Elegant Egotist",
@@ -47472,7 +48737,8 @@ window.catalogData = {
       "jaText": "獣族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p27": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Beast Fangs",
@@ -47489,7 +48755,8 @@ window.catalogData = {
       "jaText": "フィールド上の獣族・獣戦士族モンスター１体を選択して発動できる。選択した獣族・獣戦士族モンスターの攻撃力は、そのモンスターの守備力分アップする。この効果を受けたモンスターはエンドフェイズ時に破壊される。",
       "packs": {
         "p27": "Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Wild Nature's Release",
@@ -47538,7 +48805,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に表側表示で存在する獣族モンスター１体を手札に戻し、手札から戻したモンスターと同じレベルの獣族モンスター１体を特殊召喚する。",
       "packs": {
         "p27": "Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Beast Soul Swap",
@@ -47570,7 +48838,8 @@ window.catalogData = {
       "enText": "Tribute 1 Winged Beast monster, then target 2 cards on the field; destroy them.",
       "jaText": "①：自分フィールドの鳥獣族モンスター１体をリリースし、フィールドのカード２枚を対象として発動できる。そのカードを破壊する。",
       "packs": {
-        "p27": "Ultra Rare"
+        "p27": "Ultra Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Icarus Attack",
@@ -47666,7 +48935,8 @@ window.catalogData = {
       "enText": "Activate this card by discarding 1 card; Special Summon as many copies of \"Harpie Lady\" as possible from your GY. When this face-up card leaves the field, destroy those monsters.",
       "jaText": "①：手札を１枚捨ててこのカードを発動できる。自分の墓地から「ハーピィ・レディ」を可能な限り特殊召喚する。このカードがフィールドから離れる時にこの効果で特殊召喚したモンスターは全て破壊される。",
       "packs": {
-        "p27": "Rare"
+        "p27": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Hysteric Party",
@@ -47773,7 +49043,8 @@ window.catalogData = {
       },
       "packs": {
         "p28": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Petit Moth",
@@ -47795,7 +49066,8 @@ window.catalogData = {
       },
       "packs": {
         "p28": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Arsenal Bug",
@@ -47838,7 +49110,8 @@ window.catalogData = {
       },
       "packs": {
         "p28": "Common",
-        "pn06": "Ultra Rare"
+        "pn06": "Ultra Rare",
+        "ss-p10": "Super Rare"
       },
       "guideNames": [],
       "name": "Insect Queen",
@@ -47965,7 +49238,8 @@ window.catalogData = {
       },
       "packs": {
         "p28": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Parasite Paracide",
@@ -48304,7 +49578,8 @@ window.catalogData = {
       },
       "packs": {
         "p28": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Drill Bug",
@@ -48347,7 +49622,8 @@ window.catalogData = {
       },
       "packs": {
         "p28": "Super Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Pinch Hopper",
@@ -48789,7 +50065,8 @@ window.catalogData = {
       },
       "packs": {
         "p28": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Fairy King Truesdale",
@@ -48869,7 +50146,8 @@ window.catalogData = {
       "jaText": "自分フィールド上の昆虫族モンスター１体を生け贄に捧げて発動する。自分フィールド上に「兵隊アリトークン」（昆虫族・地・星４・攻５００／守１２００）を２体特殊召喚する。（生け贄召喚のための生け贄にはできない）",
       "packs": {
         "p28": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Multiplication of Ants",
@@ -48886,7 +50164,8 @@ window.catalogData = {
       "jaText": "昆虫族モンスターにのみ装備可能。①：装備モンスターの攻撃力は７００アップする。",
       "packs": {
         "p28": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Insect Armor with Laser Cannon",
@@ -48903,7 +50182,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する岩石族モンスターを全て破壊する。",
       "packs": {
         "p28": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Breath of Light",
@@ -49015,7 +50295,8 @@ window.catalogData = {
       "enText": "If a Rock-Type monster in Defense Position is attacked, double any Battle Damage to the controller of the attacking monster.",
       "jaText": "守備表示の岩石族モンスターが攻撃され、攻撃モンスターのコントローラーが戦闘ダメージを受ける場合、その戦闘ダメージは倍になる。",
       "packs": {
-        "p28": "Rare"
+        "p28": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Canyon",
@@ -49065,7 +50346,8 @@ window.catalogData = {
       "packs": {
         "p28": "Common",
         "pn05": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [
         "De-Spell Germ Weapon"
@@ -49084,7 +50366,8 @@ window.catalogData = {
       "jaText": "相手プレイヤーはデッキから昆虫族モンスター１体を選択し、デッキをシャッフルした後そのカードをデッキの一番上に置く。",
       "packs": {
         "p28": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Jade Insect Whistle",
@@ -49101,7 +50384,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドのモンスター１体をリリースして発動できる。リリースしたモンスターよりレベルが１つ高い昆虫族モンスター１体をデッキから特殊召喚する。",
       "packs": {
         "p28": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Insect Imitation",
@@ -49118,7 +50402,8 @@ window.catalogData = {
       "jaText": "植物族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p28": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Vile Germs",
@@ -49151,7 +50436,8 @@ window.catalogData = {
       "jaText": "相手フィールド上に表側表示で存在する昆虫族モンスターは攻撃宣言をする事ができない。",
       "packs": {
         "p28": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Insect Barrier",
@@ -49168,7 +50454,8 @@ window.catalogData = {
       "jaText": "昆虫族モンスターにのみ装備可能。装備モンスターの攻撃力・守備力は３００ポイントアップする。",
       "packs": {
         "p28": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Laser Cannon Armor",
@@ -49185,7 +50472,8 @@ window.catalogData = {
       "jaText": "自分のデッキから岩石族モンスター１体を選択して墓地へ送る。相手ライフに５００ポイントダメージを与える。その後デッキをシャッフルする。",
       "packs": {
         "p28": "Rare",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Rock Bombardment",
@@ -49376,7 +50664,8 @@ window.catalogData = {
         "def": 2200
       },
       "packs": {
-        "p29": "Rare"
+        "p29": "Rare",
+        "ss-p22": "Rare"
       },
       "guideNames": [],
       "name": "Ultimate Tyranno",
@@ -49775,7 +51064,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p29": "Rare"
+        "p29": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Miracle Jurassic Egg",
@@ -49818,7 +51108,8 @@ window.catalogData = {
       },
       "packs": {
         "p29": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Granadora",
@@ -49860,7 +51151,8 @@ window.catalogData = {
         "def": 1400
       },
       "packs": {
-        "p29": "Rare"
+        "p29": "Rare",
+        "ss-p22": "Super Rare"
       },
       "guideNames": [],
       "name": "Super Conductor Tyranno",
@@ -50008,7 +51300,8 @@ window.catalogData = {
       },
       "packs": {
         "p29": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Serpentine Princess",
@@ -50134,7 +51427,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p29": "Rare"
+        "p29": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Black Stego",
@@ -50347,7 +51641,8 @@ window.catalogData = {
       "enText": "All Dinosaur monsters on the field gain 300 ATK/DEF.",
       "jaText": "フィールド上に表側表示で存在する恐竜族モンスターは攻撃力と守備力が３００ポイントアップする。",
       "packs": {
-        "p29": "Rare"
+        "p29": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Jurassic World",
@@ -50398,7 +51693,8 @@ window.catalogData = {
       "jaText": "恐竜族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p29": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Raise Body Heat",
@@ -50414,7 +51710,8 @@ window.catalogData = {
       "enText": "After this card's activation, it remains on the field, but destroy it during your opponent's 3rd End Phase. Tribute 1 Dinosaur monster to activate this card; while this card is face-up on the field, you can Normal Summon Level 5 or higher Dinosaur monsters without Tributing.",
       "jaText": "自分フィールドの恐竜族モンスター１体をリリースしてこのカードを発動できる。このカードは発動後、フィールドに残り続け、相手ターンで数えて３ターン目の相手エンドフェイズに破壊される。①：このカードが魔法＆罠ゾーンに存在する限り、自分はレベル５以上の恐竜族モンスターを召喚する場合に必要なリリースをなくす事ができる。",
       "packs": {
-        "p29": "Super Rare"
+        "p29": "Super Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Big Evolution Pill",
@@ -50431,7 +51728,8 @@ window.catalogData = {
       "jaText": "自分フィールド上の爬虫類族モンスター１体を生け贄に捧げる。手札から恐竜族モンスター１体を特殊召喚する。",
       "packs": {
         "p29": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Ultra Evolution Pill",
@@ -50447,7 +51745,8 @@ window.catalogData = {
       "enText": "Target 1 Level 5 or higher Dinosaur monster you control; if that Dinosaur monster is still face-up on the field, choose up to 2 monsters your opponent controls that have a lower Level than it, or are face-down, and return the chosen monsters to the hand.",
       "jaText": "自分フィールド上に表側表示で存在するレベル５以上の恐竜族モンスター１体を選択して発動する。相手フィールド上に存在する裏側表示モンスターまたは選択した恐竜族モンスターのレベル未満のモンスターを合計２体まで選択し、持ち主の手札に戻す。",
       "packs": {
-        "p29": "Rare"
+        "p29": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Tail Swipe",
@@ -50607,7 +51906,8 @@ window.catalogData = {
       "enText": "When a monster(s) is Special Summoned to your opponent's field (except during the Damage Step): Special Summon 1 Dinosaur monster from your hand.",
       "jaText": "相手フィールド上にモンスターが特殊召喚された時に発動する事ができる。手札から恐竜族モンスター１体を特殊召喚する。",
       "packs": {
-        "p29": "Common"
+        "p29": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Hunting Instinct",
@@ -50639,7 +51939,8 @@ window.catalogData = {
       "enText": "Banish any number of Dinosaur monsters from your GY; gain 400 LP for each Dinosaur monster banished to activate this card.",
       "jaText": "自分の墓地に存在する恐竜族モンスターを任意の枚数選択しゲームから除外する。除外した恐竜族モンスター１体につき、自分は４００ライフポイント回復する。",
       "packs": {
-        "p29": "Rare"
+        "p29": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Survival Instinct",
@@ -50687,7 +51988,8 @@ window.catalogData = {
       "enText": "Destroy this card during your 3rd Standby Phase after activation. Activate this card when a face-up Dinosaur-Type monster you control is destroyed and sent to the Graveyard (except during the Damage Step): Choose 3 of your opponent's unused Spell & Trap Zones. Those Zones cannot be used. If this card destroys itself: You can target 1 Dinosaur-Type monster in your Graveyard; add that target to your hand.",
       "jaText": "自分フィールド上に存在する恐竜族モンスターが破壊され墓地へ送られた時に発動する事ができる。相手フィールド上の魔法＆罠カードゾーンから３カ所を指定する。指定した魔法＆罠カードゾーンは使用できない。この時カードが存在している場所は指定する事はできない。このカードは発動後３回目の自分のスタンバイフェイズ時に破壊される。この効果で破壊された場合、自分の墓地の恐竜族モンスター１体を手札に戻す事ができる。",
       "packs": {
-        "p29": "Common"
+        "p29": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Seismic Shockwave",
@@ -50703,7 +52005,8 @@ window.catalogData = {
       "enText": "(This card is not treated as a \"Volcanic\" card.)During your End Phase, if you control \"Jurassic World\": Destroy all cards on the field.",
       "jaText": "自分フィールド上に「ジュラシックワールド」が存在している場合、自分のエンドフェイズ時に発動する事ができる。フィールド上のカードを全て破壊する。",
       "packs": {
-        "p29": "Common"
+        "p29": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Volcanic Eruption",
@@ -50901,7 +52204,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p30": "Common"
+        "p30": "Common",
+        "ss-p22": "Rare"
       },
       "guideNames": [],
       "name": "Orca Mega-Fortress of Darkness",
@@ -51048,7 +52352,8 @@ window.catalogData = {
         "def": 0
       },
       "packs": {
-        "p30": "Common"
+        "p30": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "T.A.D.P.O.L.E.",
@@ -51153,7 +52458,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p30": "Common"
+        "p30": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Torpedo Fish",
@@ -51615,7 +52921,8 @@ window.catalogData = {
         "def": 0
       },
       "packs": {
-        "p30": "Rare"
+        "p30": "Rare",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Des Frog",
@@ -52014,7 +53321,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p30": "Common"
+        "p30": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Cannonball Spear Shellfish",
@@ -52119,7 +53427,8 @@ window.catalogData = {
         "def": 100
       },
       "packs": {
-        "p30": "Ultra Rare"
+        "p30": "Ultra Rare",
+        "ss-p24": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Treeborn Frog",
@@ -52267,7 +53576,8 @@ window.catalogData = {
       "enText": "Activate only while you control 3 face-up \"Des Frogs\". Destroy all cards your opponent controls.",
       "jaText": "自分フィールド上に「デスガエル」３体が表側表示で存在する時に発動する事ができる。相手フィールド上に存在する全てのカードを破壊する。",
       "packs": {
-        "p30": "Common"
+        "p30": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Des Croaking",
@@ -52284,7 +53594,8 @@ window.catalogData = {
       "jaText": "雷族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p30": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Electro-Whip",
@@ -52381,7 +53692,8 @@ window.catalogData = {
       "jaText": "水族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。",
       "packs": {
         "p30": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Power of Kaishin",
@@ -53523,7 +54835,8 @@ window.catalogData = {
       "packs": {
         "p31": "Super Rare",
         "p37": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "Mystic Tomato",
@@ -53545,7 +54858,8 @@ window.catalogData = {
       },
       "packs": {
         "p31": "Common",
-        "pn02": "Ultra Rare"
+        "pn02": "Ultra Rare",
+        "ss-p06": "Super Rare"
       },
       "guideNames": [],
       "name": "Gate Guardian",
@@ -53739,7 +55053,8 @@ window.catalogData = {
       },
       "packs": {
         "p31": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Barrier Statue of the Abyss",
@@ -54019,7 +55334,8 @@ window.catalogData = {
       "packs": {
         "p31": "Rare",
         "p37": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Double Coston",
@@ -54083,7 +55399,8 @@ window.catalogData = {
       },
       "packs": {
         "p31": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "Witch's Apprentice",
@@ -54463,7 +55780,8 @@ window.catalogData = {
       "jaText": "フィールド上に表側表示で存在する闇属性モンスターの攻撃力は５００ポイントアップし、守備力は４００ポイントダウンする。",
       "packs": {
         "p31": "Super Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Mystic Plasma Zone",
@@ -54497,7 +55815,8 @@ window.catalogData = {
       "jaText": "手札のカード１枚を墓地に送って装備する。装備モンスターの攻撃力は５００ポイントアップする。このカードを装備したモンスターが戦闘で相手モンスターを破壊した場合、そのモンスターの効果は無効化される。",
       "packs": {
         "p31": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Wicked-Breaking Flamberge - Baou",
@@ -54514,7 +55833,8 @@ window.catalogData = {
       "jaText": "闇属性モンスター１体の攻撃力４００ポイントアップ！守備力２００ポイントダウン！",
       "packs": {
         "p31": "Common",
-        "pn01": "Rare"
+        "pn01": "Rare",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Sword of Dark Destruction",
@@ -54548,7 +55868,8 @@ window.catalogData = {
       "jaText": "相手がモンスターを召喚・反転召喚した時に発動できる。手札からレベル４以下の闇属性モンスター１体を特殊召喚する。",
       "packs": {
         "p31": "Common",
-        "pn11": "Rare"
+        "pn11": "Rare",
+        "ss-p09": "Common"
       },
       "guideNames": [
         "Hidden Soldier"
@@ -54619,7 +55940,8 @@ window.catalogData = {
         "p31": "Rare",
         "p37": "Rare",
         "pn06": "Super Rare",
-        "pn19": "Rare"
+        "pn19": "Rare",
+        "ss-p19": "Ultra Rare"
       },
       "guideNames": [
         "Deck Destruction Virus"
@@ -54818,7 +56140,8 @@ window.catalogData = {
       "packs": {
         "p32": "Rare",
         "p37": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Inferno",
@@ -54861,7 +56184,8 @@ window.catalogData = {
       },
       "packs": {
         "p32": "Ultra Rare",
-        "p37": "Ultra Rare"
+        "p37": "Ultra Rare",
+        "ss-p21": "Super Rare"
       },
       "guideNames": [],
       "name": "Thestalos the Firestorm Monarch",
@@ -54989,7 +56313,8 @@ window.catalogData = {
       },
       "packs": {
         "p32": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Barrier Statue of the Inferno",
@@ -55932,7 +57257,8 @@ window.catalogData = {
       },
       "packs": {
         "p32": "Ultra Rare",
-        "p37": "Ultra Rare"
+        "p37": "Ultra Rare",
+        "ss-p22": "Ultra Rare"
       },
       "guideNames": [
         "ホルスの黒炎竜 ＬＶ８"
@@ -55956,7 +57282,8 @@ window.catalogData = {
       },
       "packs": {
         "p32": "Super Rare",
-        "p37": "Super Rare"
+        "p37": "Super Rare",
+        "ss-p22": "Rare"
       },
       "guideNames": [
         "ホルスの黒炎竜 ＬＶ６"
@@ -55980,7 +57307,8 @@ window.catalogData = {
       },
       "packs": {
         "p32": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p22": "Rare"
       },
       "guideNames": [
         "ホルスの黒炎竜 ＬＶ４"
@@ -56047,7 +57375,8 @@ window.catalogData = {
       "packs": {
         "p32": "Super Rare",
         "p37": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [
         "ＵＦＯタートル"
@@ -56263,7 +57592,8 @@ window.catalogData = {
       },
       "packs": {
         "p32": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Little Chimera",
@@ -56559,7 +57889,8 @@ window.catalogData = {
       "jaText": "炎属性モンスターにのみ装備可能。①：装備モンスターの攻撃力は７００アップする。",
       "packs": {
         "p32": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Salamandra",
@@ -56576,7 +57907,8 @@ window.catalogData = {
       "jaText": "炎属性モンスターにのみ装備可能。装備モンスターの攻撃力は４００ポイントアップし、守備力は２００ポイントダウンする。",
       "packs": {
         "p32": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Burning Spear",
@@ -56611,7 +57943,8 @@ window.catalogData = {
       "packs": {
         "p32": "Super Rare",
         "p37": "Super Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Molten Destruction",
@@ -56629,7 +57962,8 @@ window.catalogData = {
       "packs": {
         "p32": "Super Rare",
         "p37": "Super Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Shooting Star Bow - Ceal",
@@ -56694,7 +58028,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの表側表示の炎属性モンスターが破壊され墓地へ送られる度に発動する。相手に５００ダメージを与える。",
       "packs": {
         "p32": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Backfire",
@@ -56821,7 +58156,8 @@ window.catalogData = {
       "packs": {
         "p33": "Ultra Rare",
         "p37": "Ultra Rare",
-        "pn12": "Super Rare"
+        "pn12": "Super Rare",
+        "ss-p20": "Super Rare"
       },
       "guideNames": [],
       "name": "Abyss Soldier",
@@ -56842,7 +58178,8 @@ window.catalogData = {
         "def": 2600
       },
       "packs": {
-        "p33": "Common"
+        "p33": "Common",
+        "ss-p22": "Rare"
       },
       "guideNames": [],
       "name": "Water Dragon",
@@ -56950,7 +58287,8 @@ window.catalogData = {
       "packs": {
         "p33": "Super Rare",
         "p37": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "Mother Grizzly",
@@ -56971,7 +58309,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p33": "Common"
+        "p33": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Barrier Statue of the Torrent",
@@ -57251,7 +58590,8 @@ window.catalogData = {
       "packs": {
         "p33": "Rare",
         "p37": "Rare",
-        "pn02": "Super Rare"
+        "pn02": "Super Rare",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Suijin",
@@ -57382,7 +58722,8 @@ window.catalogData = {
       },
       "packs": {
         "p33": "Common",
-        "pn08": "Rare"
+        "pn08": "Rare",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "The Legendary Fisherman",
@@ -57871,7 +59212,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p33": "Ultra Rare"
+        "p33": "Ultra Rare",
+        "ss-p22": "Super Rare"
       },
       "guideNames": [],
       "name": "Mobius the Frost Monarch",
@@ -58449,7 +59791,8 @@ window.catalogData = {
       "packs": {
         "p33": "Super Rare",
         "p37": "Super Rare",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Umiiruka",
@@ -58466,7 +59809,8 @@ window.catalogData = {
       "jaText": "フィールド上の魚族モンスターは、すべて破壊される。",
       "packs": {
         "p33": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [
         "Eternal Draught"
@@ -58485,7 +59829,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に表側表示で存在する水属性モンスターを全て破壊する。その後、破壊した数と同じ数まで手札から水属性モンスターを特殊召喚する事ができる。",
       "packs": {
         "p33": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p17": "Common"
       },
       "guideNames": [],
       "name": "Big Wave Small Wave",
@@ -58536,7 +59881,8 @@ window.catalogData = {
       "packs": {
         "p33": "Ultra Rare",
         "p37": "Ultra Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Salvage",
@@ -58554,7 +59900,8 @@ window.catalogData = {
       "packs": {
         "p33": "Rare",
         "p37": "Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Rod of Silence - Kay'est",
@@ -58572,7 +59919,8 @@ window.catalogData = {
       "packs": {
         "p33": "Super Rare",
         "p37": "Super Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [
         "A Legendary Oqean"
@@ -58608,7 +59956,8 @@ window.catalogData = {
       "jaText": "水属性モンスターにのみ装備可能。装備モンスターの攻撃力は４００ポイントアップし、守備力は２００ポイントダウンする。",
       "packs": {
         "p33": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Steel Shell",
@@ -58775,7 +60124,8 @@ window.catalogData = {
       "packs": {
         "p33": "Rare",
         "p37": "Rare",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Tornado Wall",
@@ -58833,7 +60183,8 @@ window.catalogData = {
         "def": 900
       },
       "packs": {
-        "p34": "Common"
+        "p34": "Common",
+        "ss-p23": "Rare"
       },
       "guideNames": [
         "アームド・ドラゴン ＬＶ３"
@@ -58857,7 +60208,8 @@ window.catalogData = {
       },
       "packs": {
         "p34": "Super Rare",
-        "p37": "Super Rare"
+        "p37": "Super Rare",
+        "ss-p23": "Super Rare"
       },
       "guideNames": [
         "アームド・ドラゴン ＬＶ７"
@@ -58880,7 +60232,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p34": "Common"
+        "p34": "Common",
+        "ss-p23": "Ultra Rare"
       },
       "guideNames": [
         "アームド・ドラゴン ＬＶ１０"
@@ -58904,7 +60257,8 @@ window.catalogData = {
       },
       "packs": {
         "p34": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p23": "Super Rare"
       },
       "guideNames": [
         "アームド・ドラゴン ＬＶ５"
@@ -59128,7 +60482,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p34": "Common"
+        "p34": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Oxygeddon",
@@ -60027,7 +61382,8 @@ window.catalogData = {
       "packs": {
         "p34": "Super Rare",
         "p37": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "Flying Kamakiri #1",
@@ -60157,7 +61513,8 @@ window.catalogData = {
       "packs": {
         "p34": "Rare",
         "p37": "Rare",
-        "pn02": "Super Rare"
+        "pn02": "Super Rare",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Kazejin",
@@ -60221,7 +61578,8 @@ window.catalogData = {
       },
       "packs": {
         "p34": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Bladefly",
@@ -60478,7 +61836,8 @@ window.catalogData = {
       },
       "packs": {
         "p34": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p10": "Rare"
       },
       "guideNames": [],
       "name": "Little-Winguard",
@@ -60542,7 +61901,8 @@ window.catalogData = {
       },
       "packs": {
         "p34": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Barrier Statue of the Stormwinds",
@@ -60878,7 +62238,8 @@ window.catalogData = {
       "packs": {
         "p34": "Super Rare",
         "p37": "Super Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Rising Air Current",
@@ -60895,7 +62256,8 @@ window.catalogData = {
       "jaText": "風属性モンスターのみ装備可能。装備モンスター１体の攻撃力は４００ポイントアップする。守備力は２００ポイントダウンする。",
       "packs": {
         "p34": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Gust Fan",
@@ -61102,7 +62464,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p35": "Common"
+        "p35": "Common",
+        "ss-p24": "Rare"
       },
       "guideNames": [
         "サイレント・ソードマン ＬＶ３"
@@ -61125,7 +62488,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p35": "Common"
+        "p35": "Common",
+        "ss-p24": "Ultra Rare"
       },
       "guideNames": [
         "サイレント・ソードマン ＬＶ７"
@@ -61148,7 +62512,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p35": "Common"
+        "p35": "Common",
+        "ss-p24": "Rare"
       },
       "guideNames": [
         "サイレント・ソードマン ＬＶ５"
@@ -61238,7 +62603,8 @@ window.catalogData = {
       "packs": {
         "p35": "Super Rare",
         "p37": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "Shining Angel",
@@ -61281,7 +62647,8 @@ window.catalogData = {
       },
       "packs": {
         "p35": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Hoshiningen",
@@ -61303,7 +62670,8 @@ window.catalogData = {
       },
       "packs": {
         "p35": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Barrier Statue of the Heavens",
@@ -62246,7 +63614,8 @@ window.catalogData = {
       "packs": {
         "p35": "Rare",
         "p37": "Rare",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Maha Vailo",
@@ -62291,7 +63660,8 @@ window.catalogData = {
       },
       "packs": {
         "p35": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p20": "Super Rare"
       },
       "guideNames": [],
       "name": "Zaborg the Thunder Monarch",
@@ -62314,7 +63684,8 @@ window.catalogData = {
       "packs": {
         "p35": "Rare",
         "p37": "Rare",
-        "pn02": "Ultra Rare"
+        "pn02": "Ultra Rare",
+        "ss-p06": "Rare"
       },
       "guideNames": [],
       "name": "Sanga of the Thunder",
@@ -63168,7 +64539,8 @@ window.catalogData = {
       "jaText": "光属性モンスターにのみ装備可能。装備モンスターの攻撃力は４００ポイントアップし、守備力は２００ポイントダウンする。",
       "packs": {
         "p35": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Elf's Light",
@@ -63201,7 +64573,8 @@ window.catalogData = {
       "jaText": "光属性モンスターにのみ装備可能。①：装備モンスターの攻撃力は７００アップする。",
       "packs": {
         "p35": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [
         "Bright Castle"
@@ -63221,7 +64594,8 @@ window.catalogData = {
       "packs": {
         "p35": "Super Rare",
         "p37": "Super Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Luminous Spark",
@@ -63239,7 +64613,8 @@ window.catalogData = {
       "packs": {
         "p35": "Super Rare",
         "p37": "Super Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Twin Swords of Flashing Light - Tryce",
@@ -63420,7 +64795,8 @@ window.catalogData = {
       "jaText": "自分の墓地の光属性モンスターカード２枚を自分のデッキに加えてシャッフルする。",
       "packs": {
         "p35": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Ray of Hope",
@@ -63437,7 +64813,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に表側表示で存在する光属性モンスターの数×６００ポイントダメージを相手に与える。",
       "packs": {
         "p35": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Solar Ray",
@@ -63474,7 +64851,8 @@ window.catalogData = {
       "packs": {
         "p35": "Super Rare",
         "p37": "Super Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Rare"
       },
       "guideNames": [],
       "name": "Beckoning Light",
@@ -63850,7 +65228,8 @@ window.catalogData = {
       },
       "packs": {
         "p36": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Barrier Statue of the Drought",
@@ -63893,7 +65272,8 @@ window.catalogData = {
       },
       "packs": {
         "p36": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Gigantes",
@@ -63916,7 +65296,8 @@ window.catalogData = {
       "packs": {
         "p36": "Super Rare",
         "p37": "Super Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "Giant Rat",
@@ -64406,7 +65787,8 @@ window.catalogData = {
       },
       "packs": {
         "p36": "Rare",
-        "p37": "Rare"
+        "p37": "Rare",
+        "ss-p22": "Super Rare"
       },
       "guideNames": [],
       "name": "Granmarg the Rock Monarch",
@@ -65105,7 +66487,8 @@ window.catalogData = {
         "def": 1700
       },
       "packs": {
-        "p36": "Common"
+        "p36": "Common",
+        "ss-p21": "Ultra Rare"
       },
       "guideNames": [
         "ミスティック・ソードマン ＬＶ６"
@@ -65128,7 +66511,8 @@ window.catalogData = {
         "def": 0
       },
       "packs": {
-        "p36": "Common"
+        "p36": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [
         "ミスティック・ソードマン ＬＶ２"
@@ -65151,7 +66535,8 @@ window.catalogData = {
         "def": 1600
       },
       "packs": {
-        "p36": "Common"
+        "p36": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [
         "ミスティック・ソードマン ＬＶ４"
@@ -65175,7 +66560,8 @@ window.catalogData = {
       },
       "packs": {
         "p36": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Milus Radiant",
@@ -65649,7 +67035,8 @@ window.catalogData = {
       "packs": {
         "p36": "Super Rare",
         "p37": "Super Rare",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [
         "Gaia power"
@@ -65685,7 +67072,8 @@ window.catalogData = {
       "jaText": "地属性モンスター１体の攻撃力４００ポイントアップ！守備力２００ポイントダウン！",
       "packs": {
         "p36": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Invigoration",
@@ -65736,7 +67124,8 @@ window.catalogData = {
       "packs": {
         "p36": "Rare",
         "p37": "Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Gravity Axe - Grarl",
@@ -68333,7 +69722,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドのモンスター１体を対象として発動できる。そのモンスターのコントロールをエンドフェイズまで得る。この効果でコントロールを得たモンスターは攻撃宣言できず、リリースできない。",
       "packs": {
         "p39": "Ultra Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Mind Control",
@@ -68570,7 +69960,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Armored Lizard",
@@ -68737,7 +70128,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p05": "Rare"
       },
       "guideNames": [],
       "name": "Axe Raider",
@@ -68799,7 +70191,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Blackland Fire Dragon",
@@ -69007,7 +70400,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Illusionist Faceless Mage",
@@ -69070,7 +70464,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Horn Imp",
@@ -69091,7 +70486,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Whiptail Crow",
@@ -69479,7 +70875,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Celtic Guardian",
@@ -69605,7 +71002,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Wolf",
@@ -69688,7 +71086,8 @@ window.catalogData = {
         "def": 1400
       },
       "packs": {
-        "p40": "Common"
+        "p40": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Kanan the Swordmistress",
@@ -69751,7 +71150,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Ryu-Kishin",
@@ -69773,7 +71173,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Ryu-Kishin Powered",
@@ -69816,7 +71217,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "The Portrait's Secret",
@@ -69921,7 +71323,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Battle Warrior",
@@ -70105,7 +71508,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Garoozis",
@@ -70147,7 +71551,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Rock Ogre Grotto #1",
@@ -70354,7 +71759,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Gyakutenno Megami",
@@ -70438,7 +71844,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Giant Flea",
@@ -70460,7 +71867,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Battle Steer",
@@ -70586,7 +71994,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Killer Needle",
@@ -70775,7 +72184,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Headless Knight",
@@ -70818,7 +72228,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Jellyfish",
@@ -70860,7 +72271,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [
         "Crappler"
@@ -70884,7 +72296,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Griffore",
@@ -70948,7 +72361,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Great White",
@@ -70991,7 +72405,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Feral Imp",
@@ -71034,7 +72449,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Krokodilus",
@@ -71138,7 +72554,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Mystic Horseman",
@@ -71283,7 +72700,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Gokibore",
@@ -71428,7 +72846,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Torike",
@@ -71449,7 +72868,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [
         "Hitotsu-me Giant"
@@ -71779,7 +73199,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Crawling Dragon #2",
@@ -71945,7 +73366,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Baron of the Fiend Sword",
@@ -71988,7 +73410,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Ultra Rare"
+        "pn01": "Ultra Rare",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Judge Man",
@@ -72115,7 +73538,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "The Earl of Demise",
@@ -72137,7 +73561,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Silver Fang",
@@ -72534,7 +73959,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Rare"
+        "pn03": "Rare",
+        "ss-p11": "Rare"
       },
       "guideNames": [
         "スロットマシーンＡＭ－７"
@@ -72681,7 +74107,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Sword Arm of Dragon",
@@ -72743,7 +74170,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Dark Chimera",
@@ -72911,7 +74339,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Dark Rabbit",
@@ -72995,7 +74424,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Tiger Axe",
@@ -73223,7 +74653,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Dungeon Worm",
@@ -73266,7 +74697,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Crawling Dragon",
@@ -73392,7 +74824,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [
         "ＴＭ－１ランチャースパイダー"
@@ -73499,7 +74932,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Sorcerer of the Doomed",
@@ -73562,7 +74996,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Steel Ogre Grotto #2",
@@ -73584,7 +75019,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Fiend Kraken",
@@ -73667,7 +75103,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Koumori Dragon",
@@ -73728,7 +75165,8 @@ window.catalogData = {
         "def": 1100
       },
       "packs": {
-        "p40": "Common"
+        "p40": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [
         "伝説の剣豪 ＭＡＳＡＫＩ"
@@ -73792,7 +75230,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Toon Alligator",
@@ -73981,7 +75420,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Ryu-Ran",
@@ -74023,7 +75463,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Dragon Zombie",
@@ -74045,7 +75486,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Winged Dragon, Guardian of the Fortress #1",
@@ -74270,7 +75712,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Two-Headed King Rex",
@@ -74605,7 +76048,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Parrot Dragon",
@@ -74669,7 +76113,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Big Insect",
@@ -74732,7 +76177,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Man-Eating Treasure Chest",
@@ -74856,7 +76302,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Rare"
+        "pn03": "Rare",
+        "ss-p09": "Rare"
       },
       "guideNames": [],
       "name": "Firewing Pegasus",
@@ -75083,7 +76530,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Rare"
+        "pn01": "Rare",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Swordstalker",
@@ -75168,7 +76616,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Pendulum Machine",
@@ -75253,7 +76702,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Flame Cerebrus",
@@ -75338,7 +76788,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Wolf Axwielder",
@@ -75381,7 +76832,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Basic Insect",
@@ -75424,7 +76876,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Baby Dragon",
@@ -75467,7 +76920,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Hercules Beetle",
@@ -75509,7 +76963,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Rogue Doll",
@@ -75654,7 +77109,8 @@ window.catalogData = {
         "def": 1000
       },
       "packs": {
-        "p40": "Common"
+        "p40": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Flame Manipulator",
@@ -75963,7 +77419,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Molten Behemoth",
@@ -76151,7 +77608,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [
         "魔導紳士－Ｊ"
@@ -76195,7 +77653,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Neo the Magic Swordsman",
@@ -76217,7 +77676,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p03": "Common"
       },
       "guideNames": [],
       "name": "Kojikocy",
@@ -76260,7 +77720,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Mammoth Graveyard",
@@ -76386,7 +77847,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Three-Headed Geedo",
@@ -76448,7 +77910,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Battle Ox",
@@ -76552,7 +78015,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Megazowler",
@@ -76698,7 +78162,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Metal Guardian",
@@ -76741,7 +78206,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Super Rare"
+        "pn04": "Super Rare",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Meteor Dragon",
@@ -76763,7 +78229,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "The Snake Hair",
@@ -76846,7 +78313,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p06": "Common"
       },
       "guideNames": [],
       "name": "Monster Tamer",
@@ -77010,7 +78478,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Saggi the Dark Clown",
@@ -77074,7 +78543,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "King of Yamimakai",
@@ -77138,7 +78608,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Red Archery Girl",
@@ -77221,7 +78692,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Zanki",
@@ -77242,7 +78714,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Armored Zombie",
@@ -77324,7 +78797,8 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p40": "Common"
+        "p40": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Swordsman of Landstar",
@@ -77430,7 +78904,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p04": "Common"
       },
       "guideNames": [],
       "name": "Kairyu-Shin",
@@ -77473,7 +78948,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn01": "Common"
+        "pn01": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Beaver Warrior",
@@ -77516,7 +78992,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Rude Kaiser",
@@ -77702,7 +79179,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Worm Drake",
@@ -77745,7 +79223,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Alligator's Sword",
@@ -77767,7 +79246,8 @@ window.catalogData = {
       },
       "packs": {
         "p40": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Uraby",
@@ -81128,7 +82608,8 @@ window.catalogData = {
       },
       "packs": {
         "p42": "Rare",
-        "pn12": "Super Rare"
+        "pn12": "Super Rare",
+        "ss-p14": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Slate Warrior",
@@ -86040,7 +87521,8 @@ window.catalogData = {
       "jaText": "①：装備モンスターの攻撃力・守備力は７００アップする。②：このカードがフィールドから墓地へ送られた場合に発動する。このカードをデッキの一番上に戻す。",
       "packs": {
         "p45": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Horn of the Unicorn",
@@ -86424,7 +87906,8 @@ window.catalogData = {
       "enText": "Pay 500 Life Points. Special Summon 1 \"Batteryman\" monster from your Graveyard.",
       "jaText": "５００ライフポイントを払う。自分の墓地から「電池メン」という名のついたモンスター１体を特殊召喚する。",
       "packs": {
-        "p45": "Rare"
+        "p45": "Rare",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Battery Charger",
@@ -87564,7 +89047,8 @@ window.catalogData = {
       },
       "packs": {
         "p47": "Common",
-        "pn11": "Super Rare"
+        "pn11": "Super Rare",
+        "ss-p11": "Super Rare"
       },
       "guideNames": [],
       "name": "Vorse Raider",
@@ -88022,7 +89506,8 @@ window.catalogData = {
       },
       "packs": {
         "p47": "Common",
-        "pn16": "Rare"
+        "pn16": "Rare",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Skull Archfiend of Lightning",
@@ -88347,7 +89832,8 @@ window.catalogData = {
       "jaText": "①：１ターンに１度、５００LPを払い、カード名を１つ宣言して発動できる。自分のデッキの一番上のカードをめくり、宣言したカードだった場合、そのカードを手札に加える。違った場合、めくったカードを墓地へ送る。",
       "packs": {
         "p47": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Archfiend's Oath",
@@ -88364,7 +89850,8 @@ window.catalogData = {
       "jaText": "「デーモン」という名のついたモンスターはスタンバイフェイズにライフを払わなくてよい。戦闘以外で「デーモン」という名のついたモンスターカードが破壊されて墓地に送られた時、そのカードのレベル未満の「デーモン」という名のついたモンスターカードをデッキから１枚選択して手札に加える事ができる。",
       "packs": {
         "p47": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [
         "Pandamonium"
@@ -88526,7 +90013,8 @@ window.catalogData = {
       "enText": "Activate this card by targeting 1 \"Archfiend\" monster you control. Your opponent also pays the same LP that you pay for that monster during the Standby Phase. When this card leaves the field, destroy that monster. If that monster leaves the field, destroy this card.",
       "jaText": "自分フィールド上に存在する「デーモン」という名のついたモンスター１体を選択して発動する。選択したモンスターがスタンバイフェイズに払うライフポイントは相手プレイヤーも払う。このカードがフィールド上から離れた時、選択したモンスターを破壊する。選択したモンスターがフィールド上から離れた場合、このカードを破壊する。",
       "packs": {
-        "p47": "Common"
+        "p47": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Battle-Scarred",
@@ -88543,7 +90031,8 @@ window.catalogData = {
       "jaText": "５００ライフポイントを払い発動する。自分の墓地から「デーモン」という名のついたモンスターカード１枚を自分のフィールド上に特殊召喚する。このモンスターは、いかなる場合にも生け贄にする事はできず、このターンのエンドフェイズに破壊される。",
       "packs": {
         "p47": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Archfiend's Roar",
@@ -88607,7 +90096,8 @@ window.catalogData = {
       "enText": "You can only activate this card when you have no cards in your hand. Roll a six-sided die 3 times, and inflict damage to your opponent's Life Points equal to the total result of the die rolls x 100 points.",
       "jaText": "自分の手札が０枚の時に発動する事ができる。サイコロを３回振り、その合計の数×１００ポイントダメージを相手ライフに与える。",
       "packs": {
-        "p47": "Rare"
+        "p47": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Fire Darts",
@@ -88639,7 +90129,8 @@ window.catalogData = {
       "enText": "Activate only while you have no cards in your hand. Inflict 200 damage to your opponent for each Spell Card in your Graveyard.",
       "jaText": "自分の手札が０枚の時に発動する事ができる。自分の墓地に存在する魔法カードの枚数×２００ポイントダメージを相手ライフに与える。",
       "packs": {
-        "p47": "Rare"
+        "p47": "Rare",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Magical Explosion",
@@ -89711,7 +91202,8 @@ window.catalogData = {
       },
       "packs": {
         "p49": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Tyhone",
@@ -89797,7 +91289,8 @@ window.catalogData = {
       },
       "packs": {
         "p49": "Rare",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "Stone Statue of the Aztecs",
@@ -90474,7 +91967,8 @@ window.catalogData = {
       },
       "packs": {
         "p49": "Rare",
-        "pn10": "Rare"
+        "pn10": "Rare",
+        "ss-p11": "Super Rare"
       },
       "guideNames": [],
       "name": "Big Shield Gardna",
@@ -91119,7 +92613,8 @@ window.catalogData = {
       "jaText": "相手が召喚・反転召喚したモンスターの攻撃力が５００以下だった場合、そのモンスター１体を破壊する事ができる。",
       "packs": {
         "p49": "Common",
-        "pn02": "Common"
+        "pn02": "Common",
+        "ss-p01": "Common"
       },
       "guideNames": [],
       "name": "Eatgaboon",
@@ -91633,7 +93128,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Mokey Mokey",
@@ -91724,7 +93220,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Ultra Rare",
-        "pn17": "Super Rare"
+        "pn17": "Super Rare",
+        "ss-p20": "Ultra Rare"
       },
       "guideNames": [
         "D. D. Warrior Lady"
@@ -91748,7 +93245,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Rare",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Swarm of Locusts",
@@ -91875,7 +93373,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Swarm of Scarabs",
@@ -91897,7 +93396,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p22": "Rare"
       },
       "guideNames": [],
       "name": "Stealth Bird",
@@ -92161,7 +93661,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Dancing Fairy",
@@ -92383,7 +93884,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Bowganian",
@@ -92405,7 +93907,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Super Rare",
-        "pn13": "Ultra Rare"
+        "pn13": "Ultra Rare",
+        "ss-p19": "Super Rare"
       },
       "guideNames": [],
       "name": "Lava Golem",
@@ -92595,7 +94098,8 @@ window.catalogData = {
       },
       "packs": {
         "p50": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Mokey Mokey King",
@@ -92781,7 +94285,8 @@ window.catalogData = {
       "jaText": "「もけもけ」が自分フィールド上に表側表示で存在している時、自分フィールド上の天使族モンスターが破壊された場合、このターンのエンドフェイズまで自分フィールド上の「もけもけ」の攻撃力は３０００になる。",
       "packs": {
         "p50": "Common",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Mokey Mokey Smackdown",
@@ -92939,7 +94444,8 @@ window.catalogData = {
       "jaText": "装備モンスターは攻撃する事ができない。また、自分のスタンバイフェイズ毎に、装備モンスターのコントローラーに５００ポイントダメージを与える。",
       "packs": {
         "p50": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Mask of the Accursed",
@@ -92990,7 +94496,8 @@ window.catalogData = {
       "jaText": "①：魔法＆罠ゾーンの表側表示のこのカードを墓地へ送って発動できる。このカードの発動後に経過した自分スタンバイフェイズの数×１０００ダメージを相手に与える。",
       "packs": {
         "p50": "Ultra Rare",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Wave-Motion Cannon",
@@ -93007,7 +94514,8 @@ window.catalogData = {
       "jaText": "種族を１つ宣言して発動する。宣言した種族のモンスターは召喚・反転召喚・特殊召喚されたターンに攻撃宣言をする事ができない。",
       "packs": {
         "p50": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "Array of Revealing Light",
@@ -93055,7 +94563,8 @@ window.catalogData = {
       "enText": "Activate this card by targeting an opponent's monster; equip this card to it. Take control of it. Destroy this card unless you control an \"Archfiend\" card. During each of your opponent's Standby Phases: You take 800 damage.",
       "jaText": "相手フィールドのモンスターに装備できる。①：装備モンスターのコントロールを得る。②：相手スタンバイフェイズに発動する。自分は８００ダメージを受ける。③：自分フィールドに「デーモン」カードが存在しない場合にこのカードは破壊される。",
       "packs": {
-        "p50": "Rare"
+        "p50": "Rare",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Falling Down",
@@ -93175,7 +94684,8 @@ window.catalogData = {
       "jaText": "自分フィールド上の戦士族モンスターの攻撃力は、自分フィールド上の戦士族・魔法使い族モンスターの数×２００ポイントアップする。",
       "packs": {
         "p50": "Common",
-        "pn15": "Common"
+        "pn15": "Common",
+        "ss-p09": "Rare"
       },
       "guideNames": [
         "The A. Force"
@@ -93193,7 +94703,8 @@ window.catalogData = {
       "enText": "Both players toss a coin once. If a player's result is Heads, they gain 2000 Life Points, and if their result is Tails, they take 2000 damage.",
       "jaText": "お互いのプレイヤーはそれぞれコイントスを１回行い、表が出た場合は２０００ライフポイント回復し、裏が出た場合は２０００ポイントダメージを受ける。",
       "packs": {
-        "p50": "Common"
+        "p50": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "The Paths of Destiny",
@@ -93242,7 +94753,8 @@ window.catalogData = {
       "jaText": "相手フィールドのモンスター１体を対象としてこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、対象のモンスターは攻撃できず、表示形式の変更もできない。そのモンスターがフィールドから離れた時にこのカードは破壊される。②：自分スタンバイフェイズに発動する。相手に５００ダメージを与える。この効果は対象のモンスターがモンスターゾーンに存在する場合に発動と処理を行う。",
       "packs": {
         "p50": "Ultra Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p09": "Super Rare"
       },
       "guideNames": [],
       "name": "Nightmare Wheel",
@@ -93310,7 +94822,8 @@ window.catalogData = {
       "enText": "Activate only when an opponent's monster declares an attack. Instead of you, your opponent takes the Battle Damage you would have taken from this battle.",
       "jaText": "相手モンスターの攻撃宣言時に発動する事ができる。この戦闘によって自分が受ける戦闘ダメージは、かわりに相手が受ける。",
       "packs": {
-        "p50": "Super Rare"
+        "p50": "Super Rare",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Dimension Wall",
@@ -93326,7 +94839,8 @@ window.catalogData = {
       "enText": "Each player sends the top card of their Deck to the Graveyard.",
       "jaText": "お互いに自分のデッキの一番上のカード１枚を墓地に送る。",
       "packs": {
-        "p50": "Common"
+        "p50": "Common",
+        "ss-p21": "Common"
       },
       "guideNames": [],
       "name": "Simultaneous Loss",
@@ -93450,7 +94964,8 @@ window.catalogData = {
       "jaText": "①：相手モンスターの攻撃宣言時、攻撃モンスター１体を対象として発動できる。その攻撃モンスターを破壊する。",
       "packs": {
         "p50": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p12": "Super Rare"
       },
       "guideNames": [],
       "name": "Sakuretsu Armor",
@@ -96946,7 +98461,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn05": "Rare"
+        "pn05": "Rare",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Gaia The Fierce Knight",
@@ -96967,7 +98483,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p53": "Ultra Rare"
+        "p53": "Ultra Rare",
+        "ss-p26": "Super Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ ネオス"
@@ -96991,7 +98508,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Curse of Dragon",
@@ -97013,7 +98531,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn05": "Common"
+        "pn05": "Common",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Giant Soldier of Stone",
@@ -97056,7 +98575,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Gazelle the King of Mythical Beasts",
@@ -97099,7 +98619,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn10": "Rare"
+        "pn10": "Rare",
+        "ss-p06": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Summoned Skull",
@@ -97121,7 +98642,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn10": "Ultra Rare"
+        "pn10": "Ultra Rare",
+        "ss-p04": "Ultra Rare"
       },
       "guideNames": [
         "Dark Magician (Alternate art)"
@@ -97132,7 +98654,8 @@ window.catalogData = {
       "databaseKey": "Dark Magician",
       "artwork": "46986420",
       "alternateArtPacks": {
-        "pn10": "Ultra Rare"
+        "pn10": "Ultra Rare",
+        "ss-p13": "Ultra Rare"
       },
       "legacyIds": [
         "card-4041-alternate-art"
@@ -97151,7 +98674,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p01": "Rare"
       },
       "guideNames": [],
       "name": "Mystical Elf",
@@ -97173,7 +98697,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [
         "Alpha the Magnet Warrior"
@@ -97197,7 +98722,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Gamma the Magnet Warrior",
@@ -97219,7 +98745,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [
         "Beta the Magnet Warrior"
@@ -97243,7 +98770,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Rare",
-        "pn09": "Ultra Rare"
+        "pn09": "Ultra Rare",
+        "ss-p14": "Super Rare"
       },
       "guideNames": [],
       "name": "Archfiend of Gilfer",
@@ -97330,7 +98858,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Rare",
-        "pn02": "Rare"
+        "pn02": "Rare",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Kuriboh",
@@ -97373,7 +98902,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn12": "Ultra Rare"
+        "pn12": "Ultra Rare",
+        "ss-p17": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Dark Sage",
@@ -97417,7 +98947,8 @@ window.catalogData = {
         "def": 600
       },
       "packs": {
-        "p53": "Common"
+        "p53": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [
         "Ｃ・ドルフィーナ"
@@ -97533,7 +99064,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn09": "Ultra Rare"
+        "pn09": "Ultra Rare",
+        "ss-p11": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Valkyrion the Magna Warrior",
@@ -97555,7 +99087,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Rare",
-        "pn12": "Rare"
+        "pn12": "Rare",
+        "ss-p15": "Super Rare"
       },
       "guideNames": [],
       "name": "Swift Gaia the Fierce Knight",
@@ -97577,7 +99110,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Super Rare",
-        "pn13": "Rare"
+        "pn13": "Rare",
+        "ss-p19": "Super Rare"
       },
       "guideNames": [],
       "name": "Skilled Dark Magician",
@@ -97620,7 +99154,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Rare",
-        "pn07": "Super Rare"
+        "pn07": "Super Rare",
+        "ss-p01": "Super Rare"
       },
       "guideNames": [],
       "name": "Time Wizard",
@@ -97641,7 +99176,8 @@ window.catalogData = {
         "def": 800
       },
       "packs": {
-        "p53": "Common"
+        "p53": "Common",
+        "ss-p26": "Rare"
       },
       "guideNames": [
         "Ｎ・アクア・ドルフィン"
@@ -97822,7 +99358,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Rare",
-        "pn05": "Ultra Rare"
+        "pn05": "Ultra Rare",
+        "ss-p16": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Buster Blader",
@@ -97843,7 +99380,8 @@ window.catalogData = {
         "def": 200
       },
       "packs": {
-        "p53": "Rare"
+        "p53": "Rare",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "Winged Kuriboh",
@@ -97864,7 +99402,8 @@ window.catalogData = {
         "def": 200
       },
       "packs": {
-        "p53": "Common"
+        "p53": "Common",
+        "ss-p13": "Rare"
       },
       "guideNames": [
         "ハネクリボー ＬＶ１０"
@@ -97911,7 +99450,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn07": "Rare"
+        "pn07": "Rare",
+        "ss-p12": "Common"
       },
       "guideNames": [],
       "name": "Berfomet",
@@ -97933,7 +99473,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Rare",
-        "pn10": "Super Rare"
+        "pn10": "Super Rare",
+        "ss-p13": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Dark Magician Girl",
@@ -97955,7 +99496,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Super Rare",
-        "pn12": "Ultra Rare"
+        "pn12": "Ultra Rare",
+        "ss-p13": "Rare"
       },
       "guideNames": [
         "Magician's Valkyrie"
@@ -97979,7 +99521,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Ultra Rare",
-        "pn17": "Super Rare"
+        "pn17": "Super Rare",
+        "ss-p19": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Breaker the Magical Warrior",
@@ -98000,7 +99543,8 @@ window.catalogData = {
         "def": 300
       },
       "packs": {
-        "p53": "Common"
+        "p53": "Common",
+        "ss-p25": "Common"
       },
       "guideNames": [],
       "name": "Watapon",
@@ -98022,7 +99566,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn06": "Ultra Rare"
+        "pn06": "Ultra Rare",
+        "ss-p09": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Magician of Black Chaos",
@@ -98064,7 +99609,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p53": "Common"
+        "p53": "Common",
+        "ss-p26": "Super Rare"
       },
       "guideNames": [
         "Ｅ・ＨＥＲＯ アクア・ネオス"
@@ -98318,7 +99864,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Ultra Rare",
-        "pn17": "Ultra Rare"
+        "pn17": "Ultra Rare",
+        "ss-p19": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Dark Paladin",
@@ -98386,7 +99933,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn07": "Super Rare"
+        "pn07": "Super Rare",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "Chimera the Flying Mythical Beast",
@@ -98408,7 +99956,8 @@ window.catalogData = {
       },
       "packs": {
         "p53": "Common",
-        "pn05": "Ultra Rare"
+        "pn05": "Ultra Rare",
+        "ss-p02": "Rare"
       },
       "guideNames": [],
       "name": "Gaia the Dragon Champion",
@@ -98441,7 +99990,8 @@ window.catalogData = {
       "jaText": "「マジシャン・オブ・ブラックカオス」の降臨に必要。自分の手札・フィールド上から、レベルの合計が８以上になるようにモンスターをリリースしなければならない。",
       "packs": {
         "p53": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p09": "Rare"
       },
       "guideNames": [
         "Dark Magic Ritual"
@@ -98460,7 +100010,8 @@ window.catalogData = {
       "jaText": "①：相手フィールドにモンスターが存在する場合、１０００LPを払い、自分フィールドのレベル７以上の魔法使い族モンスター１体を対象として発動できる。このターン、そのモンスター以外のモンスターは攻撃できず、対象のモンスターは可能な限り相手モンスター全てに１回ずつ攻撃しなければならない。その攻撃で破壊されたモンスターの効果は発動できず、無効化される。",
       "packs": {
         "p53": "Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Diffusion Wave-Motion",
@@ -98492,7 +100043,8 @@ window.catalogData = {
       "enText": "Take 1 \"Kuriboh\" or 1 \"Winged Kuriboh\" from your Deck, and either add it to your hand or Special Summon it.",
       "jaText": "自分のデッキから「クリボー」または「ハネクリボー」１体を選択し、手札に加えるか自分フィールド上に特殊召喚する事ができる。",
       "packs": {
-        "p53": "Super Rare"
+        "p53": "Super Rare",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "The Flute of Summoning Kuriboh",
@@ -98509,7 +100061,8 @@ window.catalogData = {
       "jaText": "このカードを発動するターン、自分はこのカードの効果以外ではモンスターを召喚・反転召喚・特殊召喚できない。①：LPを半分払って発動できる。デッキから「ブラック・マジシャン」１体を特殊召喚する。",
       "packs": {
         "p53": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p04": "Rare"
       },
       "guideNames": [],
       "name": "Dark Magic Curtain",
@@ -98526,7 +100079,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドに「ブラック・マジシャン・ガール」が存在する場合に発動できる。手札・デッキから「ブラック・マジシャン」１体を特殊召喚する。",
       "packs": {
         "p53": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [
         "Sage's Jewel"
@@ -98576,7 +100130,8 @@ window.catalogData = {
       "enText": "Send all \"Chrysalis\" monsters you control to the Graveyard, and Special Summon 1 monster from your hand or Deck that is written in the card text of those cards.",
       "jaText": "自分フィールド上の「C」と名のついたモンスター全てを墓地に送り、そのカードに記されているモンスター１体を手札またはデッキから特殊召喚する。",
       "packs": {
-        "p53": "Common"
+        "p53": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Contact",
@@ -98625,7 +100180,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドに「ブラック・マジシャン」が存在する場合、相手フィールドのモンスター１体を対象として発動できる。その相手モンスターを破壊する。",
       "packs": {
         "p53": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Thousand Knives",
@@ -98641,7 +100197,8 @@ window.catalogData = {
       "enText": "Send 1 face-up or face-down \"Winged Kuriboh\" you control and 2 cards from your hand to the GY; Special Summon 1 \"Winged Kuriboh LV10\" from your hand or Deck.",
       "jaText": "自分フィールド上に存在する「ハネクリボー」１体と手札２枚を墓地に送る。「ハネクリボー LV１０」１体を手札またはデッキから特殊召喚する。",
       "packs": {
-        "p53": "Common"
+        "p53": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Transcendent Wings",
@@ -98674,7 +100231,8 @@ window.catalogData = {
       "jaText": "自分フィールド上に表側表示で存在する「クリボー」１体をリリースして発動できる。自分フィールド上に「クリボートークン」（悪魔族・闇・星１・攻３００／守２００）を可能な限り守備表示で特殊召喚する。このトークンはアドバンス召喚のためにはリリースできない。",
       "packs": {
         "p53": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p02": "Common"
       },
       "guideNames": [],
       "name": "Multiply",
@@ -98690,7 +100248,8 @@ window.catalogData = {
       "enText": "Select 1 face-up monster on the field to activate this card. Special Summon 1 \"Neo-Spacian\" monster from your hand to the same side of the field as the selected monster. The selected monster gains ATK equal to the ATK of the monster that was Special Summoned by this effect. When this card is removed from the field, return the monster that was Special Summoned by this card's effect to the hand.",
       "jaText": "フィールド上に表側表示で存在するモンスター１体を選択して発動する。自分の手札の「N」と名のついたモンスター１体を、選択したモンスターのコントローラーのフィールド上へ特殊召喚する。選択したモンスターの攻撃力は、この効果で特殊召喚した「N」と名のついたモンスターの攻撃力分アップする。このカードがフィールド上から離れた時、このカードの効果で特殊召喚した「N」と名のついたモンスター１体を手札に戻す。",
       "packs": {
-        "p53": "Common"
+        "p53": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Common Soul",
@@ -98740,7 +100299,8 @@ window.catalogData = {
       "enText": "Elemental HERO Neos and all Fusion Monsters that mention \"Elemental HERO Neos\" as Fusion Material gain 500 ATK. Fusion Monsters that mention \"Elemental HERO Neos\" as Fusion Material do not have to activate their effects during the End Phase that shuffle them into the Extra Deck.",
       "jaText": "このカードがフィールド上に存在する限り、「E・HERO ネオス」及び「E・HERO ネオス」を融合素材とする融合モンスターの攻撃力は５００ポイントアップする。また、「E・HERO ネオス」を融合素材とする融合モンスターは、エンドフェイズ時にエクストラデッキに戻る効果を発動しなくてもよい。",
       "packs": {
-        "p53": "Super Rare"
+        "p53": "Super Rare",
+        "ss-p26": "Rare"
       },
       "guideNames": [],
       "name": "Neo Space",
@@ -98773,7 +100333,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドに「ブラック・マジシャン」が存在する場合に発動できる。相手フィールドの魔法・罠カードを全て破壊する。",
       "packs": {
         "p53": "Rare",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Dark Magic Attack",
@@ -98790,7 +100351,8 @@ window.catalogData = {
       "jaText": "「ブラック・マジシャン」「ブラック・マジシャン・ガール」にのみ装備可能。装備モンスターの攻撃力は７００ポイントアップする。このカードがフィールド上から墓地へ送られた時、自分は１０００ライフポイント回復する。",
       "packs": {
         "p53": "Common",
-        "pn10": "Common"
+        "pn10": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [
         "Dark Magician's Tome of Black Magic"
@@ -98841,7 +100403,8 @@ window.catalogData = {
       "jaText": "①：自分のデッキ・墓地から「バスター・ブレイダー」１体を選んで手札に加える。",
       "packs": {
         "p53": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Emblem of Dragon Destroyer",
@@ -99750,7 +101313,8 @@ window.catalogData = {
       },
       "packs": {
         "p55": "Ultra Rare",
-        "pn19": "Ultra Rare"
+        "pn19": "Ultra Rare",
+        "ss-p17": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Dark Magician of Chaos",
@@ -99838,7 +101402,8 @@ window.catalogData = {
       },
       "packs": {
         "p55": "Ultra Rare",
-        "pn05": "Rare"
+        "pn05": "Rare",
+        "ss-p06": "Super Rare"
       },
       "guideNames": [],
       "name": "Magician of Faith",
@@ -99926,7 +101491,8 @@ window.catalogData = {
       },
       "packs": {
         "p55": "Ultra Rare",
-        "pn06": "Rare"
+        "pn06": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Cyber-Stein",
@@ -99948,7 +101514,8 @@ window.catalogData = {
       },
       "packs": {
         "p55": "Ultra Rare",
-        "pn19": "Super Rare"
+        "pn19": "Super Rare",
+        "ss-p25": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Tribe-Infecting Virus",
@@ -99991,7 +101558,8 @@ window.catalogData = {
         "def": 3000
       },
       "packs": {
-        "p55": "Ultra Rare"
+        "p55": "Ultra Rare",
+        "ss-p14": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Victory Dragon",
@@ -100104,7 +101672,8 @@ window.catalogData = {
       },
       "packs": {
         "p55": "Ultra Rare",
-        "pn12": "Ultra Rare"
+        "pn12": "Ultra Rare",
+        "ss-p23": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Yata-Garasu",
@@ -100193,7 +101762,8 @@ window.catalogData = {
       },
       "packs": {
         "p55": "Ultra Rare",
-        "pn08": "Ultra Rare"
+        "pn08": "Ultra Rare",
+        "ss-p22": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Thousand-Eyes Restrict",
@@ -100307,7 +101877,8 @@ window.catalogData = {
       "jaText": "１０００ライフポイントを払って発動する。相手の手札を確認し、その中からカードを１枚捨てる。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn10": "Ultra Rare"
+        "pn10": "Ultra Rare",
+        "ss-p11": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Confiscation",
@@ -100324,7 +101895,8 @@ window.catalogData = {
       "jaText": "①：フィールドの魔法・罠カードを全て破壊する。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn10": "Super Rare"
+        "pn10": "Super Rare",
+        "ss-p04": "Super Rare"
       },
       "guideNames": [],
       "name": "Heavy Storm",
@@ -100357,7 +101929,8 @@ window.catalogData = {
       "jaText": "「カオス・ソルジャー －開闢の使者－」または「混沌帝龍 －終焉の使者－」がフィールド上に存在する場合に発動する事ができる。ゲームから除外された自分のカード２枚を自分の手札に加える。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Primal Seed",
@@ -100391,7 +101964,8 @@ window.catalogData = {
       "jaText": "相手フィールドのモンスターに装備できる。\n①：装備モンスターのコントロールを得る。\n②：相手スタンバイフェイズに発動する。相手は１０００LP回復する。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn12": "Super Rare"
+        "pn12": "Super Rare",
+        "ss-p20": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Snatch Steal",
@@ -100457,7 +102031,8 @@ window.catalogData = {
       "jaText": "２０００ライフポイントを払う。お互いに除外されたモンスターをそれぞれのフィールド上に可能な限り特殊召喚する。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "Dimension Fusion",
@@ -100474,7 +102049,8 @@ window.catalogData = {
       "jaText": "①：自分の墓地からモンスターが特殊召喚された時に発動できる。自分は１枚ドローする。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Card of Safe Return",
@@ -100491,7 +102067,8 @@ window.catalogData = {
       "jaText": "①：８００LPを払い、相手フィールドの通常召喚可能な表側表示モンスター１体を対象として発動できる。その表側表示モンスターのコントロールをエンドフェイズまで得る。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn20": "Super Rare"
+        "pn20": "Super Rare",
+        "ss-p05": "Super Rare"
       },
       "guideNames": [],
       "name": "Brain Control",
@@ -100508,7 +102085,8 @@ window.catalogData = {
       "jaText": "メインフェイズ１の開始時に発動する事ができる。次の自分のドローフェイズ時まで、お互いに魔法・罠カードの効果の使用及び発動・セットはできない。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Cold Wave",
@@ -100542,7 +102120,8 @@ window.catalogData = {
       "jaText": "「強欲な壺」発動時に発動する事ができる。「強欲な壺」の効果を無効にし、自分はデッキからカードを１枚ドローする。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p26": "Common"
       },
       "guideNames": [],
       "name": "Jar Robber",
@@ -100559,7 +102138,8 @@ window.catalogData = {
       "jaText": "①：自分は３枚ドローする。その後、自分の手札を２枚選んで捨てる。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn03": "Super Rare"
+        "pn03": "Super Rare",
+        "ss-p01": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Graceful Charity",
@@ -100592,7 +102172,8 @@ window.catalogData = {
       "jaText": "①：８００LPを払い、自分の墓地のモンスター１体を対象としてこのカードを発動できる。そのモンスターを攻撃表示で特殊召喚し、このカードを装備する。このカードが破壊される時にそのモンスターは破壊される。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn10": "Super Rare"
+        "pn10": "Super Rare",
+        "ss-p08": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Premature Burial",
@@ -100609,7 +102190,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの「ブラック・マジシャン」１体をリリースして発動できる。自分の手札・デッキ・墓地から「混沌の黒魔術師」１体を選んで特殊召喚する。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p13": "Common"
       },
       "guideNames": [],
       "name": "Dedication through Light and Darkness",
@@ -100626,7 +102208,8 @@ window.catalogData = {
       "jaText": "自分フィールド上のモンスター１体を生け贄に捧げる度に、相手ライフに４００ポイントダメージを与える。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p11": "Common"
       },
       "guideNames": [],
       "name": "Mass Driver",
@@ -100643,7 +102226,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドのモンスター１体をリリースして発動できる。レベルがそのモンスターと同じ融合モンスター１体をEXデッキから特殊召喚する。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p22": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Metamorphosis",
@@ -100660,7 +102244,8 @@ window.catalogData = {
       "jaText": "このターンに自分フィールド上のモンスターが自分の墓地へ送られた時、デッキから攻撃力１５００以下のモンスター１体を特殊召喚する事ができる。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn06": "Rare"
+        "pn06": "Rare",
+        "ss-p04": "Super Rare"
       },
       "guideNames": [],
       "name": "Last Will",
@@ -100727,7 +102312,8 @@ window.catalogData = {
       "enText": "Tribute 1 DARK monster with 1000 or less ATK; your opponent takes no damage until the end of the next turn after this card resolves, also, you look at your opponent's hand and all monsters they control, and if you do, destroy the monsters among them with 1500 or more ATK, then your opponent can destroy up to 3 monsters with 1500 or more ATK in their Deck.",
       "jaText": "①：自分フィールドの攻撃力１０００以下の闇属性モンスター１体をリリースして発動できる。相手フィールドのモンスター及び相手の手札を全て確認し、その内の攻撃力１５００以上のモンスターを全て破壊する。その後、相手はデッキから攻撃力１５００以上のモンスターを３体まで選んで破壊できる。このカードの発動後、次のターンの終了時まで相手が受ける全てのダメージは０になる。",
       "packs": {
-        "p55": "Ultra Rare"
+        "p55": "Ultra Rare",
+        "ss-p04": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Crush Card Virus",
@@ -100743,7 +102329,8 @@ window.catalogData = {
       "enText": "Declare 2 numbers from 1 to 6, then your opponent rolls a six-sided die, and if the result is one of the numbers you declared, you draw that many cards. Otherwise, send a number of cards from the top of your Deck to the Graveyard equal to the result.",
       "jaText": "自分は１から６までの数字の内２つを宣言する。相手がサイコロを１回振り、宣言した数字の内どちらか１つが出た場合、その枚数自分はカードをドローする。ハズレの場合、出た目の枚数デッキの上からカードを墓地へ送る。",
       "packs": {
-        "p55": "Ultra Rare"
+        "p55": "Ultra Rare",
+        "ss-p26": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Sixth Sense",
@@ -100777,7 +102364,8 @@ window.catalogData = {
       "jaText": "このカード名のカードは１ターンに１枚しか発動できない。\n①：相手ターンに、相手LPの数値以下の攻撃力を持つ相手フィールドの表側表示モンスター１体を対象として発動できる。その表側表示モンスターを破壊し、自分はそのモンスターの元々の攻撃力分のダメージを受ける。その後、自分が受けたダメージと同じ数値分のダメージを相手に与える。",
       "packs": {
         "p55": "Ultra Rare",
-        "pn20": "Ultra Rare"
+        "pn20": "Ultra Rare",
+        "ss-p08": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Ring of Destruction",
@@ -100922,7 +102510,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn04": "Common"
+        "pn04": "Common",
+        "ss-p05": "Common"
       },
       "guideNames": [],
       "name": "Beautiful Headhuntress",
@@ -100965,7 +102554,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p10": "Ultra Rare"
       },
       "guideNames": [],
       "name": "Gemini Elf",
@@ -101049,7 +102639,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn07": "Common"
+        "pn07": "Common",
+        "ss-p08": "Rare"
       },
       "guideNames": [],
       "name": "Dunames Dark Witch",
@@ -101154,7 +102745,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn08": "Common"
+        "pn08": "Common",
+        "ss-p13": "Rare"
       },
       "guideNames": [],
       "name": "Maiden of the Aqua",
@@ -101197,7 +102789,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Rare",
-        "pn15": "Super Rare"
+        "pn15": "Super Rare",
+        "ss-p17": "Super Rare"
       },
       "guideNames": [],
       "name": "Injection Fairy Lily",
@@ -101324,7 +102917,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p07": "Common"
       },
       "guideNames": [],
       "name": "Goddess of Whim",
@@ -101580,7 +103174,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn03": "Common"
+        "pn03": "Common",
+        "ss-p10": "Common"
       },
       "guideNames": [],
       "name": "Dark Elf",
@@ -101644,7 +103239,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "The Unhappy Girl",
@@ -101666,7 +103262,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p12": "Rare"
       },
       "guideNames": [],
       "name": "The Unhappy Maiden",
@@ -102003,7 +103600,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Rare",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p15": "Common"
       },
       "guideNames": [],
       "name": "Thunder Nyan Nyan",
@@ -102153,7 +103751,8 @@ window.catalogData = {
       },
       "packs": {
         "p56": "Common",
-        "pn20": "Rare"
+        "pn20": "Rare",
+        "ss-p22": "Rare"
       },
       "guideNames": [],
       "name": "Elemental Mistress Doriado",
@@ -102223,7 +103822,8 @@ window.catalogData = {
       "jaText": "「精霊術師 ドリアード」の降臨に必要。フィールドか手札から、レベルが３以上になるようカードを生け贄に捧げなければならない。",
       "packs": {
         "p56": "Common",
-        "pn20": "Common"
+        "pn20": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Doriado's Blessing",
@@ -102271,7 +103871,8 @@ window.catalogData = {
       "enText": "Tribute 1 FIRE monster; inflict damage to your opponent equal to that monster's original ATK.",
       "jaText": "①：自分フィールドの炎属性モンスター１体をリリースして発動できる。リリースしたモンスターの元々の攻撃力分のダメージを相手に与える。",
       "packs": {
-        "p56": "Common"
+        "p56": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Spiritual Fire Art - Kurenai",
@@ -102303,7 +103904,8 @@ window.catalogData = {
       "enText": "Tribute 1 WATER monster; look at your opponent's hand, then send 1 card from their hand to the GY.",
       "jaText": "①：自分フィールドの水属性モンスター１体をリリースして発動できる。相手の手札を確認し、その内の１枚を選んで墓地へ送る。",
       "packs": {
-        "p56": "Common"
+        "p56": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Spiritual Water Art - Aoi",
@@ -102319,7 +103921,8 @@ window.catalogData = {
       "enText": "Tribute 1 EARTH monster and target 1 other Level 4 or lower EARTH monster in your GY; Special Summon that EARTH monster.",
       "jaText": "①：自分フィールドの地属性モンスター１体をリリースし、そのモンスターを除く、自分の墓地のレベル４以下の地属性モンスター１体を対象として発動できる。その地属性モンスターを特殊召喚する。",
       "packs": {
-        "p56": "Common"
+        "p56": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Spiritual Earth Art - Kurogane",
@@ -102336,7 +103939,8 @@ window.catalogData = {
       "jaText": "相手の２回目のエンドフェイズまで、相手はドローしたカードを公開してから手札に加える。",
       "packs": {
         "p56": "Common",
-        "pn18": "Common"
+        "pn18": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Pikeru's Second Sight",
@@ -102353,7 +103957,8 @@ window.catalogData = {
       "jaText": "このターンのエンドフェイズまで、このカードのコントローラーへのカードの効果によるダメージは０になる。",
       "packs": {
         "p56": "Common",
-        "pn20": "Rare"
+        "pn20": "Rare",
+        "ss-p18": "Rare"
       },
       "guideNames": [],
       "name": "Pikeru's Circle of Enchantment",
@@ -102369,7 +103974,8 @@ window.catalogData = {
       "enText": "Tribute 1 WIND monster, then target 1 card your opponent controls; place that opponent's card on the bottom of the Deck.",
       "jaText": "①：自分フィールドの風属性モンスター１体をリリースし、相手フィールドのカード１枚を対象として発動できる。その相手のカードをデッキの一番下に戻す。",
       "packs": {
-        "p56": "Common"
+        "p56": "Common",
+        "ss-p20": "Rare"
       },
       "guideNames": [],
       "name": "Spiritual Wind Art - Miyabi",
@@ -102385,7 +103991,8 @@ window.catalogData = {
       "enText": "Select 1 face-up monster your opponent controls. Special Summon 1 monster from your hand that has the same Level as the selected monster.",
       "jaText": "相手フィールド上に表側表示で存在するモンスター１体を選択する。選択したモンスターと同じレベルのモンスター１体を自分の手札から特殊召喚する。",
       "packs": {
-        "p56": "Common"
+        "p56": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "A Rival Appears!",
@@ -102407,7 +104014,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Aitsu",
@@ -102429,7 +104037,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn06": "Common"
+        "pn06": "Common",
+        "ss-p09": "Common"
       },
       "guideNames": [],
       "name": "The Statue of Easter Island",
@@ -102513,7 +104122,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Gradius",
@@ -102535,7 +104145,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Rare",
-        "pn16": "Common"
+        "pn16": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Sasuke Samurai #4",
@@ -102557,7 +104168,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Rare",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p19": "Rare"
       },
       "guideNames": [],
       "name": "Sasuke Samurai",
@@ -102579,7 +104191,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Sasuke Samurai #3",
@@ -102622,7 +104235,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p20": "Common"
       },
       "guideNames": [],
       "name": "Gradius' Option",
@@ -102818,7 +104432,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Getsu Fuhma",
@@ -102840,7 +104455,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn11": "Common"
+        "pn11": "Common",
+        "ss-p19": "Common"
       },
       "guideNames": [],
       "name": "Koitsu",
@@ -102883,7 +104499,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn14": "Common"
+        "pn14": "Common",
+        "ss-p16": "Common"
       },
       "guideNames": [],
       "name": "Sasuke Samurai #2",
@@ -102967,7 +104584,8 @@ window.catalogData = {
         "def": 200
       },
       "packs": {
-        "p57": "Common"
+        "p57": "Common",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Doitsu",
@@ -103312,7 +104930,8 @@ window.catalogData = {
       },
       "packs": {
         "p57": "Common",
-        "pn13": "Common"
+        "pn13": "Common",
+        "ss-p24": "Common"
       },
       "guideNames": [],
       "name": "Moai Interceptor Cannons",
@@ -103354,7 +104973,8 @@ window.catalogData = {
         "def": 2000
       },
       "packs": {
-        "p57": "Common"
+        "p57": "Common",
+        "ss-p21": "Rare"
       },
       "guideNames": [],
       "name": "Ryu Kokki",
@@ -103408,7 +105028,8 @@ window.catalogData = {
       "jaText": "「超時空戦闘機ビック・バイパー」のみ装備可能。攻撃力は３００ポイントアップする。さらにこのカードが守備表示モンスターを攻撃した時にその守備力を攻撃力が越えていれば、その数値だけ相手に戦闘ダメージを与える。",
       "packs": {
         "p57": "Common",
-        "pn09": "Common"
+        "pn09": "Common",
+        "ss-p08": "Common"
       },
       "guideNames": [],
       "name": "Cyclon Laser",
@@ -103495,7 +105116,8 @@ window.catalogData = {
       "jaText": "このカードの装備モンスターは、表示形式の変更と攻撃宣言ができなくなり、攻撃力が３００ポイントダウンする。装備モンスターが破壊された場合、フィールド上のモンスターを１体選択し、そのモンスターにこのカードを装備する。",
       "packs": {
         "p57": "Common",
-        "pn17": "Common"
+        "pn17": "Common",
+        "ss-p18": "Common"
       },
       "guideNames": [],
       "name": "Flint",
@@ -103559,7 +105181,8 @@ window.catalogData = {
       "enText": "Activate only when a monster you control is destroyed by battle and sent to the Graveyard. Gain Life Points equal to the original ATK of the destroyed monster.",
       "jaText": "自分フィールド上のモンスターが戦闘によって破壊され墓地へ送られた時に発動する事ができる。自分は破壊されたモンスターの元々の攻撃力分のライフポイントを回復する。",
       "packs": {
-        "p57": "Common"
+        "p57": "Common",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Option Hunter",
@@ -103575,7 +105198,8 @@ window.catalogData = {
       "enText": "Activate this card by discarding 1 card, then target 1 Dinosaur-Type monster in your Graveyard; Special Summon that target. Negate the effects of that monster on the field. When this card leaves the field, destroy that monster. When that monster is destroyed, destroy this card.",
       "jaText": "①：手札を１枚捨て、自分の墓地の恐竜族モンスター１体を対象としてこのカードを発動できる。その恐竜族モンスターを特殊召喚する。②：このカードの①の効果で特殊召喚されたモンスターは、このカードが魔法＆罠ゾーンに存在する限り効果が無効化され、このカードがフィールドから離れた時に破壊される。そのモンスターが破壊された時にこのカードは破壊される。",
       "packs": {
-        "p57": "Rare"
+        "p57": "Rare",
+        "ss-p22": "Common"
       },
       "guideNames": [],
       "name": "Fossil Excavation",
@@ -103591,7 +105215,8 @@ window.catalogData = {
       "enText": "Negate the Normal Summon or Flip Summon of a monster and return it to its owner's hand.",
       "jaText": "モンスターの召喚・反転召喚を無効にし、そのモンスターを持ち主の手札に戻す。",
       "packs": {
-        "p57": "Rare"
+        "p57": "Rare",
+        "ss-p23": "Common"
       },
       "guideNames": [],
       "name": "Forced Back",
@@ -103624,7 +105249,8 @@ window.catalogData = {
       "jaText": "①：自分フィールドの表側表示の「忍者」モンスター１体をリリースしてこのカードを発動できる。リリースしたモンスターのレベル＋３以下のレベルを持つ獣族・鳥獣族・昆虫族モンスター１体を、手札・デッキから特殊召喚する。このカードがフィールドから離れた時にそのモンスターは破壊される。",
       "packs": {
         "p57": "Common",
-        "pn19": "Common"
+        "pn19": "Common",
+        "ss-p14": "Common"
       },
       "guideNames": [],
       "name": "Ninjitsu Art of Transformation",
@@ -103641,7 +105267,8 @@ window.catalogData = {
       "jaText": "フィールド上のモンスター１体を対象にした魔法カードの発動を無効にし、そのカードを破壊する。",
       "packs": {
         "p57": "Common",
-        "pn12": "Common"
+        "pn12": "Common",
+        "ss-p07": "Rare"
       },
       "guideNames": [],
       "name": "Riryoku Field",
@@ -107067,7 +108694,9 @@ window.catalogData = {
       },
       "name": "Trishula, Dragon of the Ice Barrier",
       "japanese": "氷結界の龍 トリシューラ",
-      "packs": {},
+      "packs": {
+        "p60": null
+      },
       "guideNames": [],
       "reading": "ひょうけっかいのりゅう　トリシューラ",
       "artwork": "52687916"
@@ -107085,7 +108714,9 @@ window.catalogData = {
       },
       "name": "Brionac, Dragon of the Ice Barrier",
       "japanese": "氷結界の龍 ブリューナク",
-      "packs": {},
+      "packs": {
+        "p60": null
+      },
       "guideNames": [],
       "reading": "ひょうけっかいのりゅう　ブリューナク",
       "artwork": "50321796"
@@ -107093,8 +108724,8 @@ window.catalogData = {
   ],
   "acquisitions": {
     "story-awards": {
-      "name": "Story Awards",
-      "japanese": "クリア特典",
+      "name": "Specials",
+      "japanese": "特別入手",
       "game": "tf6",
       "source": "https://w.atwiki.jp/1548908-tf6/pages/19.html",
       "sections": [
@@ -107707,6 +109338,389 @@ window.catalogData = {
               "japanese": "TF1&TF2&TF3&TF4&TF5を全て連動",
               "name": "Link with all five earlier Tag Force games (UMD)",
               "cardId": "card-14374-game"
+            }
+          ]
+        }
+      ]
+    },
+    "nt-specials": {
+      "name": "Specials",
+      "japanese": "特別入手",
+      "game": "nt",
+      "sections": [
+        {
+          "name": "Duelist Trades",
+          "japanese": "カードトレード",
+          "entries": [
+            {
+              "name": "Trade with Yami Yugi.",
+              "japanese": "闇遊戯とトレード。",
+              "cardId": "monster-reborn"
+            },
+            {
+              "name": "Trade with Joey Wheeler.",
+              "japanese": "城之内克也とトレード。",
+              "cardId": "card-4911"
+            },
+            {
+              "name": "Trade with Seto Kaiba.",
+              "japanese": "海馬瀬人とトレード。",
+              "cardId": "card-4343"
+            },
+            {
+              "name": "Trade with Bakura or Strings.",
+              "japanese": "獏良了またはマリクの人形とトレード。",
+              "cardId": "card-4860"
+            },
+            {
+              "name": "Trade with Mai Valentine.",
+              "japanese": "孔雀舞とトレード。",
+              "cardId": "card-4678"
+            },
+            {
+              "name": "Trade with Solomon Muto.",
+              "japanese": "武藤双六とトレード。",
+              "cardId": "blue-eyes",
+              "alternateArt": true
+            },
+            {
+              "name": "Trade with Espa Roba.",
+              "japanese": "エスパー絽場とトレード。",
+              "cardId": "card-5945"
+            },
+            {
+              "name": "Trade with Marik Ishtar.",
+              "japanese": "マリク・イシュタールとトレード。",
+              "cardId": "card-5285"
+            }
+          ]
+        },
+        {
+          "name": "GBA Link",
+          "japanese": "GBA連動",
+          "entries": [
+            {
+              "name": "Link with Yu-Gi-Oh! GX Duel Academy (GBA).",
+              "japanese": "GBA版『遊戯王デュエルモンスターズGX めざせデュエルキング！』と連動。",
+              "cardId": "card-6314"
+            }
+          ]
+        },
+        {
+          "name": "Event Distributions",
+          "japanese": "イベント配信",
+          "entries": [
+            {
+              "name": "2005 Jump Game World distribution (ended).",
+              "japanese": "2005年のJUMP GAME WORLDなどで配信（終了）。",
+              "cardId": "card-6092"
+            },
+            {
+              "name": "Jump Festa 2006 distribution (ended).",
+              "japanese": "ジャンプフェスタ2006にて配信（終了）。",
+              "cardId": "card-6341"
+            },
+            {
+              "name": "Event distribution (ended).",
+              "japanese": "イベントなどで配信（終了）。",
+              "cardId": "card-4960"
+            }
+          ]
+        }
+      ]
+    },
+    "ss-specials": {
+      "game": "ss",
+      "name": "Specials",
+      "japanese": "特別入手",
+      "source": "https://w.atwiki.jp/1548908/pages/729.html",
+      "sections": [
+        {
+          "name": "Nightmare Troubadour Transfers",
+          "japanese": "ナイトメアトラバドール連動",
+          "entries": [
+            {
+              "name": "Transfer from Nightmare Troubadour.",
+              "japanese": "ナイトメアトラバドールから転送。",
+              "cardId": "card-4998"
+            },
+            {
+              "name": "Transfer from Nightmare Troubadour.",
+              "japanese": "ナイトメアトラバドールから転送。",
+              "cardId": "card-5000"
+            },
+            {
+              "name": "Transfer from Nightmare Troubadour.",
+              "japanese": "ナイトメアトラバドールから転送。",
+              "cardId": "card-4999"
+            }
+          ]
+        },
+        {
+          "name": "Dark Magician Girl Gifts",
+          "japanese": "ブラック・マジシャン・ガールからの贈り物",
+          "entries": [
+            {
+              "name": "Talk to Dark Magician Girl when she appears on the north side of the island.",
+              "japanese": "島の北部に現れるブラック・マジシャン・ガールに話しかける。",
+              "cardId": "card-5835"
+            },
+            {
+              "name": "Talk to Dark Magician Girl when she appears on the north side of the island.",
+              "japanese": "島の北部に現れるブラック・マジシャン・ガールに話しかける。",
+              "cardId": "card-5833"
+            }
+          ]
+        },
+        {
+          "name": "Shop Spending Rewards",
+          "japanese": "購買部の購入特典",
+          "entries": [
+            {
+              "name": "Spend 5,000 DP on booster packs while Sadie is at the counter.",
+              "japanese": "セイコが店番のときに購買部で5,000DP分のパックを購入。",
+              "cardId": "card-5231"
+            },
+            {
+              "name": "Spend 5,000 DP on booster packs while Dorothy is at the counter.",
+              "japanese": "トメが店番のときに購買部で5,000DP分のパックを購入。",
+              "cardId": "card-4984"
+            }
+          ]
+        },
+        {
+          "name": "Duelist Friendship Gifts",
+          "japanese": "デュエリストからの贈り物",
+          "entries": [
+            {
+              "name": "Win a duel against Aster Phoenix after becoming friends.",
+              "japanese": "エド・フェニックスと仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5860"
+            },
+            {
+              "name": "Win a duel against Chazz Princeton after becoming friends.",
+              "japanese": "万丈目準と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4481"
+            },
+            {
+              "name": "Win a duel against Alexis Rhodes after becoming friends.",
+              "japanese": "天上院明日香と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4580"
+            },
+            {
+              "name": "Win a duel against Vellian Crowler after becoming friends.",
+              "japanese": "クロノス・デ・メディチと仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4913"
+            },
+            {
+              "name": "Win a duel against Beauregard after becoming friends.",
+              "japanese": "大原進と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5285"
+            },
+            {
+              "name": "Win a duel against Bastion Misawa after becoming friends.",
+              "japanese": "三沢大地と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5780"
+            },
+            {
+              "name": "Win a duel against Brier after becoming friends.",
+              "japanese": "小原洋司と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5371"
+            },
+            {
+              "name": "Win a duel against Torrey after becoming friends.",
+              "japanese": "高寺と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5657"
+            },
+            {
+              "name": "Win a duel against Kagemaru after becoming friends.",
+              "japanese": "影丸と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-6563"
+            },
+            {
+              "name": "Win a duel against Kagemaru after becoming friends.",
+              "japanese": "影丸と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-6564"
+            },
+            {
+              "name": "Win a duel against Kagemaru after becoming friends.",
+              "japanese": "影丸と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-6565"
+            },
+            {
+              "name": "Win a duel against the Admiral after becoming friends.",
+              "japanese": "アナシスと仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5433"
+            },
+            {
+              "name": "Win a duel against Professor Sartyr after becoming friends. Also obtainable by reading every document in the Reference Room.",
+              "japanese": "樺山先生と仲良くなった後、デュエルに勝利する。資料室の資料をすべて読んでも入手可能。",
+              "cardId": "card-4911"
+            },
+            {
+              "name": "Win a duel against Para after becoming friends.",
+              "japanese": "迷宮兄弟・兄と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4901"
+            },
+            {
+              "name": "Win a duel against Dox after becoming friends.",
+              "japanese": "迷宮兄弟・弟と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4907"
+            },
+            {
+              "name": "Win a duel against Jaden Yuki after becoming friends.",
+              "japanese": "遊城十代と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4844"
+            },
+            {
+              "name": "Win a duel against Dimitri after becoming friends.",
+              "japanese": "神楽坂と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4860"
+            },
+            {
+              "name": "Win a duel against Tyranno Hassleberry after becoming friends.",
+              "japanese": "ティラノ剣山と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4343"
+            },
+            {
+              "name": "Win a duel against Atticus Rhodes after becoming friends.",
+              "japanese": "天上院吹雪と仲良くなった後、デュエルに勝利する。",
+              "cardId": "monster-reborn"
+            },
+            {
+              "name": "Win a duel against Fonda Fontaine after becoming friends.",
+              "japanese": "鮎川恵美と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5724"
+            },
+            {
+              "name": "Win a duel against Blair Flannigan after becoming friends.",
+              "japanese": "早乙女レイと仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4678"
+            },
+            {
+              "name": "Win a duel against Syrus Truesdale after becoming friends.",
+              "japanese": "丸藤翔と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4342"
+            },
+            {
+              "name": "Win a duel against Chumley Huffington after becoming friends.",
+              "japanese": "前田隼人と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-4960"
+            },
+            {
+              "name": "Win a duel against Kagemaru after becoming friends.",
+              "japanese": "影丸と仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5360"
+            },
+            {
+              "name": "Win a duel against Tania after becoming friends.",
+              "japanese": "タニヤと仲良くなった後、デュエルに勝利する。",
+              "cardId": "card-5406"
+            }
+          ]
+        },
+        {
+          "name": "Duel Spirit Rewards",
+          "japanese": "精霊を仲間にしたときの特典",
+          "entries": [
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6589"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6413"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-4051"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-4530"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6411"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6799"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-4547"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6604"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6703"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6428"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-4546"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6880"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-5705"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-5975"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-6429"
+            },
+            {
+              "name": "Recruit this Duel Spirit. It can earn up to three copies as it gains experience.",
+              "japanese": "精霊を仲間にする。経験値を稼ぐと最大3枚まで入手可能。",
+              "cardId": "card-4046"
+            }
+          ]
+        }
+      ]
+    },
+    "ss-dlc": {
+      "game": "ss",
+      "name": "DLC",
+      "japanese": "配信",
+      "source": "https://w.atwiki.jp/1548908/pages/729.html",
+      "sections": [
+        {
+          "name": "Downloads",
+          "japanese": "データ配信",
+          "entries": [
+            {
+              "name": "Download-exclusive card.",
+              "japanese": "配信限定カード。",
+              "cardId": "card-7039"
             }
           ]
         }

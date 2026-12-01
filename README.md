@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! Offline Card Catalog
 
-An unofficial English–Japanese card and pack catalog for **Yu-Gi-Oh! 5D's Tag Force 6** and **Yu-Gi-Oh! Nightmare Troubadour**. It covers **5,311 card entries** and **80 shop packs**, plus Tag Force 6 story rewards and DLC.
+An unofficial English–Japanese card and pack catalog for **Yu-Gi-Oh! Nightmare Troubadour**, **Yu-Gi-Oh! GX Spirit Summoner**, and **Yu-Gi-Oh! 5D's Tag Force 6**. It covers **5,311 card entries** and **106 shop packs**, plus Specials and DLC.
 
 ## Download and open
 
@@ -13,7 +13,7 @@ Search, pack lists, and card artwork work offline without installation or an API
 
 - Search card names and effects in English or Japanese. Use the **Monsters**, **Spells**, and **Traps** tabs and **More filters** to narrow the results.
 - Check card stats and pack appearances, or browse packs by game to see contents, rarities, and unlock requirements.
-- Find Tag Force 6 story rewards, downloadable cards, and rewards for linking earlier Tag Force games by UMD.
+- Browse **Specials** for Nightmare Troubadour trades and event rewards, Spirit Summoner rewards, and Tag Force 6 story awards. **DLC** lists downloads and earlier Tag Force links.
 
 ## Known limitation: card errata
 
@@ -24,8 +24,10 @@ Documented Tag Force-specific effects are labeled **TF original** where availabl
 ## Data sources
 
 - Pack lists and unlock requirements: Japanese Atwiki guides for [Tag Force 6](https://w.atwiki.jp/1548908-tf6/) and [Nightmare Troubadour](https://w.atwiki.jp/1548908-nt/).
+- Nightmare Troubadour Specials: Atwiki’s [cards outside packs](https://w.atwiki.jp/1548908-nt/pages/16.html) and [card trades](https://w.atwiki.jp/1548908-nt/pages/47.html).
+- Spirit Summoner: [Yugipedia pack lists and rarities](https://yugipedia.com/wiki/Yu-Gi-Oh!_GX_Spirit_Caller_Card_Pack_List), [acquisition details and localized duelist names](https://yugipedia.com/wiki/Yu-Gi-Oh!_GX_Spirit_Caller), and Atwiki’s [pack numbering](https://w.atwiki.jp/1548908/pages/15.html) and [special acquisitions](https://w.atwiki.jp/1548908/pages/729.html).
 - Card data and artwork: [YGOPRODeck API](https://ygoprodeck.com/api-guide/), the [card-history dataset](https://github.com/db-ygorganization-com/yugioh-card-history), and [yugioh_cardlist_scraper](https://github.com/Pietracoops/yugioh_cardlist_scraper).
-- Additional game text and artwork references: [Yu-Gi-Oh! Wiki](https://yugioh.fandom.com/) and [Yugipedia](https://yugipedia.com/). Yu-Gi-Oh! Wiki text is credited to its contributors under [CC BY-SA](https://www.fandom.com/licensing). Open **Sources** on individual card pages for references.
+- Additional card text and artwork references: [Konami’s card database](https://www.db.yugioh-card.com/yugiohdb/?request_locale=en), [Atwiki card pages](https://w.atwiki.jp/1548908-card/), [Yu-Gi-Oh! Wiki](https://yugioh.fandom.com/), and [Yugipedia](https://yugipedia.com/). Yu-Gi-Oh! Wiki text is credited to its contributors under [CC BY-SA](https://www.fandom.com/licensing).
 
 ## AI disclosure
 

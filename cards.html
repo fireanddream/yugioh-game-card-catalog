@@ -465,10 +465,17 @@
       return label ? `<span class="badge">${inlineNames(label)}</span>` : "";
     }
 
-    function cardTile(card, { source, entry, appearance, copyLimit } = {}) {
+    function cardTile(card, { source, entry, appearance, showGameBadges = true } = {}) {
       const target = source ? `${card.id}/${source}` : card.id;
-      const tags = entry ? badge(acquisitions[source].game) + appearanceBadges(entry)
-        : appearance ? appearanceBadges(appearance) : gamesFor(card).map(badge).join("");
+      let tags = "";
+      if (entry) {
+        tags = badge(acquisitions[source].game) + appearanceBadges(entry);
+      } else if (appearance) {
+        tags = appearanceBadges(appearance);
+      } else if (showGameBadges) {
+        tags = gamesFor(card).map(badge).join("");
+      }
+      tags += versionBadges(card);
       const summary = `${displayType(card)}${card.artwork ? "" : " · Artwork missing"}`;
       return `<a class="tile" href="#card/${target}">
         ${artwork(card)}
@@ -476,7 +483,7 @@
           ${nameLines(card)}
           <span class="muted">${escapeMarkup(summary)}</span>
           ${entry ? `<span class="muted">${inlineNames(entry)}</span>` : ""}
-          <span class="tags">${restrictionBadge(copyLimit)}${tags}${versionBadges(card)}</span>
+          ${tags ? `<span class="tags">${tags}</span>` : ""}
         </span>
         <span class="arrow" aria-hidden="true">›</span>
       </a>`;
@@ -757,7 +764,7 @@
       $("ban-list-count").textContent = countLabel(entries.length, "card");
       $("ban-list-results").innerHTML = restrictionLabels.map((label, copyLimit) => {
         const tiles = entries.filter(([, limit]) => limit === copyLimit).map(([id]) =>
-          cardTile(cardsById.get(id), { source: route, copyLimit }));
+          cardTile(cardsById.get(id), { source: route, showGameBadges: false }));
         return `<section class="group">
           <h2>${inlineNames(label)}</h2>
           <div class="tiles">${tiles.join("")}</div>

@@ -10,10 +10,7 @@ An unofficial English–Japanese card and pack catalog for **Yu-Gi-Oh! Nightmare
 
 ### Offline
 
-1. Open [GitHub Releases](https://github.com/fireanddream/yugioh-game-card-catalog/releases) and download the offline catalog ZIP (`yu-gi-oh-offline-card-catalog-<version>.zip`) under **Assets**.
-2. Extract the ZIP and open `cards.html` in your browser. Keep the bundled `data/` folder next to it.
-
-Search, pack lists, and card artwork work offline without installation or an API key.
+Visit the [Releases page](https://github.com/fireanddream/yugioh-game-card-catalog/releases) for the offline package.
 
 ## What you can look up
 

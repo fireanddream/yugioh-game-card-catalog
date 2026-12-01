@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 const catalogFile = new URL("../data/catalog.js", import.meta.url);
 const rarityLabels = new Set(["Common", "Rare", "Super Rare", "Ultra Rare"]);
 const rewardNames = new Set(["Specials", "DLC"]);
-const reservedRoutes = new Set(["card", "cards", "pack", "packs"]);
+const reservedRoutes = new Set(["card", "cards", "pack", "packs", "ban-lists"]);
 const isRecord = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
 const hasText = (value) => typeof value === "string" && value.trim().length > 0;
 const isRouteId = (value) => typeof value === "string" && /^[a-z0-9][a-z0-9-]*$/.test(value);
@@ -13,8 +13,9 @@ function readCatalog() {
   const assignment = /^window\.catalogData\s*=\s*([\s\S]+);$/.exec(source);
   if (!assignment) throw new Error("Expected a window.catalogData assignment.");
   const catalog = JSON.parse(assignment[1]);
-  if (!isRecord(catalog) || !isRecord(catalog.packs) || !Array.isArray(catalog.cards) || !isRecord(catalog.acquisitions)) {
-    throw new Error("Expected packs and acquisitions objects and a cards array.");
+  if (!isRecord(catalog) || !isRecord(catalog.packs) || !Array.isArray(catalog.cards) ||
+      !isRecord(catalog.acquisitions) || !isRecord(catalog.banLists)) {
+    throw new Error("Expected packs, acquisitions, and banLists objects and a cards array.");
   }
   return catalog;
 }
@@ -130,17 +131,40 @@ function checkAcquisitions(acquisitions, cardIds, errors) {
   }
 }
 
+function checkBanLists(banLists, games, cardIds, errors) {
+  for (const game of games) {
+    if (!Object.hasOwn(banLists, game)) errors.push(`Missing default ban list for ${game}.`);
+  }
+  for (const [game, list] of Object.entries(banLists)) {
+    const location = `Ban list for ${game}`;
+    if (!games.has(game) || !isRecord(list)) {
+      errors.push(`${location}: unknown game or invalid list data.`);
+      continue;
+    }
+    if (!isRecord(list.limits) || Object.keys(list.limits).length === 0) {
+      errors.push(`${location}: expected card limits.`);
+      continue;
+    }
+    for (const [id, limit] of Object.entries(list.limits)) {
+      if (!cardIds.has(id)) errors.push(`${location}: unknown card ID ${id}.`);
+      if (![0, 1, 2].includes(limit)) errors.push(`${location}: invalid copy limit for ${id}.`);
+    }
+  }
+}
+
 try {
-  const { packs, cards, acquisitions } = readCatalog();
+  const { packs, cards, acquisitions, banLists } = readCatalog();
   const errors = [];
   checkPacks(packs, errors);
   const cardIds = checkCards(cards, packs, errors);
   checkAcquisitions(acquisitions, cardIds, errors);
+  const games = new Set(Object.values(packs).map((pack) => pack?.game).filter(hasText));
+  checkBanLists(banLists, games, cardIds, errors);
   if (errors.length) {
     console.error(`Catalog check found ${errors.length} issue(s):\n${errors.map((error) => `- ${error}`).join("\n")}`);
     process.exitCode = 1;
   } else {
-    console.log(`Catalog check passed: ${Object.keys(packs).length} shop packs, ${cards.length} card records, ${Object.keys(acquisitions).length} reward lists.`);
+    console.log(`Catalog check passed: ${Object.keys(packs).length} shop packs, ${cards.length} card records, ${Object.keys(acquisitions).length} reward lists, ${Object.keys(banLists).length} default ban lists.`);
   }
 } catch (error) {
   console.error(`Could not check data/catalog.js: ${error.message}`);

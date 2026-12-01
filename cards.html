@@ -84,7 +84,7 @@
     .muted { color: var(--muted); }
     .intro { margin: 0.45rem 0 1rem; }
     .query { display: flex; gap: 0.5rem; flex-wrap: wrap; }
-    input, select, button {
+    input, select, button, .choice-tabs a {
       min-height: 2.75rem;
       padding: 0.55rem 0.7rem;
       border: 1px solid #aeb8b9;
@@ -99,8 +99,9 @@
     .card-query input { flex-basis: 18rem; }
     .card-query button:disabled { border-color: var(--line); background: #eeede8; color: var(--muted); cursor: default; }
     .filter-sections { display: grid; gap: 0.55rem; margin-block-start: 0.85rem; }
-    .card-kind-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
-    .card-kind-tabs button { padding-inline: 0.25rem; font-size: 0.875rem; font-weight: 650; }
+    .choice-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
+    .choice-tabs button, .choice-tabs a { padding-inline: 0.25rem; font-size: 0.875rem; font-weight: 650; }
+    .choice-tabs a { display: grid; place-items: center; text-align: center; text-decoration: none; }
     .more-card-filters > summary {
       width: fit-content;
       min-height: 2.75rem;
@@ -133,12 +134,12 @@
       font-weight: 600;
     }
     .filter-option.is-muted { border-color: var(--line); background: #eeede8; color: var(--muted); }
-    .filter-option[aria-pressed="true"], .card-kind-tabs button[aria-pressed="true"] {
+    .filter-option[aria-pressed="true"], .choice-tabs button[aria-pressed="true"], .choice-tabs a[aria-current] {
       border-color: var(--accent);
       background: var(--accent);
       color: #fff;
     }
-    .filter-option:hover, .card-kind-tabs button:hover { border-color: var(--accent); }
+    .filter-option:hover, .choice-tabs button:hover, .choice-tabs a:hover { border-color: var(--accent); }
     .results-bar { display: flex; gap: 0.65rem; flex-wrap: wrap; align-items: center; margin: 0.8rem 0 0.55rem; }
     #card-count:empty { margin: 0; }
     .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
@@ -246,6 +247,7 @@
     <nav class="tabs" aria-label="Catalog">
       <a href="#cards">Cards</a>
       <a href="#packs">Packs</a>
+      <a href="#ban-lists">Ban Lists</a>
     </nav>
     <label class="language-order">Language order
       <select id="language-order">
@@ -268,7 +270,7 @@
         <button id="reset-card-filters" type="button" disabled>Reset</button>
       </div>
       <div id="card-filter-groups" class="filter-sections">
-        <div id="card-kind-tabs" class="card-kind-tabs" role="group" aria-label="Card type"></div>
+        <div id="card-kind-tabs" class="choice-tabs" role="group" aria-label="Card type"></div>
         <details class="more-card-filters">
           <summary>More filters <span id="more-filter-count" class="badge" hidden></span></summary>
           <div class="panel more-filter-panel">
@@ -313,6 +315,16 @@
       <div id="pack-results" class="pack-tiles"></div>
     </section>
 
+    <section id="ban-lists-view" hidden>
+      <h1 tabindex="-1">Ban Lists</h1>
+      <p class="intro muted">Choose a game to see its card restrictions.</p>
+      <nav id="ban-list-links" class="choice-tabs" aria-label="Ban lists by game"></nav>
+      <div id="ban-list-matches" hidden>
+        <output id="ban-list-count" class="results-bar muted count" aria-live="polite"></output>
+        <div id="ban-list-results"></div>
+      </div>
+    </section>
+
     <section id="detail-view" hidden></section>
   </main>
   <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top" hidden>
@@ -321,8 +333,8 @@
 
   <script src="data/catalog.js"></script>
   <script>
-    const { packs = {}, cards = [], artworkUrls = {}, acquisitions = {} } = window.catalogData ?? {};
-    // Game names are registered in release order for the pack chooser.
+    const { packs = {}, cards = [], artworkUrls = {}, acquisitions = {}, banLists = {} } = window.catalogData ?? {};
+    // Game names are registered in release order.
     const gameNames = {
       nt: { name: "Nightmare Troubadour" },
       ss: { name: "Spirit Summoner" },
@@ -333,6 +345,11 @@
     const englishList = new Intl.ListFormat("en");
     const statLabels = { level: "Level", rank: "Rank", atk: "ATK", def: "DEF" };
     const rarityOrder = ["Common", "Rare", "Super Rare", "Ultra Rare"];
+    const restrictionLabels = [
+      { name: "Forbidden", japanese: "禁止" },
+      { name: "Limited", japanese: "制限" },
+      { name: "Semi-Limited", japanese: "準制限" },
+    ];
     const cardsPerBatch = 96;
     const summoningTypes = ["Ritual", "Fusion", "Synchro", "Dark Synchro", "Xyz"];
 
@@ -361,6 +378,7 @@
     const countLabel = (count, noun, plural = `${noun}s`) => `${count.toLocaleString()} ${count === 1 ? noun : plural}`;
     const backLink = (route, label) => `<a class="back" href="#${route}">← Back to ${label}</a>`;
     const packListRoute = (game) => `packs/${encodeURIComponent(game)}`;
+    const banListRoute = (game) => `ban-lists/${game}`;
     const backToGamePacks = (game) => backLink(packListRoute(game), `${escapeMarkup(gameName(game))} Packs`);
     const packNumber = (packId) => packs[packId].number ?? packId.toUpperCase();
     const languageOrder = () => $("language-order").value === "ja" ? ["ja", "en"] : ["en", "ja"];
@@ -442,7 +460,12 @@
         .map((label) => `<span class="badge">${escapeMarkup(label)}</span>`).join("");
     }
 
-    function cardTile(card, source, entry, appearance) {
+    function restrictionBadge(copyLimit) {
+      const label = restrictionLabels[copyLimit];
+      return label ? `<span class="badge">${inlineNames(label)}</span>` : "";
+    }
+
+    function cardTile(card, { source, entry, appearance, copyLimit } = {}) {
       const target = source ? `${card.id}/${source}` : card.id;
       const tags = entry ? badge(acquisitions[source].game) + appearanceBadges(entry)
         : appearance ? appearanceBadges(appearance) : gamesFor(card).map(badge).join("");
@@ -453,7 +476,7 @@
           ${nameLines(card)}
           <span class="muted">${escapeMarkup(summary)}</span>
           ${entry ? `<span class="muted">${inlineNames(entry)}</span>` : ""}
-          <span class="tags">${tags}${versionBadges(card)}</span>
+          <span class="tags">${restrictionBadge(copyLimit)}${tags}${versionBadges(card)}</span>
         </span>
         <span class="arrow" aria-hidden="true">›</span>
       </a>`;
@@ -719,6 +742,29 @@
         '<p class="empty">No packs or categories match this search.</p>';
     }
 
+    function renderBanList(game) {
+      const list = banLists[game];
+      const route = game && banListRoute(game);
+      for (const link of $("ban-list-links").children) {
+        if (link.hash === `#${route}`) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+      }
+      $("ban-list-matches").hidden = !list;
+      if (!list) return;
+
+      // Within each restriction, the catalog stores cards in Yugipedia's order.
+      const entries = Object.entries(list.limits);
+      $("ban-list-count").textContent = countLabel(entries.length, "card");
+      $("ban-list-results").innerHTML = restrictionLabels.map((label, copyLimit) => {
+        const tiles = entries.filter(([, limit]) => limit === copyLimit).map(([id]) =>
+          cardTile(cardsById.get(id), { source: route, copyLimit }));
+        return `<section class="group">
+          <h2>${inlineNames(label)}</h2>
+          <div class="tiles">${tiles.join("")}</div>
+        </section>`;
+      }).join("");
+    }
+
     function cardTextSection(title, textByLanguage, details = {}) {
       const metadata = [
         details.type,
@@ -738,9 +784,11 @@
       </section>`;
     }
 
-    function cardDetail(card, source) {
+    function cardDetail(card, source, banGame) {
       let back = backLink("cards", "Cards");
-      if (source) {
+      if (banGame) {
+        back = backLink(banListRoute(banGame), `${escapeMarkup(gameName(banGame))} Ban List`);
+      } else if (source) {
         const from = acquisitions[source] ?? packs[source];
         const route = acquisitions[source] ? source : `pack/${source}`;
         back = backLink(route, `${inlineNames(from)} ${badge(from.game)}`);
@@ -775,14 +823,15 @@
         : card.version === "OCG/TCG version" ? "OCG/TCG card text" : "Published card text";
       const text = { en: card.enText, ja: card.jaText };
       const showCardText = text.en || text.ja || !card.publishedText;
-      const versions = versionBadges(card);
+      const copyLimit = banGame ? banLists[banGame].limits[card.id] : undefined;
+      const tags = restrictionBadge(copyLimit) + versionBadges(card);
       return `${back}
         <div class="panel hero">
           ${artwork(card)}
           <div>
             ${nameLines(card, true)}
             <p class="muted">${escapeMarkup(displayType(card))}</p>
-            ${versions ? `<div class="tags">${versions}</div>` : ""}
+            ${tags ? `<div class="tags">${tags}</div>` : ""}
             ${card.artworkIssue && !card.gameOriginal ? `<p class="muted">${escapeMarkup(card.artworkIssue)}</p>` : ""}
             ${stats ? `<dl class="stats"${statsTitle}>${stats}</dl>` : ""}
           </div>
@@ -797,7 +846,7 @@
       const sections = category.sections.map((section) => `<section class="group">
         ${section.name || section.japanese ? `<h2>${inlineNames(section)}</h2>` : ""}
         <div class="tiles">${section.entries.map((entry) =>
-          cardTile(cardsById.get(entry.cardId), categoryId, entry)).join("")}</div>
+          cardTile(cardsById.get(entry.cardId), { source: categoryId, entry })).join("")}</div>
       </section>`).join("");
       return `${backToGamePacks(category.game)}
         <header class="panel">
@@ -831,7 +880,8 @@
       const cardSection = !ruleSection || cardsInPack.length
         ? `<section class="group">
             <h2>${ruleSection ? "Cards" : countLabel(cardsInPack.length, "card")}</h2>
-            <div class="tiles">${cardsInPack.map(({ card, appearance }) => cardTile(card, packId, undefined, appearance)).join("")}</div>
+            <div class="tiles">${cardsInPack.map(({ card, appearance }) =>
+              cardTile(card, { source: packId, appearance })).join("")}</div>
           </section>`
         : "";
       return `${backToGamePacks(pack.game)}
@@ -848,7 +898,7 @@
 
     const scrollPositions = new Map();
     const packSearches = new Map();
-    const panelIds = ["cards-view", "packs-view", "game-packs-view", "detail-view"];
+    const panelIds = ["cards-view", "packs-view", "game-packs-view", "ban-lists-view", "detail-view"];
     let currentRoute;
     history.scrollRestoration = "manual";
 
@@ -859,21 +909,24 @@
     function renderRoute() {
       const route = location.hash.slice(1) || "cards";
       const navigated = route !== currentRoute;
-      const [view, id, source] = route.split("/");
+      const [view, id, source, sourceGame] = route.split("/");
       const card = view === "card" ? cardsById.get(id) : undefined;
       const fromCategory = acquisitionsByCard.get(card?.id)?.has(source);
       const fromPack = card && packAppearances(card).some(({ id }) => id === source);
       const from = fromPack || fromCategory ? source : undefined;
+      const fromBanList = card && source === "ban-lists" && Object.hasOwn(banLists, sourceGame) &&
+        Object.hasOwn(banLists[sourceGame].limits, card.id);
       const showPack = view === "pack" && Object.hasOwn(packs, id);
       const showCategory = Object.hasOwn(acquisitions, view);
       const browsePacks = view === "packs" || showPack || showCategory || Boolean(from);
+      const currentTab = view === "ban-lists" || fromBanList ? "ban-lists" : browsePacks ? "packs" : "cards";
       const detail = Boolean(card || showPack || showCategory);
       const game = view === "packs" ? catalogGames.find((id) => packListRoute(id) === route) : undefined;
-      const panel = detail ? "detail-view" : game ? "game-packs-view" : browsePacks ? "packs-view" : "cards-view";
+      const panel = detail ? "detail-view" : game ? "game-packs-view" : `${currentTab}-view`;
       if (navigated && currentRoute) scrollPositions.set(currentRoute, window.scrollY);
       for (const panelId of panelIds) $(panelId).hidden = panelId !== panel;
       if (detail) {
-        $("detail-view").innerHTML = card ? cardDetail(card, from)
+        $("detail-view").innerHTML = card ? cardDetail(card, from, fromBanList ? sourceGame : undefined)
           : showCategory ? acquisitionDetail(view) : packDetail(id);
       }
       if (game) {
@@ -883,8 +936,9 @@
         $("game-packs-heading").textContent = `${gameName(game)} Packs`;
         renderPacks(game);
       }
+      if (view === "ban-lists") renderBanList(Object.hasOwn(banLists, id) ? id : undefined);
       for (const link of document.querySelectorAll(".tabs a")) {
-        if (link.hash === (browsePacks ? "#packs" : "#cards")) link.setAttribute("aria-current", "page");
+        if (link.hash === `#${currentTab}`) link.setAttribute("aria-current", "page");
         else link.removeAttribute("aria-current");
       }
       if (navigated) {
@@ -906,6 +960,9 @@
           ${escapeMarkup(gameName(game))}
           <span class="arrow" aria-hidden="true">›</span>
         </a>`
+      ).join("");
+      $("ban-list-links").innerHTML = orderedGames.filter((game) => Object.hasOwn(banLists, game)).map((game) =>
+        `<a href="#${banListRoute(game)}">${escapeMarkup(gameName(game))}</a>`
       ).join("");
       renderFilterGroups();
       refreshCardFilters();

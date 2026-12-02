@@ -815,18 +815,14 @@
       ).join("");
       const statsTitle = card.publishedReference ? ' title="Published OCG/TCG stats"' : "";
       const categoryIds = [...(acquisitionsByCard.get(card.id) ?? [])];
-      const groups = gamesFor(card).map((game) => {
+      const packTiles = gamesFor(card).flatMap((game) => {
         const tiles = packAppearances(card)
           .filter(({ id }) => packs[id].game === game)
           .map((entry) => packTile(entry.id, entry));
         for (const id of categoryIds) {
           if (acquisitions[id].game === game) tiles.push(collectionTile(acquisitions[id], id));
         }
-        if (!tiles.length) return "";
-        return `<section class="group">
-          <h3>${gameLabel(game)}</h3>
-          <div class="pack-tiles">${tiles.join("")}</div>
-        </section>`;
+        return tiles;
       }).join("");
       const banListTiles = banListGames.map((game) => {
         const restriction = restrictionLabels[banLists[game].limits[card.id]];
@@ -852,7 +848,10 @@
         </div>
         ${showCardText ? cardTextSection(textHeading, text, gameDetails) : ""}
         ${card.publishedText ? cardTextSection("OCG/TCG card text", card.publishedText, publishedDetails) : ""}
-        ${groups ? `<section class="group"><h2>Pack appearances</h2>${groups}</section>` : ""}
+        ${packTiles ? `<section class="group">
+          <h2>Pack appearances</h2>
+          <div class="pack-tiles">${packTiles}</div>
+        </section>` : ""}
         ${banListTiles ? `<section class="group">
           <h2>Ban list appearances</h2>
           <div class="pack-tiles">${banListTiles}</div>

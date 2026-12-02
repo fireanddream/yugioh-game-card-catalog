@@ -508,7 +508,8 @@
       const pack = packs[packId];
       const description = pack.contentsRule ? "See contents rule" : countLabel(cardsByPack[packId].length, "card");
       const summary = appearance ? appearanceBadges(appearance) : `<span class="muted">${description}</span>`;
-      return collectionTile(pack, `pack/${packId}`, packNumber(packId), summary);
+      const number = appearance ? undefined : packNumber(packId);
+      return collectionTile(pack, `pack/${packId}`, number, summary);
     }
 
     function cardTraits(card) {
@@ -814,9 +815,10 @@
         `<div><dt>${statLabels[label]}</dt><dd>${escapeMarkup(value)}</dd></div>`
       ).join("");
       const statsTitle = card.publishedReference ? ' title="Published OCG/TCG stats"' : "";
+      const appearances = packAppearances(card);
       const categoryIds = [...(acquisitionsByCard.get(card.id) ?? [])];
-      const packTiles = gamesFor(card).flatMap((game) => {
-        const tiles = packAppearances(card)
+      const packTiles = orderedGames.flatMap((game) => {
+        const tiles = appearances
           .filter(({ id }) => packs[id].game === game)
           .map((entry) => packTile(entry.id, entry));
         for (const id of categoryIds) {

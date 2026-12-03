@@ -178,6 +178,18 @@
     .game-button { justify-content: space-between; min-height: 3rem; font-weight: 700; }
     .arrow { color: var(--accent); font-size: 1.4rem; }
     .art { display: block; width: 66px; height: 96px; flex: none; border-radius: 0.2rem; object-fit: contain; }
+    .card-thumbnail { position: relative; flex: none; }
+    .restriction-icon {
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline-start: 0;
+      width: 20px;
+      height: 20px;
+      color: #ff2020;
+    }
+    .restriction-icon .restriction-ring { fill: none; stroke: currentColor; stroke-width: 3.5; }
+    .restriction-icon path { stroke: currentColor; stroke-width: 3.5; }
+    .restriction-icon text { fill: #ffde00; font: 800 15px system-ui, sans-serif; text-anchor: middle; }
     .badge {
       width: fit-content;
       padding: 0.15rem 0.45rem;
@@ -321,7 +333,7 @@
       <nav id="ban-list-links" class="choice-tabs" aria-label="Ban lists by game"></nav>
       <div id="ban-list-matches" hidden>
         <output id="ban-list-count" class="results-bar muted count" aria-live="polite"></output>
-        <div id="ban-list-results"></div>
+        <div id="ban-list-results" class="tiles"></div>
       </div>
     </section>
 
@@ -469,7 +481,20 @@
       return label ? `<span class="badge">${inlineNames(label)}</span>` : "";
     }
 
-    function cardTile(card, { source, entry, appearance, showGameBadges = true } = {}) {
+    function restrictionIcon(copyLimit) {
+      const label = restrictionLabels[copyLimit];
+      if (!label) return "";
+      const title = escapeMarkup(orderedNames(label).map(([, name]) => name).join(" / "));
+      const mark = copyLimit === 0 ? '<path d="M5.65 5.65l12.7 12.7"></path>' : `<text x="12" y="17.5">${copyLimit}</text>`;
+      return `<svg class="restriction-icon" viewBox="0 0 24 24" role="img" aria-label="${title}">
+        <title>${title}</title>
+        <circle cx="12" cy="12" r="11.75" fill="#000"></circle>
+        <circle class="restriction-ring" cx="12" cy="12" r="9"></circle>
+        ${mark}
+      </svg>`;
+    }
+
+    function cardTile(card, { source, entry, appearance, copyLimit, showGameBadges = true } = {}) {
       const target = source ? `${card.id}/${source}` : card.id;
       let tags = "";
       if (entry) {
@@ -481,8 +506,10 @@
       }
       tags += versionBadges(card);
       const summary = `${displayType(card)}${card.artwork ? "" : " · Artwork missing"}`;
+      const image = artwork(card);
+      const icon = restrictionIcon(copyLimit);
       return `<a class="tile" href="#card/${target}">
-        ${artwork(card)}
+        ${icon ? `<span class="card-thumbnail">${image}${icon}</span>` : image}
         <span class="tile-copy">
           ${nameLines(card)}
           <span class="muted">${escapeMarkup(summary)}</span>
@@ -767,14 +794,10 @@
       // Within each restriction, the catalog stores cards in Yugipedia's order.
       const entries = Object.entries(list.limits);
       $("ban-list-count").textContent = countLabel(entries.length, "card");
-      $("ban-list-results").innerHTML = restrictionLabels.map((label, copyLimit) => {
-        const tiles = entries.filter(([, limit]) => limit === copyLimit).map(([id]) =>
-          cardTile(cardsById.get(id), { source: route, showGameBadges: false }));
-        return `<section class="group">
-          <h2>${inlineNames(label)}</h2>
-          <div class="tiles">${tiles.join("")}</div>
-        </section>`;
-      }).join("");
+      $("ban-list-results").innerHTML = restrictionLabels.flatMap((_, copyLimit) =>
+        entries.filter(([, limit]) => limit === copyLimit).map(([id]) =>
+          cardTile(cardsById.get(id), { source: route, copyLimit, showGameBadges: false }))
+      ).join("");
     }
 
     function cardTextSection(title, textByLanguage, details = {}) {
@@ -878,6 +901,7 @@
 
     function packDetail(packId) {
       const pack = packs[packId];
+      const limits = banLists[pack.game]?.limits;
       const unlock = { en: pack.unlock, ja: pack.unlockJapanese };
       const unlockLabels = { en: "Unlock requirements", ja: "出現条件" };
       const requirements = languageOrder().filter((language) => unlock[language]).map((language) =>
@@ -901,7 +925,7 @@
         ? `<section class="group">
             <h2>${ruleSection ? "Cards" : countLabel(cardsInPack.length, "card")}</h2>
             <div class="tiles">${cardsInPack.map(({ card, appearance }) =>
-              cardTile(card, { source: packId, appearance })).join("")}</div>
+              cardTile(card, { source: packId, appearance, copyLimit: limits?.[card.id] })).join("")}</div>
           </section>`
         : "";
       return `${backToGamePacks(pack.game)}

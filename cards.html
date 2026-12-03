@@ -378,7 +378,18 @@
     const $ = (id) => document.getElementById(id);
     const normalize = (text) => text.normalize("NFKC").toLowerCase().replace(/[’'・\s-]/g, "");
     const normalizeCardSearch = (text) => text.normalize("NFKC").toLowerCase()
-      .replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
+      .replace(/\s+/g, " ").trim();
+
+    function cardSearchPattern(query) {
+      // Japanese text does not normally separate words with spaces.
+      const wordCharacter = /[\p{Script=Latin}\p{M}\p{N}]/u;
+      const characters = [...query];
+      const start = wordCharacter.test(characters[0]) ? `(?<!${wordCharacter.source})` : "";
+      const end = wordCharacter.test(characters.at(-1)) ? `(?!${wordCharacter.source})` : "";
+      const literal = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      return new RegExp(`${start}${literal}${end}`, "u");
+    }
+
     const markupEntities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
     const escapeMarkup = (text) => String(text).replace(/[&<>"']/g, (char) => markupEntities[char]);
     const gameName = (game) => gameNames[game]?.name ?? game;
@@ -712,6 +723,7 @@
         return;
       }
 
+      const searchPattern = query ? cardSearchPattern(query) : null;
       const { type, attribute, race, minLevel, maxLevel, rank } = Object.fromEntries(selectedFilters);
       const levelMinimum = Number(minLevel ?? 0);
       const levelMaximum = Number(maxLevel ?? Infinity);
@@ -728,7 +740,7 @@
         const level = cardLevel(card);
         const matchesType = !type || traits.type === type ||
           (type === "Synchro" && traits.type === "Dark Synchro");
-        return cardSearch.get(card.id).some((field) => field.includes(query)) &&
+        return (!searchPattern || cardSearch.get(card.id).some((field) => searchPattern.test(field))) &&
           (!game || gamesFor(card).includes(game)) &&
           (!selectedKind || card.kind === selectedKind) &&
           matchesType &&

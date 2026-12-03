@@ -423,7 +423,8 @@
       const packGames = packAppearances(card).map(({ id }) => packs[id].game);
       const acquisitionGames = [...(acquisitionsByCard.get(card.id) ?? [])]
         .map((categoryId) => acquisitions[categoryId].game);
-      return [...new Set([...packGames, ...acquisitionGames])];
+      const games = new Set([...packGames, ...acquisitionGames]);
+      return orderedGames.filter((game) => games.has(game));
     }
 
     const cardsByPack = Object.fromEntries(Object.keys(packs).map((id) => [id, []]));

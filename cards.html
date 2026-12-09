@@ -350,6 +350,7 @@
     const gameNames = {
       nt: { name: "Nightmare Troubadour" },
       ss: { name: "Spirit Summoner" },
+      wc08: { name: "World Championship 2008", label: "WC08" },
       tf6: { name: "Tag Force 6", label: "TF6" },
     };
     const catalogGames = [...new Set([...Object.values(packs), ...Object.values(acquisitions)].map(({ game }) => game))];
@@ -458,6 +459,14 @@
       entries.sort((a, b) => rarityOrder.indexOf(b.appearance.label) - rarityOrder.indexOf(a.appearance.label));
     }
 
+    function packCardCount(packId) {
+      const entries = cardsByPack[packId];
+      const { deckCopies } = packs[packId];
+      return deckCopies
+        ? entries.reduce((count, { card }) => count + (deckCopies[card.id] ?? 1), 0)
+        : entries.length;
+    }
+
     function nameLines(entry, heading = false) {
       const [[first, primary], alternate] = orderedNames(entry);
       if (heading) {
@@ -505,7 +514,7 @@
       </svg>`;
     }
 
-    function cardTile(card, { source, entry, appearance, copyLimit, showGameBadges = true } = {}) {
+    function cardTile(card, { source, entry, appearance, copies, copyLimit, showGameBadges = true } = {}) {
       const target = source ? `${card.id}/${source}` : card.id;
       let tags = "";
       if (entry) {
@@ -515,6 +524,7 @@
       } else if (showGameBadges) {
         tags = gamesFor(card).map(badge).join("");
       }
+      if (copies > 1) tags += `<span class="badge">${escapeMarkup(copies)} copies</span>`;
       tags += versionBadges(card);
       const summary = `${displayType(card)}${card.artwork ? "" : " · Artwork missing"}`;
       const image = artwork(card);
@@ -545,7 +555,7 @@
 
     function packTile(packId, appearance) {
       const pack = packs[packId];
-      const description = pack.contentsRule ? "See contents rule" : countLabel(cardsByPack[packId].length, "card");
+      const description = pack.contentsRule ? "See contents rule" : countLabel(packCardCount(packId), "card");
       const summary = appearance ? appearanceBadges(appearance) : `<span class="muted">${description}</span>`;
       const number = appearance ? undefined : packNumber(packId);
       return collectionTile(pack, `pack/${packId}`, number, summary);
@@ -774,15 +784,20 @@
       const inGame = ([, entry]) => entry.game === game;
       const gamePacks = Object.entries(packs).filter(inGame);
       const gameCategories = Object.entries(acquisitions).filter(inGame);
-      const listTypes = gameCategories.map(([, category]) => category.name);
-      if (gamePacks.length) listTypes.unshift("shop packs");
+      const listTypes = [
+        gamePacks.some(([, pack]) => !pack.deckCopies) && "shop packs",
+        gamePacks.some(([, pack]) => pack.deckCopies) && "Structure Decks",
+        ...gameCategories.map(([, category]) => category.name),
+      ].filter(Boolean);
       $("game-packs-intro").textContent = `Browse ${englishList.format(listTypes)}.`;
       const query = normalize($("pack-search").value);
       const matchesQuery = ([id, entry]) =>
         [id, entry.name, entry.japanese].some((name) => name && normalize(name).includes(query));
       const matches = gamePacks.filter(matchesQuery);
       const categories = gameCategories.filter(matchesQuery);
-      $("pack-count").textContent = countLabel(matches.length, "pack") +
+      const deckCount = matches.filter(([, pack]) => pack.deckCopies).length;
+      $("pack-count").textContent = countLabel(matches.length - deckCount, "pack") +
+        (deckCount ? ` · ${countLabel(deckCount, "Structure Deck")}` : "") +
         (categories.length ? ` · ${countLabel(categories.length, "category", "categories")}` : "");
       const shopTiles = matches.map(([packId]) => packTile(packId));
       const categoryTiles = categories.map(([categoryId, category]) => {
@@ -900,6 +915,7 @@
       const category = acquisitions[categoryId];
       const sections = category.sections.map((section) => `<section class="group">
         ${section.name || section.japanese ? `<h2>${inlineNames(section)}</h2>` : ""}
+        ${section.description ? `<p class="intro muted">${inlineNames(section.description)}</p>` : ""}
         <div class="tiles">${section.entries.map((entry) =>
           cardTile(cardsById.get(entry.cardId), { source: categoryId, entry })).join("")}</div>
       </section>`).join("");
@@ -935,9 +951,10 @@
         : "";
       const cardSection = !ruleSection || cardsInPack.length
         ? `<section class="group">
-            <h2>${ruleSection ? "Cards" : countLabel(cardsInPack.length, "card")}</h2>
+            <h2>${ruleSection ? "Cards" : countLabel(packCardCount(packId), "card")}</h2>
             <div class="tiles">${cardsInPack.map(({ card, appearance }) =>
-              cardTile(card, { source: packId, appearance, copyLimit: limits?.[card.id] })).join("")}</div>
+              cardTile(card, { source: packId, appearance, copies: pack.deckCopies?.[card.id],
+                copyLimit: limits?.[card.id] })).join("")}</div>
           </section>`
         : "";
       return `${backToGamePacks(pack.game)}
@@ -1008,7 +1025,7 @@
     }
 
     if (window.catalogData) {
-      for (const game of catalogGames) {
+      for (const game of orderedGames) {
         $("card-game").add(new Option(gameName(game), game));
       }
       $("pack-game-links").innerHTML = orderedGames.map((game) =>

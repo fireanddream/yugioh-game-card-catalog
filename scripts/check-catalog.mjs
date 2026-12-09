@@ -26,7 +26,7 @@ function requireText(record, fields, location, errors) {
   }
 }
 
-function checkPacks(packs, errors) {
+function checkPacks(packs, cards, errors) {
   const numbers = new Map();
   for (const [id, pack] of Object.entries(packs)) {
     const location = `Pack ${id}`;
@@ -40,6 +40,18 @@ function checkPacks(packs, errors) {
     }
     if (Object.hasOwn(pack, "contentsRule") || Object.hasOwn(pack, "contentsRuleJapanese")) {
       requireText(pack, ["contentsRule", "contentsRuleJapanese"], location, errors);
+    }
+    if (Object.hasOwn(pack, "deckCopies")) {
+      if (!isRecord(pack.deckCopies)) {
+        errors.push(`${location}: expected a record of Structure Deck copy counts.`);
+      } else {
+        for (const [cardId, copies] of Object.entries(pack.deckCopies)) {
+          if (![2, 3].includes(copies)) errors.push(`${location}: invalid copy count for ${cardId}.`);
+          if (!cards.some((card) => card?.id === cardId && Object.hasOwn(card.packs ?? {}, id))) {
+            errors.push(`${location}: ${cardId} is not in this Structure Deck.`);
+          }
+        }
+      }
     }
     const number = pack.number ?? id.toUpperCase();
     if (!hasText(number)) {
@@ -89,7 +101,9 @@ function checkCards(cards, packs, errors) {
           errors.push(`${location}: unknown pack ${packId} in ${field}.`);
           continue;
         }
-        if (!rarityLabels.has(rarity) && !(rarity === null && hasText(packs[packId].contentsRule))) {
+        const pack = packs[packId];
+        const unspecified = rarity === null && (hasText(pack.contentsRule) || isRecord(pack.deckCopies));
+        if (!rarityLabels.has(rarity) && !unspecified) {
           errors.push(`${location}: invalid rarity for pack ${packId}.`);
         }
       }
@@ -119,6 +133,9 @@ function checkAcquisitions(acquisitions, cardIds, errors) {
         continue;
       }
       requireText(section, ["name", "japanese"], sectionLocation, errors);
+      if (Object.hasOwn(section, "description")) {
+        requireText(section.description ?? {}, ["name", "japanese"], `${sectionLocation} description`, errors);
+      }
       for (const [position, entry] of section.entries.entries()) {
         const entryLocation = `${sectionLocation}, card ${position + 1}`;
         if (!isRecord(entry) || !cardIds.has(entry.cardId)) {
@@ -155,7 +172,7 @@ function checkBanLists(banLists, games, cardIds, errors) {
 try {
   const { packs, cards, acquisitions, banLists } = readCatalog();
   const errors = [];
-  checkPacks(packs, errors);
+  checkPacks(packs, cards, errors);
   const cardIds = checkCards(cards, packs, errors);
   checkAcquisitions(acquisitions, cardIds, errors);
   const games = new Set(Object.values(packs).map((pack) => pack?.game).filter(hasText));
@@ -164,7 +181,9 @@ try {
     console.error(`Catalog check found ${errors.length} issue(s):\n${errors.map((error) => `- ${error}`).join("\n")}`);
     process.exitCode = 1;
   } else {
-    console.log(`Catalog check passed: ${Object.keys(packs).length} shop packs, ${cards.length} card records, ${Object.keys(acquisitions).length} reward lists, ${Object.keys(banLists).length} default ban lists.`);
+    const decks = Object.values(packs).filter((pack) => pack.deckCopies).length;
+    const deckSummary = decks ? `, ${decks} Structure Decks` : "";
+    console.log(`Catalog check passed: ${Object.keys(packs).length - decks} shop packs${deckSummary}, ${cards.length} card records, ${Object.keys(acquisitions).length} reward lists, ${Object.keys(banLists).length} default ban lists.`);
   }
 } catch (error) {
   console.error(`Could not check data/catalog.js: ${error.message}`);

@@ -1,7 +1,7 @@
 # Catalog conventions
 
 - Put pack, reward, and ban list data in `data/catalog.js`. Reuse the shared list tiles and detail views in `cards.html`; game pack pages should show the sections available for that game.
-- Keep game buttons, game badges on Cards results, **Pack appearances**, and **Ban list appearances** in release order: Nightmare Troubadour, Spirit Summoner, World Championship 2008, Tag Force 6. Ask the user where to place a new game when adding it.
+- Keep game buttons, game badges on Cards results, **Pack appearances**, and **Ban list appearances** in release order: Nightmare Troubadour, Spirit Summoner, World Championship 2008, World Championship 2010, Tag Force 6. Ask the user where to place a new game when adding it.
 - Give shop packs English and Japanese titles and unlock text, a numeric DP price, and a number unique within their game. Show the number on the game's pack list and the pack detail page. Keep existing route IDs stable.
 - Name reward groups **Specials** and **DLC**. Give each section a bilingual title and each card a bilingual acquisition note. Count distinct cards on the list tile while showing every acquisition method on the detail page.
 - On card details, show **Pack appearances** in one grid of pack and reward tiles with a game badge on each tile. Omit per-game headings and pack number badges.

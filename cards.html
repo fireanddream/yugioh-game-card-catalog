@@ -351,6 +351,7 @@
       nt: { name: "Nightmare Troubadour" },
       ss: { name: "Spirit Summoner" },
       wc08: { name: "World Championship 2008", label: "WC08" },
+      wc10: { name: "World Championship 2010", label: "WC10" },
       tf6: { name: "Tag Force 6", label: "TF6" },
     };
     const catalogGames = [...new Set([...Object.values(packs), ...Object.values(acquisitions)].map(({ game }) => game))];
@@ -427,6 +428,7 @@
     const acquisitionsByCard = new Map();
     for (const [categoryId, category] of Object.entries(acquisitions)) {
       for (const entry of category.sections.flatMap((section) => section.entries)) {
+        if (!entry.cardId) continue;
         if (!acquisitionsByCard.has(entry.cardId)) acquisitionsByCard.set(entry.cardId, new Set());
         acquisitionsByCard.get(entry.cardId).add(categoryId);
       }
@@ -461,7 +463,8 @@
 
     function packCardCount(packId) {
       const entries = cardsByPack[packId];
-      const { deckCopies } = packs[packId];
+      const { cardNames, deckCopies } = packs[packId];
+      if (cardNames) return cardNames.length;
       return deckCopies
         ? entries.reduce((count, { card }) => count + (deckCopies[card.id] ?? 1), 0)
         : entries.length;
@@ -801,8 +804,9 @@
         (categories.length ? ` · ${countLabel(categories.length, "category", "categories")}` : "");
       const shopTiles = matches.map(([packId]) => packTile(packId));
       const categoryTiles = categories.map(([categoryId, category]) => {
-        const cardIds = new Set(category.sections.flatMap((section) => section.entries.map((entry) => entry.cardId)));
-        return collectionTile(category, categoryId, "", `<span class="muted">${countLabel(cardIds.size, "card")}</span>`);
+        const distinctCards = new Set(category.sections.flatMap((section) =>
+          section.entries.map((entry) => entry.cardId ?? `name:${entry.cardName.name}`)));
+        return collectionTile(category, categoryId, "", `<span class="muted">${countLabel(distinctCards.size, "card")}</span>`);
       });
       $("pack-results").innerHTML = [...shopTiles, ...categoryTiles].join("") ||
         '<p class="empty">No packs or categories match this search.</p>';
@@ -911,13 +915,22 @@
         </section>` : ""}`;
     }
 
+    function acquisitionTile(categoryId, entry) {
+      if (entry.cardId) return cardTile(cardsById.get(entry.cardId), { source: categoryId, entry });
+      return `<div class="tile">
+        <div class="tile-copy">
+          ${nameLines(entry.cardName)}
+          <span class="muted">${inlineNames(entry)}</span>
+        </div>
+      </div>`;
+    }
+
     function acquisitionDetail(categoryId) {
       const category = acquisitions[categoryId];
       const sections = category.sections.map((section) => `<section class="group">
         ${section.name || section.japanese ? `<h2>${inlineNames(section)}</h2>` : ""}
         ${section.description ? `<p class="intro muted">${inlineNames(section.description)}</p>` : ""}
-        <div class="tiles">${section.entries.map((entry) =>
-          cardTile(cardsById.get(entry.cardId), { source: categoryId, entry })).join("")}</div>
+        <div class="tiles">${section.entries.map((entry) => acquisitionTile(categoryId, entry)).join("")}</div>
       </section>`).join("");
       return `${backToGamePacks(category.game)}
         <header class="panel">
@@ -949,12 +962,16 @@
             </div>
           </section>`
         : "";
-      const cardSection = !ruleSection || cardsInPack.length
+      const cardCount = packCardCount(packId);
+      const cardList = pack.cardNames
+        ? `<ul>${pack.cardNames.map((entry) => `<li>${inlineNames(entry)}</li>`).join("")}</ul>`
+        : `<div class="tiles">${cardsInPack.map(({ card, appearance }) =>
+            cardTile(card, { source: packId, appearance, copies: pack.deckCopies?.[card.id],
+              copyLimit: limits?.[card.id] })).join("")}</div>`;
+      const cardSection = !ruleSection || cardCount
         ? `<section class="group">
-            <h2>${ruleSection ? "Cards" : countLabel(packCardCount(packId), "card")}</h2>
-            <div class="tiles">${cardsInPack.map(({ card, appearance }) =>
-              cardTile(card, { source: packId, appearance, copies: pack.deckCopies?.[card.id],
-                copyLimit: limits?.[card.id] })).join("")}</div>
+            <h2>${ruleSection ? "Cards" : countLabel(cardCount, "card")}</h2>
+            ${cardList}
           </section>`
         : "";
       return `${backToGamePacks(pack.game)}

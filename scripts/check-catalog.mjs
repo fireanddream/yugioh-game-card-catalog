@@ -41,6 +41,15 @@ function checkPacks(packs, cards, errors) {
     if (Object.hasOwn(pack, "contentsRule") || Object.hasOwn(pack, "contentsRuleJapanese")) {
       requireText(pack, ["contentsRule", "contentsRuleJapanese"], location, errors);
     }
+    if (Object.hasOwn(pack, "cardNames")) {
+      if (!Array.isArray(pack.cardNames) || !pack.cardNames.length) {
+        errors.push(`${location}: expected at least one card name.`);
+      } else {
+        for (const [index, card] of pack.cardNames.entries()) {
+          requireText(card ?? {}, ["name", "japanese"], `${location}, card ${index + 1}`, errors);
+        }
+      }
+    }
     if (Object.hasOwn(pack, "deckCopies")) {
       if (!isRecord(pack.deckCopies)) {
         errors.push(`${location}: expected a record of Structure Deck copy counts.`);
@@ -102,6 +111,9 @@ function checkCards(cards, packs, errors) {
           continue;
         }
         const pack = packs[packId];
+        if (Array.isArray(pack.cardNames)) {
+          errors.push(`${location}: ${packId} lists names without card links.`);
+        }
         const unspecified = rarity === null && (hasText(pack.contentsRule) || isRecord(pack.deckCopies));
         if (!rarityLabels.has(rarity) && !unspecified) {
           errors.push(`${location}: invalid rarity for pack ${packId}.`);
@@ -138,9 +150,18 @@ function checkAcquisitions(acquisitions, cardIds, errors) {
       }
       for (const [position, entry] of section.entries.entries()) {
         const entryLocation = `${sectionLocation}, card ${position + 1}`;
-        if (!isRecord(entry) || !cardIds.has(entry.cardId)) {
-          errors.push(`${entryLocation}: unknown card ID ${entry?.cardId ?? "(missing)"}.`);
+        if (!isRecord(entry)) {
+          errors.push(`${entryLocation}: expected an acquisition record.`);
           continue;
+        }
+        if (Object.hasOwn(entry, "cardName")) {
+          if (Object.hasOwn(entry, "cardId") || !isRecord(entry.cardName)) {
+            errors.push(`${entryLocation}: expected a named card without a card ID.`);
+          } else {
+            requireText(entry.cardName, ["name", "japanese"], `${entryLocation} name`, errors);
+          }
+        } else if (!cardIds.has(entry.cardId)) {
+          errors.push(`${entryLocation}: unknown card ID ${entry?.cardId ?? "(missing)"}.`);
         }
         requireText(entry, ["name", "japanese"], entryLocation, errors);
       }

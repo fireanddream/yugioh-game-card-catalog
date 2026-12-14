@@ -199,8 +199,11 @@
       font-size: 0.75rem;
       font-weight: 650;
     }
-    .badge[data-game="tf6"] { background: #deecf4; color: #214862; }
-    .badge[data-game="nt"] { background: #f4e8d5; color: #654617; }
+    .badge[data-game="nt"] { background: #4d2e1b; color: #fdf5ee; }
+    .badge[data-game="ss"] { background: #d96414; color: #fff8f2; }
+    .badge[data-game="wc08"] { background: #d41c1c; color: #fff5f5; }
+    .badge[data-game="wc10"] { background: #434ca8; color: #f2f6ff; }
+    .badge[data-game="tf6"] { background: #f4e19e; color: #fffdf5; text-shadow: 0 1px 1px rgba(89, 61, 0, 0.35); }
     .badge[data-rarity="Rare"] { background: #d69a68; color: #422413; }
     .badge[data-rarity="Super Rare"] { background: #d3d8de; color: #303840; }
     .badge[data-rarity="Ultra Rare"] {
@@ -348,8 +351,8 @@
     const { packs = {}, cards = [], artworkUrls = {}, acquisitions = {}, banLists = {} } = window.catalogData ?? {};
     // Game names are registered in release order.
     const gameNames = {
-      nt: { name: "Nightmare Troubadour" },
-      ss: { name: "Spirit Summoner" },
+      nt: { name: "Nightmare Troubadour", label: "NT" },
+      ss: { name: "Spirit Summoner", label: "SS" },
       wc08: { name: "World Championship 2008", label: "WC08" },
       wc10: { name: "World Championship 2010", label: "WC10" },
       tf6: { name: "Tag Force 6", label: "TF6" },
@@ -525,7 +528,8 @@
       } else if (appearance) {
         tags = appearanceBadges(appearance);
       } else if (showGameBadges) {
-        tags = gamesFor(card).map(badge).join("");
+        const earliestGame = gamesFor(card)[0];
+        tags = earliestGame ? badge(earliestGame) : "";
       }
       if (copies > 1) tags += `<span class="badge">${escapeMarkup(copies)} copies</span>`;
       tags += versionBadges(card);
@@ -710,8 +714,9 @@
       const start = visibleCardLimit;
       visibleCardLimit += cardsPerBatch;
       const results = $("card-results");
+      const limits = banLists[$("card-game").value]?.limits;
       results.insertAdjacentHTML("beforeend", cardMatches.slice(start, visibleCardLimit)
-        .map((card) => cardTile(card)).join(""));
+        .map((card) => cardTile(card, { copyLimit: limits?.[card.id] })).join(""));
       if (focusNewCards) results.children[start]?.focus({ preventScroll: true });
       renderCardCount();
     }
@@ -773,7 +778,9 @@
         }
         return order || collator.compare(sortName(a), sortName(b));
       });
-      results.innerHTML = cardMatches.slice(0, visibleCardLimit).map((card) => cardTile(card)).join("") ||
+      const limits = banLists[game]?.limits;
+      results.innerHTML = cardMatches.slice(0, visibleCardLimit)
+        .map((card) => cardTile(card, { copyLimit: limits?.[card.id] })).join("") ||
         '<p class="empty">No cards match these filters.</p>';
       renderCardCount();
     }

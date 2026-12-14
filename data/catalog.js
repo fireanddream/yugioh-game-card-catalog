@@ -55168,6 +55168,7 @@ window.catalogData = {
         "p28": "Common",
         "pn06": "Ultra Rare",
         "ss-p10": "Super Rare",
+        "wc08-p09": "Super Rare",
         "wc10-p02": "Ultra Rare"
       },
       "guideNames": [],
@@ -55189,8 +55190,7 @@ window.catalogData = {
         "def": 1200
       },
       "packs": {
-        "p28": "Common",
-        "wc08-p09": "Super Rare"
+        "p28": "Common"
       },
       "guideNames": [],
       "name": "Insect Princess",
@@ -117812,6 +117812,48 @@ window.catalogData = {
       "game": "nt",
       "sections": [
         {
+          "name": "Beginner's Cup",
+          "japanese": "ビギナーズカップ",
+          "entries": [
+            {
+              "name": "Win the Beginner's Cup.",
+              "japanese": "ビギナーズカップ（BC大会）優勝。",
+              "cardId": "card-6167"
+            },
+            {
+              "name": "Win the Beginner's Cup.",
+              "japanese": "ビギナーズカップ（BC大会）優勝。",
+              "cardId": "card-6168"
+            },
+            {
+              "name": "Win the Beginner's Cup.",
+              "japanese": "ビギナーズカップ（BC大会）優勝。",
+              "cardId": "card-6135"
+            }
+          ]
+        },
+        {
+          "name": "Expert Cup",
+          "japanese": "エキスパートカップ",
+          "entries": [
+            {
+              "name": "Win the Expert Cup.",
+              "japanese": "エキスパートカップ（EC大会）優勝。",
+              "cardId": "card-6170"
+            },
+            {
+              "name": "Win the Expert Cup.",
+              "japanese": "エキスパートカップ（EC大会）優勝。",
+              "cardId": "card-6169"
+            },
+            {
+              "name": "Win the Expert Cup.",
+              "japanese": "エキスパートカップ（EC大会）優勝。",
+              "cardId": "card-6133"
+            }
+          ]
+        },
+        {
           "name": "Duelist Trades",
           "japanese": "カードトレード",
           "entries": [
@@ -124509,6 +124551,8 @@ window.catalogData = {
         "card-4844": 0,
         "card-4343": 0,
         "card-4898": 0,
+        "card-4907": 0,
+        "card-5360": 0,
         "card-4960": 0,
         "card-5406": 0,
         "card-5945": 0,
@@ -124610,6 +124654,7 @@ window.catalogData = {
         "card-4885": 0,
         "card-5539": 0,
         "card-5433": 0,
+        "monster-reborn": 0,
         "card-4911": 0,
         "card-4844": 0,
         "card-4343": 0,

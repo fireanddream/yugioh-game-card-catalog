@@ -227,6 +227,8 @@
     .text-columns { display: grid; gap: 0.65rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
     .text-columns p { white-space: pre-line; overflow-wrap: anywhere; }
     .pack-title { margin-block: 0.4rem 0.65rem; }
+    .pack-title:first-child { margin-block-start: 0; }
+    .pack-title:last-child { margin-block-end: 0; }
     .pack-facts { display: grid; gap: 0.4rem; }
     .pack-unlock h2 { font-size: 1rem; margin-bottom: 0.2rem; }
     .pack-unlock p { overflow-wrap: anywhere; }
@@ -491,12 +493,13 @@
     }
 
     const tfOriginalLabel = "TF original";
+    const isTfOriginalIn = (card, game) => Boolean(game && card.tfOriginalGames?.includes(game));
     const hasPairedGameText = (card) =>
       Boolean(card.gameOriginal && !card.version && card.publishedText && (card.enText || card.jaText));
     const displayType = (card) => card.gameTextDetails?.type ? card.kind : card.type;
 
-    function versionBadges(card) {
-      const original = card.gameOriginal && !hasPairedGameText(card) ? tfOriginalLabel : "";
+    function versionBadges(card, { game } = {}) {
+      const original = isTfOriginalIn(card, game) ? tfOriginalLabel : "";
       const hideVersion = card.version === "Dark Synchro" || card.version === "OCG/TCG version";
       return [hideVersion ? "" : card.version, original].filter(Boolean)
         .map((label) => `<span class="badge">${escapeMarkup(label)}</span>`).join("");
@@ -520,19 +523,17 @@
       </svg>`;
     }
 
-    function cardTile(card, { source, entry, appearance, copies, copyLimit, showGameBadges = true } = {}) {
+    function cardTile(card, { source, entry, appearance, copies, copyLimit, game, showGameBadges = true } = {}) {
       const target = source ? `${card.id}/${source}` : card.id;
       let tags = "";
-      if (entry) {
-        tags = badge(acquisitions[source].game) + appearanceBadges(entry);
-      } else if (appearance) {
-        tags = appearanceBadges(appearance);
+      if (entry || appearance) {
+        tags = appearanceBadges(entry ?? appearance);
       } else if (showGameBadges) {
         const earliestGame = gamesFor(card)[0];
         tags = earliestGame ? badge(earliestGame) : "";
       }
       if (copies > 1) tags += `<span class="badge">${escapeMarkup(copies)} copies</span>`;
-      tags += versionBadges(card);
+      tags += versionBadges(card, { game });
       const summary = `${displayType(card)}${card.artwork ? "" : " · Artwork missing"}`;
       const image = artwork(card);
       const icon = restrictionIcon(copyLimit);
@@ -548,12 +549,15 @@
       </a>`;
     }
 
-    function collectionTile(entry, route, number, summary = "") {
+    function collectionTile(entry, route, { number, summary = "", showGameBadge = true } = {}) {
+      const meta = [
+        showGameBadge ? badge(entry.game) : "",
+        number ? `<span class="badge">${escapeMarkup(number)}</span>` : "",
+        summary,
+      ].filter(Boolean).join(" ");
       return `<a class="tile pack-tile" href="#${route}">
         <span class="tile-copy">
-          <span class="tags pack-meta">
-            ${badge(entry.game)} ${number ? `<span class="badge">${escapeMarkup(number)}</span>` : ""} ${summary}
-          </span>
+          ${meta ? `<span class="tags pack-meta">${meta}</span>` : ""}
           ${nameLines(entry)}
         </span>
         <span class="arrow" aria-hidden="true">›</span>
@@ -565,7 +569,7 @@
       const description = pack.contentsRule ? "See contents rule" : countLabel(packCardCount(packId), "card");
       const summary = appearance ? appearanceBadges(appearance) : `<span class="muted">${description}</span>`;
       const number = appearance ? undefined : packNumber(packId);
-      return collectionTile(pack, `pack/${packId}`, number, summary);
+      return collectionTile(pack, `pack/${packId}`, { number, summary, showGameBadge: Boolean(appearance) });
     }
 
     function cardTraits(card) {
@@ -714,9 +718,10 @@
       const start = visibleCardLimit;
       visibleCardLimit += cardsPerBatch;
       const results = $("card-results");
-      const limits = banLists[$("card-game").value]?.limits;
+      const game = $("card-game").value;
+      const limits = banLists[game]?.limits;
       results.insertAdjacentHTML("beforeend", cardMatches.slice(start, visibleCardLimit)
-        .map((card) => cardTile(card, { copyLimit: limits?.[card.id] })).join(""));
+        .map((card) => cardTile(card, { game, copyLimit: limits?.[card.id] })).join(""));
       if (focusNewCards) results.children[start]?.focus({ preventScroll: true });
       renderCardCount();
     }
@@ -780,7 +785,7 @@
       });
       const limits = banLists[game]?.limits;
       results.innerHTML = cardMatches.slice(0, visibleCardLimit)
-        .map((card) => cardTile(card, { copyLimit: limits?.[card.id] })).join("") ||
+        .map((card) => cardTile(card, { game, copyLimit: limits?.[card.id] })).join("") ||
         '<p class="empty">No cards match these filters.</p>';
       renderCardCount();
     }
@@ -813,7 +818,10 @@
       const categoryTiles = categories.map(([categoryId, category]) => {
         const distinctCards = new Set(category.sections.flatMap((section) =>
           section.entries.map((entry) => entry.cardId ?? `name:${entry.cardName.name}`)));
-        return collectionTile(category, categoryId, "", `<span class="muted">${countLabel(distinctCards.size, "card")}</span>`);
+        return collectionTile(category, categoryId, {
+          summary: `<span class="muted">${countLabel(distinctCards.size, "card")}</span>`,
+          showGameBadge: false,
+        });
       });
       $("pack-results").innerHTML = [...shopTiles, ...categoryTiles].join("") ||
         '<p class="empty">No packs or categories match this search.</p>';
@@ -834,7 +842,7 @@
       $("ban-list-count").textContent = countLabel(entries.length, "card");
       $("ban-list-results").innerHTML = restrictionLabels.flatMap((_, copyLimit) =>
         entries.filter(([, limit]) => limit === copyLimit).map(([id]) =>
-          cardTile(cardsById.get(id), { source: route, copyLimit, showGameBadges: false }))
+          cardTile(cardsById.get(id), { source: route, game, copyLimit, showGameBadges: false }))
       ).join("");
     }
 
@@ -897,8 +905,10 @@
         : card.version === "OCG/TCG version" ? "OCG/TCG card text" : "Published card text";
       const text = { en: card.enText, ja: card.jaText };
       const showCardText = text.en || text.ja || !card.publishedText;
+      const sourceGame = banGame ?? acquisitions[source]?.game ?? packs[source]?.game;
+      const detailGame = sourceGame || $("card-game").value;
       const copyLimit = banGame ? banLists[banGame].limits[card.id] : undefined;
-      const tags = restrictionBadge(copyLimit) + versionBadges(card);
+      const tags = restrictionBadge(copyLimit) + versionBadges(card, { game: detailGame });
       return `${back}
         <div class="panel hero">
           ${artwork(card)}
@@ -923,7 +933,15 @@
     }
 
     function acquisitionTile(categoryId, entry) {
-      if (entry.cardId) return cardTile(cardsById.get(entry.cardId), { source: categoryId, entry });
+      const game = acquisitions[categoryId].game;
+      if (entry.cardId) {
+        return cardTile(cardsById.get(entry.cardId), {
+          source: categoryId,
+          game,
+          entry,
+          copyLimit: banLists[game]?.limits?.[entry.cardId],
+        });
+      }
       return `<div class="tile">
         <div class="tile-copy">
           ${nameLines(entry.cardName)}
@@ -941,7 +959,6 @@
       </section>`).join("");
       return `${backToGamePacks(category.game)}
         <header class="panel">
-          ${badge(category.game)}
           <div class="pack-title">${nameLines(category, true)}</div>
         </header>
         ${sections}`;
@@ -973,7 +990,7 @@
       const cardList = pack.cardNames
         ? `<ul>${pack.cardNames.map((entry) => `<li>${inlineNames(entry)}</li>`).join("")}</ul>`
         : `<div class="tiles">${cardsInPack.map(({ card, appearance }) =>
-            cardTile(card, { source: packId, appearance, copies: pack.deckCopies?.[card.id],
+            cardTile(card, { source: packId, game: pack.game, appearance, copies: pack.deckCopies?.[card.id],
               copyLimit: limits?.[card.id] })).join("")}</div>`;
       const cardSection = !ruleSection || cardCount
         ? `<section class="group">
@@ -983,7 +1000,7 @@
         : "";
       return `${backToGamePacks(pack.game)}
         <header class="panel">
-          <div class="tags">${badge(pack.game)} <span class="badge">${escapeMarkup(packNumber(packId))}</span></div>
+          <div class="tags"><span class="badge">${escapeMarkup(packNumber(packId))}</span></div>
           <div class="pack-title">${nameLines(pack, true)}</div>
           <div class="pack-facts">
             ${pack.dp ? `<p><strong>Price:</strong> ${escapeMarkup(pack.dp)} DP</p>` : ""}

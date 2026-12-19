@@ -4,6 +4,7 @@ const catalogFile = new URL("../data/catalog.js", import.meta.url);
 const rarityLabels = new Set(["Common", "Rare", "Super Rare", "Ultra Rare"]);
 const rewardNames = new Set(["Specials", "DLC"]);
 const reservedRoutes = new Set(["card", "cards", "pack", "packs", "ban-lists"]);
+const tfOriginalGameOrder = ["tf1", "tf2", "tf3", "tf4", "tf5", "tf6"];
 const isRecord = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
 const hasText = (value) => typeof value === "string" && value.trim().length > 0;
 const isRouteId = (value) => typeof value === "string" && /^[a-z0-9][a-z0-9-]*$/.test(value);
@@ -96,6 +97,25 @@ function checkCards(cards, packs, errors) {
       if (!isRouteId(id)) errors.push(`${location}: invalid legacy ID.`);
       else if (routeIds.has(id)) errors.push(`${location}: duplicate card route ${id}.`);
       else routeIds.add(id);
+    }
+    if (Object.hasOwn(card, "tfOriginalGames")) {
+      const games = card.tfOriginalGames;
+      let previous = -1;
+      let valid = Array.isArray(games) && games.length > 0;
+      if (valid) {
+        for (const game of games) {
+          const position = tfOriginalGameOrder.indexOf(game);
+          if (position <= previous) {
+            valid = false;
+            break;
+          }
+          previous = position;
+        }
+      }
+      if (!valid) errors.push(`${location}: tfOriginalGames must list unique TF games (tf1-tf6) in release order.`);
+    }
+    if (card.gameOriginal && !(Array.isArray(card.tfOriginalGames) && card.tfOriginalGames.includes("tf6"))) {
+      errors.push(`${location}: gameOriginal card must include tf6 in tfOriginalGames.`);
     }
     for (const [field, appearances] of [
       ["packs", card.packs],

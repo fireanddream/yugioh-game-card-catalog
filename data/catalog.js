@@ -11452,7 +11452,12 @@ window.catalogData = {
       "japanese": "暗黒界の導師 セルリ",
       "reading": "あんこくかいのどうし　セルリ",
       "databaseKey": "Ceruli, Guru of Dark World",
-      "artwork": "7623640"
+      "artwork": "7623640",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5"
+      ]
     },
     {
       "id": "card-6505",
@@ -15559,7 +15564,10 @@ window.catalogData = {
       "japanese": "クリアー・バイス・ドラゴン",
       "reading": "クリアー・バイス・ドラゴン",
       "databaseKey": "Clear Vice Dragon",
-      "artwork": "97811903"
+      "artwork": "97811903",
+      "tfOriginalGames": [
+        "tf3"
+      ]
     },
     {
       "id": "card-5768",
@@ -16484,7 +16492,10 @@ window.catalogData = {
       "japanese": "カップ・オブ・エース",
       "reading": "カップ・オブ・エース",
       "databaseKey": "Cup of Ace",
-      "artwork": "37812118"
+      "artwork": "37812118",
+      "tfOriginalGames": [
+        "tf2"
+      ]
     },
     {
       "id": "card-8528",
@@ -16695,7 +16706,10 @@ window.catalogData = {
       "japanese": "クリアー・ワールド",
       "reading": "クリアー・ワールド",
       "databaseKey": "Clear World",
-      "artwork": "33900648"
+      "artwork": "33900648",
+      "tfOriginalGames": [
+        "tf3"
+      ]
     },
     {
       "id": "card-6615",
@@ -49236,7 +49250,10 @@ window.catalogData = {
       "japanese": "アルカナフォースⅢ－THE EMPRESS",
       "reading": "アルカナフォーススリー－ジ・エンプレス",
       "databaseKey": "Arcana Force III - The Empress",
-      "artwork": "35781051"
+      "artwork": "35781051",
+      "tfOriginalGames": [
+        "tf2"
+      ]
     },
     {
       "id": "card-7586",
@@ -49260,7 +49277,10 @@ window.catalogData = {
       "japanese": "アルカナフォースⅦ－THE CHARIOT",
       "reading": "アルカナフォースセブン－ザ・チャリオット",
       "databaseKey": "Arcana Force VII - The Chariot",
-      "artwork": "34568403"
+      "artwork": "34568403",
+      "tfOriginalGames": [
+        "tf2"
+      ]
     },
     {
       "id": "card-7589",
@@ -49284,7 +49304,10 @@ window.catalogData = {
       "japanese": "アルカナフォースⅩⅩⅠ－THE WORLD",
       "reading": "アルカナフォーストゥエンティーワン－ザ・ワールド",
       "databaseKey": "Arcana Force XXI - The World",
-      "artwork": "23846921"
+      "artwork": "23846921",
+      "tfOriginalGames": [
+        "tf2"
+      ]
     },
     {
       "id": "card-7584",
@@ -49308,7 +49331,10 @@ window.catalogData = {
       "japanese": "アルカナフォースⅣ－THE EMPEROR",
       "reading": "アルカナフォースフォー－ジ・エンペラー",
       "databaseKey": "Arcana Force IV - The Emperor",
-      "artwork": "61175706"
+      "artwork": "61175706",
+      "tfOriginalGames": [
+        "tf2"
+      ]
     },
     {
       "id": "card-7587",
@@ -50646,7 +50672,10 @@ window.catalogData = {
       "japanese": "光の結界",
       "reading": "ひかりのけっかい",
       "databaseKey": "Light Barrier",
-      "artwork": "73206827"
+      "artwork": "73206827",
+      "tfOriginalGames": [
+        "tf2"
+      ]
     },
     {
       "id": "card-7304",
@@ -50752,7 +50781,10 @@ window.catalogData = {
       "japanese": "逆転する運命",
       "reading": "ぎゃくてんするうんめい",
       "databaseKey": "Reversal of Fate",
-      "artwork": "36690018"
+      "artwork": "36690018",
+      "tfOriginalGames": [
+        "tf2"
+      ]
     },
     {
       "id": "card-5988",
@@ -87875,6 +87907,9 @@ window.catalogData = {
       "name": "Mach Synchron",
       "japanese": "マッハ・シンクロン",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Mach_Synchron",
       "enText": "During the End Phase, if this card is in your Graveyard because it was sent there this turn after being used as a Synchro Material for a Synchro Summon: You can target 1 other Synchro Material Monster in your Graveyard; add it to your hand.",
       "jaText": "このカードがシンクロ召喚の素材として墓地へ送られたターンのエンドフェイズ時、自分の墓地に存在する他のシンクロ素材モンスター１体を選択して手札に加える事ができる。",
@@ -88693,7 +88728,10 @@ window.catalogData = {
       "japanese": "調律",
       "reading": "ちょうりつ",
       "databaseKey": "Tuning",
-      "artwork": "96363153"
+      "artwork": "96363153",
+      "tfOriginalGames": [
+        "tf4"
+      ]
     },
     {
       "id": "card-8656",
@@ -88924,6 +88962,11 @@ window.catalogData = {
       "name": "Trick Battle",
       "japanese": "革命－トリック・バトル",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に表側攻撃表示で存在するモンスターと相手フィールド上に表側攻撃表示で存在するモンスターが戦闘を行う場合、攻撃力の低いモンスターは戦闘では破壊されず、攻撃力の高いモンスターが戦闘によって破壊される。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2190.html",
       "japaneseTextVersion": "TF4",
@@ -89112,6 +89155,11 @@ window.catalogData = {
       "name": "Synchro Spirits",
       "japanese": "シンクロ・スピリッツ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分の墓地に存在するシンクロモンスター１体を選択してゲームから除外する。\nさらに、除外したモンスターのシンクロ召喚に使用したモンスター一組が自分の墓地に揃っていれば、この一組を自分フィールド上に特殊召喚する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2195.html",
       "japaneseTextVersion": "TF4",
@@ -89317,6 +89365,9 @@ window.catalogData = {
       "name": "High and Low",
       "japanese": "ハイ・アンド・ロー",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/High_and_Low",
       "enText": "Activate only when a monster you control is selected as an attack target. Send the top card of your Deck to the Graveyard. If that card is a Monster Card, the attack target gains ATK equal to the revealed monster's ATK. This effect can be used up to 3 times. If the attack target's ATK becomes higher than the attacking monster's by this card's effect, destroy it.",
       "jaText": "相手モンスターに攻撃された時､攻撃対象となった自分フィールド上に存在するモンスター１体を対象に以下の効果を発動する｡\n● デッキからｶｰﾄﾞを１枚めくり墓地へ送る｡そのカードがモンスターだった場合､その攻撃力の数値分だけ対象モンスター１体の攻撃力をアップする｡この効果を３回まで任意でくり返す事ができる｡対象モンスターの攻撃力が相手攻撃モンスターの攻撃力を越えた場合対象モンスターを破壊する｡",
@@ -89895,6 +89946,9 @@ window.catalogData = {
       "reading": "チェーン・リゾネーター",
       "databaseKey": "Chain Resonator",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When this card is Normal Summoned while a Synchro Monster is on the field: You can Special Summon 1 \"Resonator\" monster from your Deck, except \"Chain Resonator\".",
@@ -90366,6 +90420,9 @@ window.catalogData = {
       "reading": "ミラー・リゾネーター",
       "databaseKey": "Mirror Resonator",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If your opponent controls a face-up monster(s) that was Special Summoned from the Extra Deck and you do not, while this card is in your hand or Graveyard: You can Special Summon this card, but banish it when it leaves the field. You can only use this effect of \"Mirror Resonator\" once per turn. Once per turn: You can target 1 face-up monster your opponent controls; treat this card's Level as that monster's original Level if this card is used for a Synchro Summon this turn.",
@@ -90440,6 +90497,9 @@ window.catalogData = {
       "reading": "レッド・ノヴァ",
       "databaseKey": "Red Nova",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "If a Level 8 or higher Dragon Synchro Monster is on the field, you can Special Summon this card (from your hand). You can only Special Summon \"Red Nova\" once per turn this way. If this card is sent to the GY for a Synchro Summon that uses 2 or more Tuner monsters as material: You can Special Summon 1 FIRE Fiend monster from your Deck in Defense Position.",
         "ja": "このカード名の①の方法による特殊召喚は１ターンに１度しかできない。\n①：フィールドにレベル８以上のドラゴン族Sモンスターが存在する場合、このカードは手札から特殊召喚できる。\n②：チューナー２体以上を素材としたS召喚で、このカードがS素材として墓地へ送られた場合に発動できる。デッキから悪魔族・炎属性モンスター１体を守備表示で特殊召喚する。"
@@ -90753,6 +90813,10 @@ window.catalogData = {
       "reading": "きょうかそせい",
       "databaseKey": "Powerful Rebirth",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Activate this card by targeting 1 Level 4 or lower monster in your GY; Special Summon that target. Increase its Level by 1 and ATK/DEF by 100. When that monster is destroyed, destroy this card.",
@@ -93737,6 +93801,11 @@ window.catalogData = {
       "name": "Synchro Back",
       "japanese": "シンクロ・バック",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に表側表示で存在するシンクロモンスター１体を選択し、エクストラデッキに戻す。\nエクストラデッキに戻したモンスターと同名のシンクロモンスター１体を、次の自分のターンのスタンバイフェイズ時に自分のエクストラデッキから特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2197.html",
       "japaneseTextVersion": "TF4",
@@ -93988,6 +94057,9 @@ window.catalogData = {
       "reading": "アーマード・ホワイトベア",
       "databaseKey": "Armored White Bear",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is Normal or Special Summoned while a Synchro Monster is on the field: You can target 1 Field Spell in your GY; add it to your hand. If this card is destroyed by battle and sent to the GY, or if this card in your possession is destroyed by an opponent's card effect and sent to your GY: You can Special Summon 1 Level 4 or lower Beast monster from your Deck or GY, except \"Armored White Bear\". You can only use each effect of \"Armored White Bear\" once per turn.",
@@ -95294,6 +95366,9 @@ window.catalogData = {
       "name": "Synchro Monument",
       "japanese": "シンクロ・モニュメント",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Synchro_Monument",
       "enText": "Synchro Summons cannot be negated. Neither player can activate Spell/Trap Cards when a monster is Synchro Summoned.",
       "jaText": "このカードがフィールド上に存在する限り、シンクロ召喚は無効化されない。\nまた、お互いのプレイヤーはシンクロ召喚に成功した時、魔法・罠カードを発動する事はできない。",
@@ -95315,6 +95390,11 @@ window.catalogData = {
       "name": "Central Shield",
       "japanese": "集中防御盾",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に存在するモンスターにのみ装備可能。\n装備モンスター以外の自分フィールド上に存在するモンスターとの戦闘によって発生する自分への戦闘ダメージは０になる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2193.html",
       "japaneseTextVersion": "TF4",
@@ -95484,6 +95564,9 @@ window.catalogData = {
       "name": "Double Ripple",
       "japanese": "二重波紋",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Double_Ripple",
       "reading": "にじゅうはもん",
       "enText": "Send from your side of the field to the Graveyard 1 Tuner monster and 1 or more non-Tuner monsters whose combined Levels equal 7, then Special Summon from your Extra Deck 1 \"Power Tool Dragon\" and 1 \"Ancient Fairy Dragon\" in face-up Defense Position.",
@@ -95543,6 +95626,11 @@ window.catalogData = {
       "name": "Power Converter",
       "japanese": "パワー・コンバーター",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に存在するモンスターにのみ装備可能。\n１ターンに１度、自分のメインフェイズ１で装備モンスターの攻撃力の半分だけ自分のライフポイントを回復し、装備モンスターの攻撃力をエンドフェイズ時まで０にする事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2299.html",
       "japaneseTextVersion": "TF4",
@@ -95601,7 +95689,10 @@ window.catalogData = {
       "japanese": "ブレイク・ドロー",
       "reading": "ブレイク・ドロー",
       "databaseKey": "Break! Draw!",
-      "artwork": "63851864"
+      "artwork": "63851864",
+      "tfOriginalGames": [
+        "tf4"
+      ]
     },
     {
       "id": "p45-card-80",
@@ -95614,6 +95705,11 @@ window.catalogData = {
       "name": "Pain to Power",
       "japanese": "Ｐａｉｎ ｔｏ Ｐｏｗｅｒ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "装備モンスター以外の自分フィールド上に存在するモンスターの攻撃によって自分が戦闘ダメージを受けた時、装備モンスターの攻撃力をエンドフェイズ時まで、その時に受けたダメージの数値分アップする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2189.html",
       "japaneseTextVersion": "TF4",
@@ -95967,6 +96063,9 @@ window.catalogData = {
       "reading": "テックジーナス　ギア・ゾンビ",
       "databaseKey": "T.G. Gear Zombie",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can target 1 \"T.G.\" monster you control; Special Summon this card from your hand, then the targeted monster loses 1000 ATK. You can only use this effect of \"T.G. Gear Zombie\" once per turn.",
@@ -96007,7 +96106,10 @@ window.catalogData = {
       },
       "firstPaperRelease": "2011-02-11",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9487&request_locale=en",
-      "artwork": "64910482"
+      "artwork": "64910482",
+      "tfOriginalGames": [
+        "tf5"
+      ]
     },
     {
       "id": "card-9489",
@@ -96058,7 +96160,10 @@ window.catalogData = {
       },
       "firstPaperRelease": "2011-02-11",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9488&request_locale=en",
-      "artwork": "1315120"
+      "artwork": "1315120",
+      "tfOriginalGames": [
+        "tf5"
+      ]
     },
     {
       "id": "card-14560-game",
@@ -96080,6 +96185,9 @@ window.catalogData = {
       "reading": "テックジーナス　ドリル・フィッシュ",
       "databaseKey": "T.G. Drill Fish",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "This card can attack directly. You can only use each of the following effects of \"T.G. Drill Fish\" once per turn.\n● If all monsters you control are \"T.G.\" monsters (min. 1): You can Special Summon this card from your hand.\n● When a \"T.G.\" monster you control inflicts battle damage to your opponent: You can target 1 monster your opponent controls; destroy it.",
         "ja": "このカード名の①③の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドのモンスターが「TG」モンスターのみの場合に発動できる。このカードを手札から特殊召喚する。②：このカードは直接攻撃できる。③：自分の「TG」モンスターが相手に戦闘ダメージを与えた時、相手フィールドのモンスター１体を対象として発動できる。そのモンスターを破壊する。"
@@ -96112,6 +96220,9 @@ window.catalogData = {
       "reading": "テックジーナス　メタル・スケルトン",
       "databaseKey": "T.G. Metal Skeleton",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "If a monster(s) on the field is destroyed by battle or an opponent's card effect: You can Special Summon this card from your hand. If a \"T.G.\" monster(s) you control would be destroyed by battle or card effect, you can banish this card from your field or GY instead. You can only use each effect of \"T.G. Metal Skeleton\" once per turn.",
         "ja": "このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：フィールドのモンスターが戦闘または相手の効果で破壊された場合に発動できる。このカードを手札から特殊召喚する。②：自分フィールドの「TG」モンスターが戦闘・効果で破壊される場合、代わりにフィールド・墓地のこのカードを除外できる。"
@@ -96150,7 +96261,10 @@ window.catalogData = {
       },
       "firstPaperRelease": "2011-02-11",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9492&request_locale=en",
-      "artwork": "36687247"
+      "artwork": "36687247",
+      "tfOriginalGames": [
+        "tf5"
+      ]
     },
     {
       "id": "card-9491-game",
@@ -96178,7 +96292,10 @@ window.catalogData = {
       },
       "firstPaperRelease": "2011-02-11",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9491&request_locale=en",
-      "artwork": "293542"
+      "artwork": "293542",
+      "tfOriginalGames": [
+        "tf5"
+      ]
     },
     {
       "id": "card-6307",
@@ -96227,7 +96344,10 @@ window.catalogData = {
       },
       "firstPaperRelease": "2011-02-11",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9493&request_locale=en",
-      "artwork": "63676256"
+      "artwork": "63676256",
+      "tfOriginalGames": [
+        "tf5"
+      ]
     },
     {
       "id": "card-9434",
@@ -96437,7 +96557,10 @@ window.catalogData = {
       },
       "firstPaperRelease": "2011-02-11",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9512&request_locale=en",
-      "artwork": "24943456"
+      "artwork": "24943456",
+      "tfOriginalGames": [
+        "tf5"
+      ]
     },
     {
       "id": "card-9513-game",
@@ -96465,7 +96588,10 @@ window.catalogData = {
       },
       "firstPaperRelease": "2011-02-11",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9513&request_locale=en",
-      "artwork": "51447164"
+      "artwork": "51447164",
+      "tfOriginalGames": [
+        "tf5"
+      ]
     },
     {
       "id": "card-9510",
@@ -96516,7 +96642,10 @@ window.catalogData = {
       },
       "firstPaperRelease": "2011-02-11",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9511&request_locale=en",
-      "artwork": "98558751"
+      "artwork": "98558751",
+      "tfOriginalGames": [
+        "tf5"
+      ]
     },
     {
       "id": "card-9525",
@@ -96583,6 +96712,10 @@ window.catalogData = {
       "name": "Double Type Rescue",
       "japanese": "ダブル・タイプ・レスキュー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に２種類以上の種族のモンスターが表側表示で存在し、相手フィールド上に存在するモンスターの数が自分フィールド上に存在するモンスターより多い場合に発動する事ができる。\n自分の墓地に存在するモンスター１体を選択して特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2633.html",
       "japaneseTextVersion": "TF5",
@@ -96727,6 +96860,10 @@ window.catalogData = {
       "name": "Infernity Zero",
       "japanese": "インフェルニティ・ゼロ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは通常召喚できない。\n自分のライフポイントが２０００以下の場合に相手がダメージを与える魔法・罠・効果モンスターの効果を発動した時、このカード以外の手札を全て捨てる事でのみ、このカードを手札から特殊召喚する事ができる。\nこのカードが自分フィールド上に表側表示で存在する限り、自分はライフポイントが０でもデュエルに敗北しない。\n自分の手札が０枚の場合、このカードは戦闘では破壊されない。\n自分がダメージを受ける度に、このカードにデスカウンターを１つ置く。\nこのカードにデスカウンターが３つ以上乗っている場合、このカードを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2542.html",
       "japaneseTextVersion": "TF5",
@@ -96782,6 +96919,10 @@ window.catalogData = {
       "japanese": "インフェルニティ・デス・ガンマン",
       "reading": "インフェルニティ・デス・ガンマン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "During your Main Phase: You can Special Summon 1 Fiend monster from your hand. If you have no cards in your hand (Quick Effect): You can banish this card from your GY; your opponent chooses 1 of these effects for you to apply.\n● Reveal the top card of your Deck, and if it is a monster, your opponent takes any effect damage you would have taken this turn instead. If it isn't, you take 4000 damage.\n● You take no effect damage this turn.\nYou can only use each effect of \"Infernity Doom Slinger\" once per turn.",
@@ -97206,6 +97347,11 @@ window.catalogData = {
       "japanese": "DTナイトメア・ハンド",
       "reading": "ダークチューナーナイトメア・ハンド",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can reveal this card in your hand; immediately after this effect resolves, Normal Summon 1 \"Dark Tuner\" monster. You can only use this effect of \"Dark Tuner Nightmare Hand\" once per turn. If this card is Normal Summoned: You can Special Summon 1 Level 2 or lower monster from your hand. Once per turn, if you control this Normal Summoned/Set card: You can Tribute both this face-up card and 1 face-up non-Tuner with a lower Level, and if you do, Special Summon 1 Synchro Monster from your Extra Deck with a Level equal to the difference in Levels of those monsters (this is treated as a Synchro Summon).",
@@ -97919,6 +98065,9 @@ window.catalogData = {
       "reading": "きょくせいじゃりゅうヨルムンガンド",
       "databaseKey": "Jormungardr the Nordic Serpent",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Cannot be Normal Summoned/Set. If an \"Aesir\" monster is on the field, you can Special Summon this card (from your hand) to your opponent's side of the field in Defense Position. If an \"Aesir\" monster is not on the field, destroy this card. If this face-up Defense Position card you control is changed to face-up Attack Position: Take 3000 damage. This effect can only be used once while this card is face-up on the field.",
@@ -97953,6 +98102,9 @@ window.catalogData = {
       "reading": "きょくせいじゃろうフェンリル",
       "databaseKey": "Fenrir the Nordic Wolf",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Cannot be Normal Summoned/Set. During your Main Phase 2, if an \"Aesir\" monster is on the field, you can Special Summon this card (from your hand) to your opponent's side of the field in Defense Position. If an \"Aesir\" monster is not on the field, destroy this card. At the start of your Battle Phase: Change all Defense Position monsters you control to face-up Attack Position. Both players take any battle damage from attacks involving this card.",
@@ -98293,6 +98445,10 @@ window.catalogData = {
       "name": "Hook the Hidden Knight",
       "japanese": "ヒドゥン・ナイト－フック－",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に表側攻撃表示で存在するこのカードが攻撃対象に選択された時、このカードと攻撃モンスター１体を守備表示にする。\nこのカードの表示形式が攻撃表示から表側守備表示に変更された時、相手ライフに８００ポイントダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2557.html",
       "japaneseTextVersion": "TF5",
@@ -98530,6 +98686,9 @@ window.catalogData = {
       "name": "Gjallarhorn",
       "japanese": "ギャラルホルン",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Gjallarhorn",
       "enText": "This card can only be activated from the Graveyard. Target 1 \"Aesir\" monster you control; this turn, it is unaffected by the effects of other Spell/Trap Cards. After activation, place this card face-up in your Spell & Trap Zone. During your 3rd End Phase after activation: Inflict damage to your opponent equal to the combined ATK of all monsters you control, and if you do, banish this card and all monsters you control.",
       "jaText": "このカードは墓地からしか発動できない。\n自分フィールド上に表側表示で存在する｢極神｣と名のついたモンスター1体を選択して墓地から発動する事ができる。\nこのターン選択したモンスターはこのカード以外の魔法・罠の効果を受けない。\n発動後このカードを墓地から表側表示で自分の魔法＆罠カードゾーンに置く。\nまた、3回目の自分のエンドフェイズ時に自分フィールド上に表側表示で存在する全てのモンスターの攻撃力の合計分のダメージを相手ライフに与え、このカードと自分フィールド上に存在するモンスターを全てゲームから除外する。",
@@ -98615,6 +98774,9 @@ window.catalogData = {
       "name": "Thousand Crisscross",
       "japanese": "サウザンド・クロス",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Thousand_Crisscross",
       "enText": "Activate only when your Life Points become less than 2000. Your Life Points become 2000. After this effect is used 3 times, destroy this card.",
       "gameArtworkSource": "https://yugioh.fandom.com/wiki/File:ThousandCrisscross-TF06-JP-VG.png",
@@ -98637,6 +98799,9 @@ window.catalogData = {
       "name": "Dimension Equilibrium",
       "japanese": "次元均衡",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Dimension_Equilibrium",
       "reading": "じげんきんこう",
       "enText": "If a Beast-Type monster you control is destroyed by battle with an opponent's attacking monster and sent to the Graveyard: Special Summon the destroyed monster, and if you do, banish the attacking monster.",
@@ -98661,6 +98826,9 @@ window.catalogData = {
       "name": "Beast Burian Ritual",
       "japanese": "神事の獣葬",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Beast_Burial_Ritual",
       "reading": "しんじのじゅうそう",
       "enText": "Target 1 Beast-Type monster you control; destroy that target, and if you do, draw 2 cards during the next Standby Phase.",
@@ -98683,6 +98851,9 @@ window.catalogData = {
       "name": "Tuning Collapse",
       "japanese": "調律崩壊",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Tuning_Collapse",
       "reading": "ちょうりつほうかい",
       "enText": "When a Synchro Monster(s) your opponent controls is destroyed by battle or card effect and sent to the Graveyard: Target 1 of those monsters; send a number of cards from the top of your opponent's Deck to the Graveyard equal to the Level of that target.",
@@ -98705,6 +98876,9 @@ window.catalogData = {
       "name": "Destruction Trigger",
       "japanese": "デストラクション・トリガー",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Destruction_Trigger",
       "enText": "When a card you control is destroyed by a card effect: Send the top 5 cards of your opponent's Deck to the Graveyard.",
       "jaText": "自分フィールド上に存在するカードがカードの効果によって破壊された時に発動する事ができる。\n相手のデッキの上からカードを5枚墓地へ送る。",
@@ -98790,6 +98964,9 @@ window.catalogData = {
       "name": "Superficial Peace",
       "japanese": "表層の平和",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Superficial_Peace",
       "reading": "ひょうそうのへいわ",
       "enText": "During this turn, monsters cannot be destroyed by battle. During this turn, when a monster you control inflicts Battle Damage to your opponent, target and destroy 1 Spell/Trap Card your opponent controls.",
@@ -98908,6 +99085,11 @@ window.catalogData = {
       "reading": "アサルト・ガンドッグ",
       "databaseKey": "Assault Dog",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When this card is destroyed by battle and sent to the GY: You can Special Summon any number of \"Assault Dog\" from your Deck.",
@@ -98940,6 +99122,11 @@ window.catalogData = {
       "reading": "アショカ・ピラー",
       "databaseKey": "Ashoka Pillar",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is Summoned: You can add 1 Equip Spell from your Deck to your hand, then if this card is in Attack Position, change it to Defense Position. You can only use this effect of \"Ashoka Pillar\" once per turn. If this card is destroyed by battle or card effect: Take 2000 damage.",
@@ -99014,6 +99201,11 @@ window.catalogData = {
       "name": "Giant Ushi Oni",
       "japanese": "大牛鬼",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは自分フィールド上に存在する「牛鬼」１体をリリースし、手札から特殊召喚する事ができる。\nこのカードが戦闘によって相手モンスターを破壊した場合、もう１度だけ続けて攻撃する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2473.html",
       "japaneseTextVersion": "TF4",
@@ -99046,6 +99238,11 @@ window.catalogData = {
       "reading": "カブレラストーン",
       "databaseKey": "Cabrera Stone",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is Summoned: You can add 1 \"Triangle O\" from your Deck to your hand, then if this card is in Attack Position, change it to Defense Position. You can only use this effect of \"Cabrera Stone\" once per turn. If this card is destroyed by battle or card effect: Take 1000 damage.",
@@ -99071,6 +99268,11 @@ window.catalogData = {
       "name": "Gate Defender",
       "japanese": "ゲート・ディフェンダー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "１ターンに１度、相手モンスターの攻撃宣言時に相手モンスター１体の攻撃を無効にする事ができる。\n自分フィールド上に他のモンスターが存在する限り、相手はこのカードを攻撃対象に選択する事はできない。\n自分フィールド上に存在するモンスターが戦闘によって破壊された場合、自分フィールド上に表側表示で存在するこのカードを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2167.html",
       "japaneseTextVersion": "TF4",
@@ -99253,6 +99455,10 @@ window.catalogData = {
       "name": "Toichi the Nefarious Debt Collector",
       "japanese": "地獄徴収官トイチ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "１ターンに１度、フィールド上に存在する「ローントークン」１体につき１０００ポイントダメージを相手ライフに与える事ができる。\nこのカードはフィールド上に「ローントークン」が存在する限り、戦闘では破壊されない。\n「地獄徴収官トイチ」は自分フィールド上に１体しか表側表示で存在できない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2559.html",
       "japaneseTextVersion": "TF5",
@@ -99329,6 +99535,11 @@ window.catalogData = {
       "reading": "すいしょうドクロ",
       "databaseKey": "Crystal Skull",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is Summoned: Take 1000 damage, then change this card to Defense Position. During the End Phase, if you did not take effect damage this turn: You can either add to your hand or Special Summon 1 Rock monster with 0 ATK from your Deck. You can only use this effect of \"Crystal Skull\" once per turn.",
@@ -99787,6 +99998,11 @@ window.catalogData = {
       "name": "Masked Knight LV3",
       "japanese": "マスクド・ナイト ＬＶ３",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分のスタンバイフェイズ時、フィールド上に表側表示で存在するこのカードを墓地へ送る事で、自分の手札またはデッキから「マスクド・ナイト ＬＶ５」１体を特殊召喚する。\n１ターンに１度、自分のメインフェイズ時に相手ライフに４００ポイントダメージを与える事ができる。\nこの効果を発動するターン、このカードは攻撃する事ができない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2151.html",
       "japaneseTextVersion": "TF4",
@@ -99812,6 +100028,11 @@ window.catalogData = {
       "name": "Masked Knight LV5",
       "japanese": "マスクド・ナイト ＬＶ５",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分のスタンバイフェイズ時、フィールド上に表側表示で存在するこのカードを墓地へ送る事で、自分の手札またはデッキから「マスクド・ナイト ＬＶ７」１体を特殊召喚する（召喚・特殊召喚・リバースしたターンを除く）。\n１ターンに１度、自分のメインフェイズ時に相手ライフに１０００ポイントダメージを与える事ができる。\nこの効果を発動するターン、このカードは攻撃する事ができない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2150.html",
       "japaneseTextVersion": "TF4",
@@ -99837,6 +100058,11 @@ window.catalogData = {
       "name": "Masked Knight LV7",
       "japanese": "マスクド・ナイト ＬＶ７",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは通常召喚できない。\n「マスクド・ナイト ＬＶ５」の効果でのみ特殊召喚する事ができる。\n１ターンに１度、自分のメインフェイズ時に相手ライフに１５００ポイントダメージを与える事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2149.html",
       "japaneseTextVersion": "TF4",
@@ -99972,6 +100198,10 @@ window.catalogData = {
       "name": "Hidden Passage",
       "japanese": "隠し通路",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手フィールド上に表側表示で存在する攻撃力が一番低いモンスターよりも攻撃力の低い自分フィールド上に存在するレベル２以下の魔法使い族モンスターは相手プレイヤーに直接攻撃する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/3173.html",
       "japaneseTextVersion": "TF5",
@@ -99992,6 +100222,10 @@ window.catalogData = {
       "name": "Jester's Panic",
       "japanese": "ジェスターズ・パニック",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手の魔法＆罠カードゾーンにセットされたカード１枚を選択して確認する。\n自分の手札から同じ種類のカードを相手に見せて、選択したカードを破壊する事ができる。\nこの効果でカードを破壊した場合、自分フィールド上に存在するレベル２以下の魔法使い族モンスターはこのターン相手プレイヤーに直接攻撃する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2835.html",
       "japaneseTextVersion": "TF5",
@@ -100046,6 +100280,10 @@ window.catalogData = {
       "name": "Card of Distrain",
       "japanese": "ディストレイン・カード",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手の魔法＆罠カードゾーンにセットされたカードが２枚以上存在する場合、その内１枚を選択して発動する事ができる。\n選択したカードはこのターン発動する事ができない。\nまた、このターン相手が残りのセットされたカードを発動する度に相手ライフに８００ポイントダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/3174.html",
       "japaneseTextVersion": "TF5",
@@ -100070,6 +100308,11 @@ window.catalogData = {
       "reading": "トライアングル－オー",
       "databaseKey": "Triangle O",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If you control \"Crystal Skull\", \"Ashoka Pillar\", and \"Cabrera Stone\": Destroy all cards on the field, also for the rest of this turn, your opponent takes any effect damage you would have taken instead. You can banish this card from your GY, then target 1 each of \"Crystal Skull\", \"Ashoka Pillar\", and \"Cabrera Stone\" in your GY; shuffle them into the Deck, then draw 3 cards. You can only use 1 \"Triangle O\" effect per turn, and only once that turn.",
@@ -100165,6 +100408,11 @@ window.catalogData = {
       "reading": "ギャクタン",
       "databaseKey": "Wiretap",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When a Trap is activated: Negate the activation, and if you do, shuffle that card into the Deck.",
@@ -100245,6 +100493,11 @@ window.catalogData = {
       "name": "Chariot Pile",
       "japanese": "チャリオット・パイル",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "１ターンに１度、自分のメインフェイズ時に相手ライフに３００ポイントダメージを与える事ができる。\nまた、１ターンに１度、相手が直接攻撃を宣言した時、８００ライフポイントを払う事でその攻撃モンスター１体を破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2205.html",
       "japaneseTextVersion": "TF4",
@@ -100265,6 +100518,10 @@ window.catalogData = {
       "name": "Tuning Barrier",
       "japanese": "チューニング・バリア",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上・墓地にチューナーが存在するプレイヤーは攻撃宣言する事ができない。\nフィールド上に表側表示で存在するこのカードは手札に戻す事はできない。\n発動後３回目の自分のエンドフェイズ時にこのカードを墓地へ送る。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/3176.html",
       "japaneseTextVersion": "TF5",
@@ -100285,6 +100542,11 @@ window.catalogData = {
       "name": "Discord Counter",
       "japanese": "ディスコード・カウンター",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手がシンクロモンスターのシンクロ召喚に成功した時に発動する事ができる。\nそのモンスター１体をエクストラデッキに戻す。\nさらに、そのモンスターのシンクロ召喚に使用したモンスター一組を相手の墓地から相手フィールド上に特殊召喚する。\n相手は次の相手ターンのエンドフェイズ時までモンスターを召喚・反転召喚・特殊召喚する事はできない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2200.html",
       "japaneseTextVersion": "TF4",
@@ -100305,6 +100567,11 @@ window.catalogData = {
       "name": "Defender's Mind",
       "japanese": "ディフェンダーズ・マインド",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードはメインフェイズ時にしか発動できない。\n自分フィールド上に表側表示で存在するモンスターはすべて守備表示になる。\nまた、自分フィールド上に表側守備表示で存在するモンスターは守備力が倍になり、攻撃表示にする事ができない。\n「ディフェンダーズ・マインド」は、自分フィールド上に１枚しか表側表示で存在できない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2203.html",
       "japaneseTextVersion": "TF4",
@@ -100325,6 +100592,10 @@ window.catalogData = {
       "name": "Final Penalty",
       "japanese": "デス・ペナルティ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に存在する悪魔族モンスターが相手モンスターの攻撃によって破壊され墓地へ送られた時に発動する事ができる。\nそのモンスターの攻撃力分のダメージを相手ライフに与える。\nその後、攻撃モンスターを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2832.html",
       "japaneseTextVersion": "TF5",
@@ -100365,6 +100636,11 @@ window.catalogData = {
       "name": "Terminal Countdown",
       "japanese": "ファイナル・カウントダウン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードがフィールド上に表側表示で存在する限り、自分は魔法・罠カードを発動できない。\n相手のエンドフェイズ時に１度、自分のデッキから魔法または罠カード１枚を選択し、お互いに確認して自分の魔法＆罠ゾーンにセットする事ができる。\n自分のメインフェイズ時に自分フィールド上に存在するこのカードと、このカードの効果でセットした魔法・罠カードを全て墓地へ送る事で、墓地へ送った数によって以下の数値分のダメージを相手ライフに与える。\n● ２枚：５００ポイント\n● ３枚：１５００ポイント\n● ４枚：３０００ポイント\n● ５枚：６０００ポイント",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2201.html",
       "japaneseTextVersion": "TF4",
@@ -100437,6 +100713,10 @@ window.catalogData = {
       "name": "Cinematic Barricade",
       "japanese": "ヘル・バリケード",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手がモンスターの召喚に成功した時に発動する事ができる。\nこのターン相手フィールド上に表側表示で存在するレベル４以下のモンスターは攻撃宣言をする事ができない。\nこのターンのエンドフェイズ時に相手フィールド上に表側表示で存在するレベル４以下のモンスター１体につき、５００ポイントダメージを相手ライフに与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/3175.html",
       "japaneseTextVersion": "TF5",
@@ -100457,6 +100737,10 @@ window.catalogData = {
       "name": "Endless Loan",
       "japanese": "無限ローン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手が「ローントークン」以外のモンスターの召喚・特殊召喚に成功した時、相手フィールド上に「ローントークン」（岩石族・光・星１・攻／守０）１体を守備表示で特殊召喚する。\nこのトークンはリリースする事ができず、シンクロ素材とする事もできない。\n相手ターンのメインフェイズ時、相手は手札を１枚墓地へ送る事で、フィールド上に存在する「ローントークン」１体を破壊する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2725.html",
       "japaneseTextVersion": "TF5",
@@ -100494,6 +100778,10 @@ window.catalogData = {
       "name": "Late Penalty",
       "japanese": "レイト・ペナルティ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手のスタンバイフェイズ開始時に自分フィールド上にレベル２以下の魔法使い族モンスターが表側表示で存在し、相手フィールド上にモンスターが存在しなかった場合、このターン相手のバトルフェイズをスキップする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/3177.html",
       "japaneseTextVersion": "TF5",
@@ -100523,6 +100811,11 @@ window.catalogData = {
       "reading": "うらないまじょ　アンちゃん",
       "databaseKey": "Fortune Fairy Ann",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When you draw this card: You can reveal it; Special Summon it from your hand. If this card is Special Summoned from the hand: You can banish 1 Spellcaster monster from your Deck. You can only use each effect of \"Fortune Fairy Ann\" once per turn.",
@@ -100560,6 +100853,11 @@ window.catalogData = {
       "reading": "うらないまじょ　エンちゃん",
       "databaseKey": "Fortune Fairy En",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When you draw this card: You can reveal it; Special Summon it from your hand. If this card is Special Summoned from the hand: You can target 1 Set card your opponent controls; destroy it. You can only use each effect of \"Fortune Fairy En\" once per turn.",
@@ -100597,6 +100895,11 @@ window.catalogData = {
       "reading": "うらないまじょ　スィーちゃん",
       "databaseKey": "Fortune Fairy Swee",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When you draw this card: You can reveal it; Special Summon it from your hand. If this card is Special Summoned from the hand: You can target 1 other face-up monster on the field; banish it until the Standby Phase of your next turn. You can only use each effect of \"Fortune Fairy Swee\" once per turn.",
@@ -100634,6 +100937,11 @@ window.catalogData = {
       "reading": "うらないまじょ　チーちゃん",
       "databaseKey": "Fortune Fairy Chee",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When you draw this card: You can reveal it; Special Summon it from your hand. If this card is Special Summoned from the hand: You can make each player draw 1 card. You can only use each effect of \"Fortune Fairy Chee\" once per turn.",
@@ -100671,6 +100979,11 @@ window.catalogData = {
       "reading": "うらないまじょ　ヒカリちゃん",
       "databaseKey": "Fortune Fairy Hikari",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When you draw this card: You can reveal it; Special Summon it from your hand. If this card is Special Summoned from the hand: You can target 1 monster you control; send it to the GY, and if you do, Special Summon 1 Level 1 Spellcaster monster from your Deck. You can only use each effect of \"Fortune Fairy Hikari\" once per turn.",
@@ -100708,6 +101021,11 @@ window.catalogData = {
       "reading": "うらないまじょ　フウちゃん",
       "databaseKey": "Fortune Fairy Hu",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When you draw this card: You can reveal it; Special Summon it from your hand. If this card is Special Summoned from the hand: You can target 1 of your banished Spellcaster monsters; add it to your hand. You can only use each effect of \"Fortune Fairy Hu\" once per turn.",
@@ -101218,6 +101536,10 @@ window.catalogData = {
       "reading": "せいきしのたてもち",
       "databaseKey": "Noble Knight's Shield-Bearer",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is Normal or Special Summoned: You can banish 1 LIGHT monster from your GY; draw 1 card. You can banish this card from your hand or field; add 1 Level 6 or lower WIND Beast monster from your Deck to your hand. You can only use 1 \"Noble Knight's Shield-Bearer\" effect per turn, and only once that turn.",
@@ -101252,6 +101574,10 @@ window.catalogData = {
       "reading": "せいきしのやりもち",
       "databaseKey": "Noble Knight's Spearholder",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is Normal or Special Summoned: You can target 1 Level 8 or lower monster you control; its name becomes \"Fleur Synchron\", also it is treated as a Tuner, until the End Phase. You can Tribute this card; add 1 Equip Spell from your Deck to your hand. You can only use each effect of \"Noble Knight's Spearholder\" once per turn.",
@@ -101466,6 +101792,10 @@ window.catalogData = {
       "reading": "はなきしだんのしゅんめ",
       "databaseKey": "Horse of the Floral Knights",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is Normal or Special Summoned: You can add 1 LIGHT \"Noble Knight\" monster from your Deck to your hand. You can only use this effect of \"Horse of the Floral Knights\" once per turn. Once per turn, during your Main Phase: You can Fusion Summon 1 Fusion Monster from your Extra Deck, using this card you control and other monsters from your hand or field as Fusion Material.",
@@ -101925,6 +102255,10 @@ window.catalogData = {
       "reading": "ケンタウルミナ",
       "databaseKey": "Centaur Mina",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "1 LIGHT Warrior monster + 1 Beast monster\nOnce per turn, during your turn, when your opponent activates a Trap Card (Quick Effect): You can negate the activation, and if you do, Set that card. You can only use each of the following effects of \"Centaur Mina\" once per turn. During your Main Phase: You can Special Summon 1 Level 2 or lower monster from your hand or GY. If this card is sent to the GY as Synchro Material for a WIND Warrior monster: You can destroy 1 face-up monster on the field.",
@@ -102114,6 +102448,11 @@ window.catalogData = {
       "reading": "うけいれがたいけっか",
       "databaseKey": "Unacceptable Result",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If you control a Spellcaster monster: Special Summon 1 \"Fortune Fairy\" monster from your hand.",
@@ -102141,6 +102480,9 @@ window.catalogData = {
       "reading": "エコール・ド・ゾーン",
       "databaseKey": "Ecole de Zone",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If the turn player Summons exactly 1 monster: Destroy it, and if you do, the controller of that monster Special Summons 1 \"Mask Token\" (Spellcaster/DARK/Level 1/ATK ?/DEF ?) to their field, which cannot attack directly, with ATK/DEF equal to what the destroyed monster had on the field. You can only use this effect of \"Ecole de Zone\" once per turn. If this face-up card leaves the field, destroy all \"Mask Tokens\" on the field.",
@@ -102168,6 +102510,11 @@ window.catalogData = {
       "reading": "こううんのまえがり",
       "databaseKey": "Lucky Loan",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Target 1 \"Fortune Fairy\" monster you control; Special Summon 1 Spellcaster monster from your hand or Deck, whose original Level is 1 lower than that monster's, also during your next turn after this card resolves, you cannot Normal or Special Summon monsters, except Spellcaster monsters. You can only activate 1 \"Lucky Loan\" per turn.",
@@ -102197,6 +102544,9 @@ window.catalogData = {
       "reading": "こんばくもん",
       "databaseKey": "Soul Binding Gate",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "To activate this card you must control no monsters, and a Set Spell/Trap(s) you control must have been destroyed by card effect this turn. During the Main Phase, if exactly 1 monster with less ATK than your LP is Summoned and you have \"Z-ONE\" in your GY: Destroy that monster, and if you do, take 800 damage, then inflict 800 damage to your opponent.",
@@ -102422,6 +102772,9 @@ window.catalogData = {
       "name": "Imitation",
       "japanese": "模倣－イミテーション",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Imitation",
       "reading": "もほう－イミテーション",
       "enText": "Target 1 Token Monster you control. Destroy the target, then Special Summon 1 \"Mask Token\" (Spellcaster-Type/DARK/Level 1/ATK ?/DEF ?) to your opponent's side of the field, whose ATK and DEF are the same as the destroyed Token. Inflict half the Special Summoned Token's ATK as damage to your opponent.",
@@ -102640,6 +102993,10 @@ window.catalogData = {
       "name": "Chain Close",
       "japanese": "チェーン・クローズ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に存在するカードが戦闘またはカードの効果によって破壊され墓地へ送られた時に発動できる。\n相手はエンドフェイズ時まで魔法・罠カードを発動することはできない。\nこのカードの発動に対して魔法・罠・効果モンスターの効果を発動することはできない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2831.html",
       "japaneseTextVersion": "TF5",
@@ -102736,6 +103093,9 @@ window.catalogData = {
       "name": "Fleur de Vertige",
       "japanese": "フルール・ド・ヴェルティージュ",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Fleur_de_Vertiges",
       "enText": "When a monster(s) is Special Summoned to your opponent's side of the field while there is a face-up Field Spell Card on the field: Banish 1 of those monsters.",
       "jaText": "フィールド上にフィールド魔法カードが表側表示で存在し、相手フィールド上にモンスターが特殊召喚された時に発動する事ができる。\nそのモンスター1体を選択してゲームから除外する。",
@@ -102757,6 +103117,10 @@ window.catalogData = {
       "name": "Floral Shield",
       "japanese": "フローラル・シールド",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手モンスターの攻撃宣言時に発動する事ができる。\n相手モンスター１体の攻撃を無効にし、自分のデッキからカードを１枚ドローする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2629.html",
       "japaneseTextVersion": "TF5",
@@ -102835,6 +103199,10 @@ window.catalogData = {
       "name": "For Our Dreams",
       "japanese": "理想のために",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に存在する戦士族モンスター１体をリリースし、自分フィールド上に表側表示で存在する戦士族モンスター１体を選択して発動する。\nそのモンスターはフィールド上に表側表示で存在する限り戦闘では破壊されない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2830.html",
       "japaneseTextVersion": "TF5",
@@ -102873,6 +103241,10 @@ window.catalogData = {
       "name": "Absurd Stealer",
       "japanese": "アブサード・スティーラー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードが召喚に成功した時、相手フィールド上に表側攻撃表示で存在するレベル４以下のモンスター１体を選択して発動する。\n選択したモンスターの攻撃力を半分にし、エンドフェイズ時までこのカードの攻撃力は選択したモンスターの守備力と同じ数値になる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2541.html",
       "japaneseTextVersion": "TF5",
@@ -102924,6 +103296,10 @@ window.catalogData = {
       "japanese": "機皇帝グランエル∞",
       "reading": "きこうていグランエルインフィニティ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "firstPaperRelease": "2010-08-21",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9265&request_locale=en",
       "version": "Game version",
@@ -102960,6 +103336,10 @@ window.catalogData = {
       "japanese": "機皇帝スキエル∞",
       "reading": "きこうていスキエルインフィニティ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "firstPaperRelease": "2010-08-20",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9266&request_locale=en",
       "version": "Game version",
@@ -102996,6 +103376,10 @@ window.catalogData = {
       "japanese": "機皇帝ワイゼル∞",
       "reading": "きこうていワイゼルインフィニティ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "firstPaperRelease": "2010-08-09",
       "publishedTextSource": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9264&request_locale=en",
       "version": "Game version",
@@ -103091,6 +103475,10 @@ window.catalogData = {
       "name": "Granel Attack",
       "japanese": "グランエルＡ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n自分フィールド上に存在する「∞」と名のついたモンスターが守備表示モンスターを攻撃した場合、そのモンスターはもう１度だけ続けて攻撃することができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2531.html",
       "japaneseTextVersion": "TF5",
@@ -103116,6 +103504,10 @@ window.catalogData = {
       "name": "Granel Guard",
       "japanese": "グランエルＧ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n自分フィールド上に存在するモンスターが攻撃対象に選択された時、このカードに攻撃対象を変更することができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2532.html",
       "japaneseTextVersion": "TF5",
@@ -103141,6 +103533,10 @@ window.catalogData = {
       "name": "Granel Carrier",
       "japanese": "グランエルＣ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n１ターンに１度だけ、自分フィールド上に存在するモンスターは戦闘では破壊されない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2533.html",
       "japaneseTextVersion": "TF5",
@@ -103166,6 +103562,10 @@ window.catalogData = {
       "name": "Granel Top",
       "japanese": "グランエルＴ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n１ターンに１度、相手フィールド上に表側表示で存在するモンスター１体を選択し、そのモンスターの効果をエンドフェイズ時まで無効にすることができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2530.html",
       "japaneseTextVersion": "TF5",
@@ -103191,6 +103591,10 @@ window.catalogData = {
       "name": "Grand Core",
       "japanese": "グランド・コア",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは１ターンに１度だけ、戦闘では破壊されない。\nこのカードがカードの効果によって破壊された時、自分フィールド上に存在するモンスターを全て破壊する。\nその後、自分の手札・デッキ・墓地から「機皇帝グランエル∞」「グランエルＴ」「グランエルＡ」「グランエルＧ」「グランエルＣ」をそれぞれ１体特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2514.html",
       "japaneseTextVersion": "TF5",
@@ -103225,6 +103629,9 @@ window.catalogData = {
       "reading": "じかいしんガブリオン",
       "databaseKey": "Gabrion, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. If you control no monsters, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. You take no battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled: Shuffle as many cards your opponent controls as possible into the Deck(s), then they draw cards equal to the number shuffled into their Main Deck. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
@@ -103260,6 +103667,9 @@ window.catalogData = {
       "reading": "じかいしんカミオン",
       "databaseKey": "Kamion, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. If you control no monsters, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. You take no battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled: Shuffle 1 card your opponent controls into the Deck, and if you do, inflict 500 damage to your opponent. Neither player can activate cards or effects in response to this effect's activation. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
         "ja": "このカードはデッキから特殊召喚できない。①：自分フィールドにモンスターが存在しない場合、このカードはリリースなしで召喚できる。②：このカードは戦闘・効果では破壊されず、このカードの戦闘で発生する自分への戦闘ダメージは０になる。③：このカードが戦闘を行ったバトルフェイズ終了時に発動する。相手フィールドのカード１枚を選んで持ち主のデッキに戻し、相手に５００ダメージを与える。この効果の発動に対してカードの効果は発動できない。④：自分スタンバイフェイズに発動する。このカードを持ち主のデッキに戻す。"
@@ -103291,6 +103701,9 @@ window.catalogData = {
       "reading": "じかいしんサディオン",
       "databaseKey": "Sadion, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. If you control no monsters, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. You take no battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled and your LP is less than 4000: Your LP becomes 4000. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
         "ja": "このカードはデッキから特殊召喚できない。①：自分フィールドにモンスターが存在しない場合、このカードはリリースなしで召喚できる。②：このカードは戦闘・効果では破壊されず、このカードの戦闘で発生する自分への戦闘ダメージは０になる。③：このカードが戦闘を行ったバトルフェイズ終了時、自分のLPが４０００より少ない場合に発動する。自分のLPは４０００になる。④：自分スタンバイフェイズに発動する。このカードを持ち主のデッキに戻す。"
@@ -103324,6 +103737,9 @@ window.catalogData = {
       "reading": "じかいしんザフィオン",
       "databaseKey": "Zaphion, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. If you control no monsters, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. You take no battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled: Shuffle all Spells and Traps your opponent controls into the Deck. If this card is sent from the field to the GY: You can draw 1 card. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
         "ja": "このカードはデッキから特殊召喚できない。①：自分フィールドにモンスターが存在しない場合、このカードはリリースなしで召喚できる。②：このカードは戦闘・効果では破壊されず、このカードの戦闘で発生する自分への戦闘ダメージは０になる。③：このカードが戦闘を行ったバトルフェイズ終了時に発動する。相手フィールドの魔法・罠カードを全てデッキに戻す。④：このカードがフィールドから墓地へ送られた場合に発動できる。自分はデッキから１枚ドローする。⑤：自分スタンバイフェイズに発動する。このカードを持ち主のデッキに戻す。"
@@ -103355,6 +103771,9 @@ window.catalogData = {
       "reading": "じかいしんサンダイオン",
       "databaseKey": "Sandaion, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. You can only control 1 \"Sandaion, the Timelord\". If only your opponent controls a monster, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. Neither player takes battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled: Inflict 2000 damage to your opponent. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
         "ja": "このカードはデッキから特殊召喚できない。①：「時械神サンダイオン」は自分フィールドに１体しか表側表示で存在できない。②：相手フィールドにのみモンスターが存在する場合、このカードはリリースなしで召喚できる。③：このカードは戦闘・効果では破壊されず、このカードの戦闘で発生するお互いの戦闘ダメージは０になる。④：このカードが戦闘を行ったバトルフェイズ終了時に発動する。相手に２０００ダメージを与える。⑤：自分スタンバイフェイズに発動する。このカードを持ち主のデッキに戻す。"
@@ -103388,6 +103807,9 @@ window.catalogData = {
       "reading": "じかいしんハイロン",
       "databaseKey": "Hailon, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. If you control no monsters, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. You take no battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled: If your LP is lower than your opponent's, inflict damage to your opponent equal to the difference. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
@@ -103423,6 +103845,9 @@ window.catalogData = {
       "reading": "じかいしんミチオン",
       "databaseKey": "Michion, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. If you control no monsters, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. You take no battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled: Halve your opponent's LP. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
@@ -103479,6 +103904,9 @@ window.catalogData = {
       "reading": "じかいしんラツィオン",
       "databaseKey": "Lazion, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. If you control no monsters, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. You take no battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled: Shuffle all cards from your opponent's GY into the Deck. Once per turn, if your opponent draws a card: Inflict 1000 damage to your opponent. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
         "ja": "このカードはデッキから特殊召喚できない。①：自分フィールドにモンスターが存在しない場合、このカードはリリースなしで召喚できる。②：このカードは戦闘・効果では破壊されず、このカードの戦闘で発生する自分への戦闘ダメージは０になる。③：このカードが戦闘を行ったバトルフェイズ終了時に発動する。相手の墓地のカードを全てデッキに戻す。④：１ターンに１度、相手がドローした場合に発動する。相手に１０００ダメージを与える。⑤：自分スタンバイフェイズに発動する。このカードを持ち主のデッキに戻す。"
@@ -103510,6 +103938,9 @@ window.catalogData = {
       "reading": "じかいしんラフィオン",
       "databaseKey": "Raphion, the Timelord",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Cannot be Special Summoned from the Deck. If you control no monsters, you can Normal Summon this card without Tributing. Cannot be destroyed by battle or card effects. You take no battle damage from attacks involving this card. At the end of the Battle Phase, if this card battled: Inflict damage to your opponent equal to the ATK of 1 monster your opponent controls that battled this card this turn. Once per turn, during your Standby Phase: Shuffle this card into the Deck.",
@@ -103538,6 +103969,9 @@ window.catalogData = {
       "name": "Temporal Machine Angel",
       "japanese": "時械天使",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Time_Angel",
       "reading": "じかいてんし",
       "enText": "When this face-up Attack Position card on the field is destroyed by battle and sent to the Graveyard, return all monsters on the field to the hand.",
@@ -103574,6 +104008,9 @@ window.catalogData = {
       "reading": "じかいみこ",
       "databaseKey": "Time Maiden",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedText": {
         "en": "If you control no monsters, you can Special Summon this card (from your hand). This card can be treated as 2 Tributes for the Tribute Summon of a \"Timelord\" monster. You can Tribute this card; add 1 \"Timelord\" monster with 0 ATK from your Deck to your hand. You can banish this card from your GY; Special Summon 1 \"Timelord\" monster with 0 ATK from your Deck, ignoring its Summoning conditions. You cannot Special Summon other monsters during the turn you activate this effect.",
         "ja": "①：自分フィールドにモンスターが存在しない場合、このカードは手札から特殊召喚できる。②：「時械神」モンスターをアドバンス召喚する場合、このカードは２体分のリリースにできる。③：このカードをリリースして発動できる。デッキから攻撃力０の「時械神」モンスター１体を手札に加える。④：墓地のこのカードを除外して発動できる。デッキから攻撃力０の「時械神」モンスター１体を召喚条件を無視して特殊召喚する。この効果を発動するターン、自分はこの効果以外ではモンスターを特殊召喚できない。"
@@ -103759,6 +104196,10 @@ window.catalogData = {
       "name": "Sky Core",
       "japanese": "スカイ・コア",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは１ターンに１度だけ、戦闘では破壊されない。\nこのカードがカードの効果によって破壊された時、自分フィールド上に存在するモンスターを全て破壊する。\nその後、自分の手札・デッキ・墓地から「機皇帝スキエル∞」「スキエルＴ」「スキエルＡ」「スキエルＧ」「スキエルＣ」をそれぞれ１体特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2513.html",
       "japaneseTextVersion": "TF5",
@@ -103784,6 +104225,10 @@ window.catalogData = {
       "name": "Skiel Attack",
       "japanese": "スキエルＡ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2522.html",
       "japaneseTextVersion": "TF5",
@@ -103809,6 +104254,10 @@ window.catalogData = {
       "name": "Skiel Attack 3",
       "japanese": "スキエルＡ３",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは自分フィールド上に存在する「スキエルＡ」１体をリリースし、手札から特殊召喚することができる。\nフィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n１ターンに１度、自分のメインフェイズ時に自分フィールド上に表側表示で存在するモンスター１体を選択して発動することができる。\n選択したモンスターはエンドフェイズ時まで攻撃力が半分になり、このターン相手プレイヤーに直接攻撃することができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2526.html",
       "japaneseTextVersion": "TF5",
@@ -103834,6 +104283,10 @@ window.catalogData = {
       "name": "Skiel Attack 5",
       "japanese": "スキエルＡ５",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは通常召喚できない。\n自分フィールド上に存在する「スキエルＡ３」１体をリリースした場合に特殊召喚することができる。\nフィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\nこのカードがフィールド上に表側表示で存在する限り、自分フィールド上に存在するモンスターは相手プレイヤーに直接攻撃することができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2528.html",
       "japaneseTextVersion": "TF5",
@@ -103859,6 +104312,10 @@ window.catalogData = {
       "name": "Skiel Guard",
       "japanese": "スキエルＧ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n１ターンに１度、自分フィールド上に存在するモンスターが攻撃対象に選択された時、その攻撃を無効にすることができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2524.html",
       "japaneseTextVersion": "TF5",
@@ -103884,6 +104341,10 @@ window.catalogData = {
       "name": "Skiel Carrier",
       "japanese": "スキエルＣ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2525.html",
       "japaneseTextVersion": "TF5",
@@ -103909,6 +104370,10 @@ window.catalogData = {
       "name": "Skiel Carrier 3",
       "japanese": "スキエルＣ３",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは自分フィールド上に存在する「スキエルＣ」１体をリリースし、手札から特殊召喚することができる。\nフィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n1ターンに1度自分フィールド上に存在するモンスターが攻撃対象に選択された時、その攻撃を無効にすることができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2527.html",
       "japaneseTextVersion": "TF5",
@@ -103934,6 +104399,10 @@ window.catalogData = {
       "name": "Skiel Carrier 5",
       "japanese": "スキエルＣ５",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは通常召喚できない。\n自分フィールド上に存在する「スキエルＣ３」１体をリリースした場合に特殊召喚することができる。\nフィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n１ターンに１度、自分フィールド上に存在するモンスターが攻撃対象に選択された時、その攻撃を無効にすることができる。\n自分フィールド上に存在するモンスターが戦闘によって相手モンスターを破壊し墓地へ送った時、相手ライフに３００ポイントダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2529.html",
       "japaneseTextVersion": "TF5",
@@ -103959,6 +104428,10 @@ window.catalogData = {
       "name": "Skiel Top",
       "japanese": "スキエルＴ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2523.html",
       "japaneseTextVersion": "TF5",
@@ -103984,6 +104457,10 @@ window.catalogData = {
       "name": "Wize Core",
       "japanese": "ワイズ・コア",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは１ターンに１度だけ、戦闘では破壊されない。\nこのカードがカードの効果によって破壊された時、自分フィールド上に存在するモンスターを全て破壊する。\nその後、自分の手札・デッキ・墓地から「機皇帝ワイゼル∞」「ワイゼルＴ」「ワイゼルＡ」「ワイゼルＧ」「ワイゼルＣ」をそれぞれ１体特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2512.html",
       "japaneseTextVersion": "TF5",
@@ -104009,6 +104486,10 @@ window.catalogData = {
       "name": "Wisel Attack",
       "japanese": "ワイゼルＡ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2515.html",
       "japaneseTextVersion": "TF5",
@@ -104034,6 +104515,10 @@ window.catalogData = {
       "name": "Wisel Attack 3",
       "japanese": "ワイゼルＡ３",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは自分フィールド上に存在する「ワイゼルＡ」１体をリリースし、手札から特殊召喚することができる。\nフィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n自分フィールド上に存在する「∞」と名のついたモンスターが守備表示モンスターを攻撃したとき、その守備力を攻撃力が超えていれば、その数値だけ相手ライフに戦闘ダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2519.html",
       "japaneseTextVersion": "TF5",
@@ -104059,6 +104544,10 @@ window.catalogData = {
       "name": "Wisel Guard",
       "japanese": "ワイゼルＧ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n自分フィールド上に存在するモンスターが攻撃対象に選択された時、このカードに攻撃対象を変更することができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2517.html",
       "japaneseTextVersion": "TF5",
@@ -104084,6 +104573,10 @@ window.catalogData = {
       "name": "Wisel Guard 3",
       "japanese": "ワイゼルＧ３",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは自分フィールド上に存在する「ワイゼルＧ」１体をリリースし、手札から特殊召喚することができる。\nフィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n自分フィールド上に存在するモンスターが攻撃対象に選択された時、このカードに攻撃対象を変更することができる。\nこのカードは１ターンに１度だけ、戦闘では破壊されない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2520.html",
       "japaneseTextVersion": "TF5",
@@ -104109,6 +104602,10 @@ window.catalogData = {
       "name": "Wisel Carrier",
       "japanese": "ワイゼルＣ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\nこのカードは相手のカードの効果では破壊されない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2518.html",
       "japaneseTextVersion": "TF5",
@@ -104134,6 +104631,10 @@ window.catalogData = {
       "name": "Wisel Top",
       "japanese": "ワイゼルＴ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2516.html",
       "japaneseTextVersion": "TF5",
@@ -104159,6 +104660,10 @@ window.catalogData = {
       "name": "Wisel Top 3",
       "japanese": "ワイゼルＴ３",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは自分フィールド上に存在する「ワイゼルＴ」１体をリリースし、手札から特殊召喚することができる。\nフィールド上に「∞」と名のついたモンスターが表側表示で存在しない場合、このカードを破壊する。\n１ターンに１度、相手の魔法・罠カードの発動を無効にし破壊することができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2521.html",
       "japaneseTextVersion": "TF5",
@@ -104211,6 +104716,9 @@ window.catalogData = {
       "reading": "アフター・グロー",
       "databaseKey": "Afterglow",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Banish this card, and as many \"Afterglow\" from your hand, Deck, GY, and face-up field as possible, then shuffle 1 of your banished \"Afterglow\" into the Deck. During your next Draw Phase, reveal the card you draw for your normal draw, and inflict 4000 damage to your opponent if it is \"Afterglow\". You can only activate 1 \"Afterglow\" per Duel.",
@@ -104236,6 +104744,9 @@ window.catalogData = {
       "name": "Aurora Draw",
       "japanese": "オーロラ・ドロー",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Aurora_Draw",
       "enText": "Activate only if you control a face-up \"Meklord\" monster and you have no other cards in your hand. Draw 2 cards.",
       "gameArtworkSource": "https://yugioh.fandom.com/wiki/File:AuroraDraw-TF06-JP-VG.png",
@@ -104258,6 +104769,9 @@ window.catalogData = {
       "name": "Chaos Blast",
       "japanese": "カオス・ブラスト",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Chaos_Blast",
       "enText": "Send 3 Level 1 Machine-Type monsters from your Deck to the Graveyard, then target 1 Level 4 or lower monster on the field; destroy it.",
       "jaText": "自分のデッキからレベル１機械族モンスター３体を墓地へ送って発動する。\nフィールド上に表側表示で存在するレベル４以下のモンスター１体を選択して破壊する。",
@@ -104279,6 +104793,9 @@ window.catalogData = {
       "name": "Chaos Bloom",
       "japanese": "カオス・ブルーム",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Chaos_Bloom",
       "enText": "Apply this effect, depending on the number of \"Chaos Bloom\" in your Graveyard.\n● 0: Destroy 1 face-up monster on the field with 1000 or less ATK.\n● 1: Destroy 1 card in either player's Spell & Trap Zone.\n● 2 or more: Destroy 1 card on the field.",
       "jaText": "このカードは自分の墓地に存在する「カオス・ブルーム」の数によって以下の効果を適用する。\n● ０枚：フィールド上に表側表示で存在する攻撃力１０００以下のモンスター１体を破壊する。\n● １枚：魔法＆罠カードゾーンに存在するカード１枚を破壊する。\n● ２枚以上：フィールド上に存在するカード１枚を破壊する。",
@@ -104368,6 +104885,9 @@ window.catalogData = {
       "reading": "シン クロス",
       "databaseKey": "Malefic Divide",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Target 1 \"Malefic\" monster in your GY; Special Summon it, ignoring its Summoning conditions, but its effects are negated, also banish it during the End Phase.",
@@ -104429,6 +104949,9 @@ window.catalogData = {
       "name": "Destroyed Future",
       "japanese": "未来破壊",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Future_Destruction",
       "reading": "みらいはかい",
       "enText": "Send cards from the top of your Deck to the Graveyard equal to the number of cards in your hand.",
@@ -104451,6 +104974,10 @@ window.catalogData = {
       "name": "Infinity Force",
       "japanese": "インフィニティ・フォース",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に「∞」と名のついたモンスターが表側表示で存在する場合に自分がダメージを受けた時に発動する事ができる。\n相手フィールド上に存在するモンスターを全て破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2833.html",
       "japaneseTextVersion": "TF5",
@@ -104471,6 +104998,9 @@ window.catalogData = {
       "name": "Cursed Synchro",
       "japanese": "カースド・シンクロ",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Cursed_Synchro",
       "enText": "Activate only when you take battle damage from an opponent's attacking monster. Synchro Monsters cannot attack.",
       "jaText": "相手モンスターの攻撃によって自分が戦闘ダメージを受けた時に発動する事ができる。\nこのカードがフィールド上に存在する限り、シンクロモンスターは攻撃する事はできない。",
@@ -104540,6 +105070,9 @@ window.catalogData = {
       "name": "Meklord Emperor Creation",
       "japanese": "機皇創世",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Meklord_Emperor_Creation",
       "reading": "きこうそうせい",
       "enText": "Remove from play 1 \"Wise Core\", \"Grand Core\", and \"Sky Core\" from your Graveyard. Special Summon 1 \"Meklord Astro Mekanikle\" from your hand or Deck, ignoring the Summoning conditions. Then, equip this card to it. If the equipped monster would be destroyed, you can remove from play 1 \"Wisel\", \"Granel\", or \"Skiel\" monster from your Graveyard, instead.",
@@ -104568,6 +105101,9 @@ window.catalogData = {
       "reading": "きょむかいアイン",
       "databaseKey": "Empty Machine",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "The first time this face-up card on the field would be destroyed by an opponent's card effect, it is not destroyed. Once per turn, you can activate 1 of these effects.\n● Discard 1 Level 10 monster; draw 1 card.\n● If this is the only card in your Spell & Trap Zone: Target 1 \"Timelord\" monster in your GY; shuffle it into the Deck, then, you can Set 1 \"Infinite Machine\" directly from your hand or Deck.",
@@ -104592,6 +105128,10 @@ window.catalogData = {
       "name": "Labyrinth of Kline",
       "japanese": "クラインの迷宮",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手モンスターの攻撃宣言時に発動する事ができる。\n相手モンスター１体の攻撃を無効にし、次のターンのエンドフェイズ時まで、そのモンスターの元々の攻撃力・守備力を入れ替える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2834.html",
       "japaneseTextVersion": "TF5",
@@ -104612,6 +105152,10 @@ window.catalogData = {
       "name": "Convert Ghost",
       "japanese": "ゴースト・コンバート",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に「∞」と名のついたモンスターが表側表示で存在する場合、自分の墓地に存在する機械族モンスター１体をゲームから除外して発動する。\n相手の魔法・罠・効果モンスターの効果の発動を無効にし破壊する。\n発動後このカードは墓地に送らず、そのままセットする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2748.html",
       "japaneseTextVersion": "TF5",
@@ -104634,6 +105178,9 @@ window.catalogData = {
       "name": "The High Priestess' Staff",
       "japanese": "女教皇の錫杖",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Empress%27s_Staff",
       "reading": "じょきょうこうのしゃくじょう",
       "enText": "When an opponent's monster declares an attack: Negate the attack. Then, inflict 500 damage to your opponent. If you control no monsters, you can activate this card from your hand.",
@@ -104658,6 +105205,9 @@ window.catalogData = {
       "name": "Crown of the Empress",
       "japanese": "女帝の冠",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Empress%27s_Crown",
       "reading": "じょていのかんむり",
       "enText": "If you control a \"Timelord\" monster: Draw 2 cards for each Synchro Monster your opponent controls. When a Synchro Monster is Special Summoned to your opponent's side of the field, you can activate this card from your hand.",
@@ -104702,6 +105252,9 @@ window.catalogData = {
       "reading": "シン セレクター",
       "databaseKey": "Malefic Selector",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Banish 2 \"Malefic\" cards from your GY; add 2 \"Malefic\" cards from your Deck to your hand, except \"Malefic Selector\", with different names from each other and from the banished cards. You can only activate 1 \"Malefic Selector\" per turn.",
@@ -104730,6 +105283,9 @@ window.catalogData = {
       "japanese": "Sin Force",
       "reading": "シン　フォース",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Target 1 face-up monster on the field; equip this card to it with the following effects.\n● The equipped monster is unaffected by Spell effects.\n● Once per turn: You can destroy this card, and if you do, add 1 \"Malefic\" card from your Deck to your hand.\nIf a card is in the Field Zone: You can banish this card and 1 other \"Malefic\" card from your GY; destroy all monsters on the field. You can only use each effect of \"Malefic Force\" once per turn.",
@@ -104755,6 +105311,10 @@ window.catalogData = {
       "name": "Spark Breaker",
       "japanese": "スパーク・ブレイカー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "１ターンに１度、自分フィールド上に存在するモンスター１体を選択して破壊する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2836.html",
       "japaneseTextVersion": "TF5",
@@ -104775,6 +105335,10 @@ window.catalogData = {
       "name": "Twin Vortex",
       "japanese": "ツイン・ボルテックス",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に表側表示で存在する機械族モンスター１体と相手フィールド上に存在するモンスター１体を選択して破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2663.html",
       "japaneseTextVersion": "TF5",
@@ -104799,6 +105363,9 @@ window.catalogData = {
       "reading": "ハイレート・ドロー",
       "databaseKey": "High Rate Draw",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Destroy 2 or more monsters you control, and if you do, draw 1 card for every 2 monsters destroyed. During your opponent's Main Phase, if this card is in your GY: You can target 1 monster you control; destroy it, and if you do, Set this card, but banish it when it leaves the field. You can only use this effect of \"High Rate Draw\" once per turn.",
@@ -104823,6 +105390,10 @@ window.catalogData = {
       "name": "Battle Return",
       "japanese": "バトル・リターン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分のバトルフェイズ中、自分フィールド上に存在する｢∞｣と名のついたモンスター１体を選択して発動する事ができる。\n選択したモンスターは攻撃力がエンドフェイズ時まで半分になり、このターン１度のバトルフェイズ中に２回攻撃する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2837.html",
       "japaneseTextVersion": "TF5",
@@ -104843,6 +105414,10 @@ window.catalogData = {
       "name": "Divergence",
       "japanese": "分岐－ディヴァジェンス",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に表側表示で存在する機械族モンスターを攻撃対象とした相手モンスターの攻撃宣言時、自分フィールド上に表側表示で存在する他の機械族モンスターに攻撃対象を変更する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2537.html",
       "japaneseTextVersion": "TF5",
@@ -104868,6 +105443,9 @@ window.catalogData = {
       "reading": "むげんかいアイン・ソフ",
       "databaseKey": "Infinite Machine",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Activate this card by sending 1 face-up \"Empty Machine\" from your Spell & Trap Zone to the GY. Once per turn, this face-up card cannot be destroyed by your opponent's card effects. Once per turn, you can activate 1 of these effects.\n● During the Main Phase: Special Summon 1 \"Timelord\" monster from your hand.\n● You can target 1 \"Timelord\" monster in your GY; shuffle it into the Deck, then, you can Set 1 \"Infinite Light\" directly from your hand or Deck.",
@@ -104896,6 +105474,9 @@ window.catalogData = {
       "reading": "むげんこうアイン・ソフ・オウル",
       "databaseKey": "Infinite Light",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Activate this card by sending 1 face-up \"Infinite Machine\" from your Spell & Trap Zone to the GY. This face-up card cannot be destroyed by your opponent's card effects. Neither player can target \"Timelord\" monsters you control with card effects, or return \"Timelord\" monsters from the field to the Deck. Once per turn, if you control no monsters: You can Special Summon up to 1 \"Timelord\" monster each from your hand, Deck, and GY, with different names, ignoring their Summoning conditions.",
@@ -104920,6 +105501,9 @@ window.catalogData = {
       "name": "Infinite Prison",
       "japanese": "無限牢",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Infinite_Prison",
       "reading": "むげんろう",
       "enText": "Once per turn: You can discard 1 card from your hand to the Graveyard to target 1 Level 4 or lower monster in your Graveyard; place it face-up in your Spell & Trap Card Zone as a Spell Card. If this card is destroyed and sent to the Graveyard: Return all monsters placed by this card's effect in your Spell & Trap Card Zone to the hand.",
@@ -105009,6 +105593,9 @@ window.catalogData = {
       "name": "Diving Exploder",
       "japanese": "急降下ボム",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Diving_Exploder",
       "reading": "きゅうこうかボム",
       "enText": "During either player's turn: You can send this card from your hand to the Graveyard; switch the original ATK and DEF of all face-up monsters currently on the field, until the End Phase.",
@@ -105167,6 +105754,11 @@ window.catalogData = {
       "name": "Dark Tuner Chaos Rogue",
       "japanese": "ＤＴカオスローグ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードをシンクロ素材とする場合、ダークシンクロモンスターのシンクロ召喚にしか使用できない。\nこのカードがダークシンクロモンスターのシンクロ召喚に使用され墓地へ送られた場合、相手のデッキの上からカードを５枚墓地へ送る。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2168.html",
       "japaneseTextVersion": "TF4",
@@ -105200,6 +105792,11 @@ window.catalogData = {
       "japanese": "DTカタストローグ",
       "reading": "ダークチューナーカタストローグ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can reveal this card in your hand; immediately after this effect resolves, Normal Summon 1 \"Dark Tuner\" monster. You can only use this effect of \"Dark Tuner Catastrogue\" once per turn. Once per turn, if you control this Normal Summoned/Set card: You can Tribute both this face-up card and 1 face-up non-Tuner with a lower Level, and if you do, Special Summon 1 Synchro Monster from your Extra Deck with a Level equal to the difference in Levels of those monsters (this is treated as a Synchro Summon), then you can destroy 1 card your opponent controls.",
@@ -105228,6 +105825,10 @@ window.catalogData = {
       "name": "Dark Tuner Dark Goddess Witaka",
       "japanese": "ＤＴ黒の女神ウィタカ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは通常召喚できない。\n１０００ライフポイントを払った場合に特殊召喚する事ができる。\n１ターンに１度、自分フィールド上に表側表示で存在するシンクロモンスター１体を選択して発動する事ができる。\nこのカードは選択したモンスターと同じレベルになる。\nこのカードをシンクロ素材とする場合、ダークシンクロモンスターのシンクロ召喚にしか使用できない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2634.html",
       "japaneseTextVersion": "TF5",
@@ -105253,6 +105854,11 @@ window.catalogData = {
       "name": "Dark Tuner Spider Cocoon",
       "japanese": "ＤＴスパイダー・コクーン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手フィールド上にモンスターが存在し、自分フィールド上にモンスターが存在しない場合、このカードは手札から特殊召喚する事ができる。\nこのカードをシンクロ素材とする場合、ダークシンクロモンスターのシンクロ召喚にしか使用できない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2170.html",
       "japaneseTextVersion": "TF4",
@@ -105278,6 +105884,11 @@ window.catalogData = {
       "name": "Dark Tuner Dark Ape",
       "japanese": "ＤＴダーク・エイプ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードをシンクロ素材とする場合、ダークシンクロモンスターのシンクロ召喚にしか使用できない。\nこのカードがダークシンクロモンスターのシンクロ召喚に使用され墓地へ送られた場合、自分のデッキからカードを１枚ドローする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2171.html",
       "japaneseTextVersion": "TF4",
@@ -105303,6 +105914,10 @@ window.catalogData = {
       "name": "Dark Tuner Doom Submarine",
       "japanese": "ＤＴデス・サブマリン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上にモンスターが存在しない場合、このカードを墓地から特殊召喚する事ができる。\n「ＤＴデス・サブマリン」の効果はデュエル中に１度しか使用できない。\nこのカードをシンクロ素材とする場合、ダークシンクロモンスターのシンクロ召喚にしか使用できない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2558.html",
       "japaneseTextVersion": "TF5",
@@ -105380,7 +105995,11 @@ window.catalogData = {
       "japanese": "ファイターズ・エイプ",
       "reading": "ファイターズ・エイプ",
       "databaseKey": "Ape Fighter",
-      "artwork": "41098335"
+      "artwork": "41098335",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5"
+      ]
     },
     {
       "id": "p52-card-20",
@@ -105393,6 +106012,11 @@ window.catalogData = {
       "name": "Blizzard Lizard",
       "japanese": "ブリザード・リザード",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードが戦闘によって破壊された場合、相手ライフに８００ポイントダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2176.html",
       "japaneseTextVersion": "TF4",
@@ -105448,7 +106072,11 @@ window.catalogData = {
       "japanese": "マジシャンズ・エイプ",
       "reading": "マジシャンズ・エイプ",
       "databaseKey": "Ape Magician",
-      "artwork": "31975743"
+      "artwork": "31975743",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5"
+      ]
     },
     {
       "id": "card-9256",
@@ -105640,6 +106268,11 @@ window.catalogData = {
       "japanese": "猿魔王ゼーマン",
       "reading": "えんまおうゼーマン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "version": "Dark Synchro",
       "enText": "1 non-Tuner monster - 1 Dark Tuner\nCan only be Synchro Summoned if the Level of the non-Tuner material minus the Level of the Dark Tuner equals -7.\nIf this card attacks, your opponent cannot activate Spell/Trap Cards until the end of the Damage Step. When an opponent's monster declares an attack: You can send 1 monster from your hand or field to the GY; negate the attack of 1 opponent's monster.",
       "jaText": "チューナー以外のモンスター１体－ダークチューナー\nこのカードはシンクロ素材とするチューナー以外のモンスター１体のレベルからダークチューナーのレベルを引き、その数値が－７に等しい場合のみシンクロ召喚する事ができる。\nこのカードが攻撃する場合、相手はダメージステップ終了時まで魔法・罠カードを発動する事ができない。\nまた、相手モンスターの攻撃宣言時、自分の手札またはフィールド上に存在するモンスター１体を墓地へ送る事で、相手モンスター１体の攻撃を無効にする。",
@@ -105680,6 +106313,11 @@ window.catalogData = {
       "japanese": "漆黒のズムウォルト",
       "reading": "しっこくのズムウォルト",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "version": "Dark Synchro",
       "enText": "1 non-Tuner monster - 1 Dark Tuner\nCan only be Synchro Summoned if the Level of the non-Tuner material minus the Level of the Dark Tuner equals -4.\nCannot be destroyed by battle. When this card declares an attack, if the attack target's ATK is higher than this card's original ATK: Send 1 card from the top of your opponent's Deck to the GY for every 100 points of difference.",
       "jaText": "チューナー以外のモンスター１体－ダークチューナー\nこのカードはシンクロ素材とするチューナー以外のモンスター１体のレベルからダークチューナーのレベルを引き、その数値が－４に等しい場合のみシンクロ召喚する事ができる。\nこのカードは戦闘では破壊されない。\nこのカードの攻撃宣言時、攻撃対象モンスターの攻撃力がこのカードの元々の攻撃力よりも高い場合、差の数値１００ポイントにつき１枚、相手のデッキの上からカードを墓地へ送る。",
@@ -105727,6 +106365,10 @@ window.catalogData = {
       "japanese": "ダーク・フラット・トップ",
       "reading": "ダーク・フラット・トップ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "version": "Dark Synchro",
       "enText": "1 non-Tuner monster - 1 Dark Tuner\nYou can only Synchro Summon this card if the Level of the non-Tuner Synchro Material Monster minus the Level of the Dark Tuner monster is equal to -8. Once per turn, you can select 1 Level 8 Machine-Type monster in your Graveyard and Special Summon it, ignoring the Summoning conditions.",
       "stats": {
@@ -105770,6 +106412,11 @@ window.catalogData = {
       "japanese": "地底のアラクネー",
       "reading": "ちていのアラクネー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "version": "Dark Synchro",
       "enText": "1 non-Tuner monster - 1 Dark Tuner\nCan only be Synchro Summoned if the Level of the non-Tuner material minus the Level of the Dark Tuner equals -6.\nIf this card attacks, your opponent cannot activate Spell/Trap Cards until the end of the Damage Step. Once per turn: You can equip 1 monster your opponent controls to this card as an Equip Card. If this card would be destroyed, destroy the equipped monster instead.",
       "jaText": "チューナー以外のモンスター１体－ダークチューナー\nこのカードはシンクロ素材とするチューナー以外のモンスター１体のレベルからダークチューナーのレベルを引き、その数値が－６に等しい場合のみシンクロ召喚する事ができる。\nこのカードが攻撃する場合、相手はダメージステップ終了時まで魔法・罠カードを発動する事ができない。\n１ターンに１度、相手フィールド上に存在するモンスター１体を装備カード扱いとしてこのカードに１体のみ装備する事ができる。\nこのカードが破壊される場合、代わりに装備したモンスターを破壊する。",
@@ -105817,6 +106464,10 @@ window.catalogData = {
       "japanese": "月影龍クイラ",
       "reading": "つきかげりゅうクイラ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "version": "Dark Synchro",
       "enText": "1 non-Tuner monster - 1 Dark Tuner\nCan only be Synchro Summoned if the Level of the non-Tuner material minus the Level of the Dark Tuner equals -6.\nDuring your End Phase: Destroy this card. If this card on the field is destroyed: You can Special Summon 1 \"Sun Dragon Inti\" from your GY.",
       "jaText": "チューナー以外のモンスター１体－ダークチューナー\nこのカードはシンクロ素材とするチューナー以外のモンスター１体のレベルからダークチューナーのレベルを引き、その数値が－６に等しい場合のみシンクロ召喚する事ができる。\n自分のエンドフェイズ時、このカードを破壊する。\nフィールド上に存在するこのカードが破壊された場合、自分の墓地に存在する「太陽龍インティ」１体を特殊召喚する事ができる。",
@@ -105857,6 +106508,11 @@ window.catalogData = {
       "japanese": "氷結のフィッツジェラルド",
       "reading": "ひょうけつのフィッツジェラルド",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "version": "Dark Synchro",
       "enText": "1 non-Tuner monster - 1 Dark Tuner\nCan only be Synchro Summoned if the Level of the non-Tuner material minus the Level of the Dark Tuner equals -5.\nIf this card attacks, your opponent cannot activate Spell/Trap Cards until the end of the Damage Step. When this card is destroyed by battle and sent to the GY while you control no monsters: Special Summon it in face-up Defense Position. At the end of the Battle Phase, if this card is face-up on the field: Destroy all monsters that attacked it this turn.",
       "jaText": "チューナー以外のモンスター１体－ダークチューナー\nこのカードはシンクロ素材とするチューナー以外のモンスター１体のレベルからダークチューナーのレベルを引き、その数値が－５に等しい場合のみシンクロ召喚する事ができる。\nこのカードが攻撃する場合、相手はダメージステップ終了時まで魔法・罠カードを発動する事ができない。\nこのカードが戦闘によって破壊され墓地へ送られた時に自分フィールド上にモンスターが存在しない場合、このカードを自分フィールド上に表側守備表示で特殊召喚する。\nこのカードがフィールド上に表側表示で存在する場合、このターン「氷結のフィッツジェラルド」を攻撃したモンスターをバトルフェイズ終了時に全て破壊する。",
@@ -105904,6 +106560,11 @@ window.catalogData = {
       "reading": "アイス・ミラー",
       "databaseKey": "Ice Mirror",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Target 1 Level 3 or lower WATER monster you control; Special Summon 1 monster with the same name from your Deck, but you cannot Special Summon from the Extra Deck while you control that face-up Special Summoned monster.",
@@ -105949,7 +106610,11 @@ window.catalogData = {
       "japanese": "クローザー・フォレスト",
       "reading": "クローザー・フォレスト",
       "databaseKey": "Closed Forest",
-      "artwork": "78082039"
+      "artwork": "78082039",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5"
+      ]
     },
     {
       "id": "card-8600",
@@ -106012,6 +106677,11 @@ window.catalogData = {
       "name": "Dark Wave",
       "japanese": "ダーク・ウェーブ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に表側表示で存在するチューナー以外のモンスター１体を選択して発動する。\nこのターン選択したモンスターをダークシンクロモンスターのシンクロ召喚に使用する場合、レベルをマイナスの値として扱う。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2206.html",
       "japaneseTextVersion": "TF4",
@@ -106083,6 +106753,9 @@ window.catalogData = {
       "name": "Contaminated Earth",
       "japanese": "穢された大地",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Contaminated_Earth",
       "reading": "けがされただいち",
       "enText": "If a face-up Level 5 or higher monster under your control was destroyed by a card effect this turn: Special Summon 1 \"Earthbound Immortal\" monster from your hand, Deck, or Graveyard. This turn, it cannot attack, also its effects cannot be activated.",
@@ -106139,6 +106812,11 @@ window.catalogData = {
       "name": "Altar of the Bound Deity",
       "japanese": "縛られし神への祭壇",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分のスタンバイフェイズ毎に、フィールド上に表側守備表示で存在するモンスター１体につき、このカードに地縛神カウンターを１つ置く。\n地縛神カウンターが４つ以上乗っているこのカードを墓地へ送る事で、自分のデッキから「地縛神」と名のついたモンスター１体を特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2192.html",
       "japaneseTextVersion": "TF4",
@@ -106176,6 +106854,11 @@ window.catalogData = {
       "name": "Dark Matter",
       "japanese": "ダーク・マター",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に存在するダークシンクロモンスターが戦闘またはカードの効果によって破壊された場合に発動する事ができる。\n自分フィールド上に「ダーク・マター・トークン」（悪魔族・闇・星１・攻/守0）２体を表側守備表示で特殊召喚する。\nこのトークンは戦闘では破壊されず、次のターンのエンドフェイズ時に破壊される。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2198.html",
       "japaneseTextVersion": "TF4",
@@ -106213,6 +106896,9 @@ window.catalogData = {
       "name": "Passion of Baimasse",
       "japanese": "バイ＝マーセの癇癪",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Passion_of_Baimasse",
       "reading": "バイ＝マーセのかんしゃく",
       "enText": "Activate only if you control a face-up Earthbound Immortal monster. Negate the activation of an opponent's Effect Monster's effect and destroy it.",
@@ -106235,6 +106921,9 @@ window.catalogData = {
       "name": "Basara",
       "japanese": "バサラ",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Basara",
       "enText": "Once per turn: You can Tribute 1 monster, then target 1 monster on the field whose Level is higher than the Tributed monster's; destroy it, and if you do, inflict 800 damage to its controller.",
       "jaText": "１ターンに１度、トークン以外の自分フィールド上に存在するモンスター１体をリリースして発動する事ができる。\nリリースしたモンスターよりレベルの高いモンスター１体を選択して破壊し、そのコントローラーに８００ポイントダメージを与える。",
@@ -106275,7 +106964,11 @@ window.catalogData = {
       "japanese": "吠え猛る大地",
       "reading": "ほえたけるだいち",
       "databaseKey": "Roaring Earth",
-      "artwork": "4587638"
+      "artwork": "4587638",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5"
+      ]
     },
     {
       "id": "card-8504",
@@ -112675,6 +113368,13 @@ window.catalogData = {
       "name": "B.E.S. Assault Core",
       "japanese": "巨大戦艦 アサルト・コア",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手フィールド上にモンスターが存在し、自分フィールド上にモンスターが存在していない場合、このカードは手札から特殊召喚する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1292.html",
       "japaneseTextVersion": "TF2",
@@ -113469,6 +114169,13 @@ window.catalogData = {
       "name": "Shield Recovery",
       "japanese": "シールドリカバリー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に表側表示で存在する「巨大戦艦」と名のついたモンスター１体にカウンターを３つ乗せる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1303.html",
       "japaneseTextVersion": "TF2",
@@ -113735,6 +114442,13 @@ window.catalogData = {
       "name": "Arcana Force VIII - The Strength",
       "japanese": "アルカナフォースＶＩＩＩ－ＳＴＲＥＮＧＴＨ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is in your hand and a card that has a coin tossing effect is on the field: You can Special Summon this card. You can only use this effect of \"Arcana Force VIII - The Strength\" once per turn. If this card is Summoned: Toss a coin.\n● Heads: Take control of 1 monster your opponent controls.\n● Tails: Your opponent takes control of 1 other monster you control."
@@ -113766,6 +114480,13 @@ window.catalogData = {
       "japanese": "アルカナフォースⅩⅡ－THE HANGED MAN",
       "reading": "アルカナフォーストゥエルブ－ザ・ハングド・マン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When a card or effect is activated (Quick Effect): You can reveal this card in your hand; Special Summon 1 \"Arcana Force\" monster from your hand in Defense Position. You can only use this effect of \"Arcana Force XII - The Hangman\" once per turn. If this card is Summoned: Toss a coin.\n● Heads: Destroy 1 monster you control, and if you do, take damage equal to its original ATK.\n● Tails: Destroy 1 monster your opponent controls, and if you do, inflict damage to your opponent equal to its original ATK.",
@@ -113798,6 +114519,12 @@ window.catalogData = {
       "reading": "あんこくのしょうかんしん",
       "databaseKey": "Dark Summoning Beast",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Tribute this card; Special Summon 1 \"Uria, Lord of Searing Flames\", \"Hamon, Lord of Striking Thunder\", or \"Raviel, Lord of Phantasms\" from your hand or Deck, ignoring its Summoning conditions, also monsters you control cannot attack for the rest of this turn. You can only use this effect of \"Dark Summoning Beast\" once per turn. You can banish this card from your GY; add 1 \"Uria, Lord of Searing Flames\", \"Hamon, Lord of Striking Thunder\", or \"Raviel, Lord of Phantasms\" from your Deck to your hand.",
@@ -113830,6 +114557,13 @@ window.catalogData = {
       "reading": "ウェザリングソルジャー",
       "databaseKey": "Weathering Soldier",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If this card is destroyed by battle or sent to the GY by a card effect: You can add 1 \"Fossil Fusion\", or 1 card that mentions \"Fossil Fusion\" except \"Weathering Soldier\", from your Deck to your hand. You can only use this effect of \"Weathering Soldier\" once per turn. Once per turn, during your End Phase: This card loses 600 ATK.",
@@ -113855,6 +114589,12 @@ window.catalogData = {
       "name": "Kiteroid",
       "japanese": "カイトロイド",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手の直接攻撃による戦闘ダメージ計算時、このカードを手札から捨てて発動する。\nその直接攻撃によって発生する自分への戦闘ダメージを０にする。\nまた、自分の墓地に存在するこのカードをゲームから除外する事で、相手の直接攻撃によって発生する自分への戦闘ダメージを１度だけ０にする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1334.html",
       "japaneseTextVersion": "TF3",
@@ -113887,6 +114627,12 @@ window.catalogData = {
       "reading": "クリアー・キューブ",
       "databaseKey": "Clear Cube",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You are unaffected by the effects of \"Clear World\". During your Main Phase, you can Normal Summon 1 monster that mentions \"Clear World\", in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) If this face-up card in its owner's control leaves the field by an opponent's card: You can Special Summon 1 monster that mentions \"Clear World\" from your Deck.",
@@ -113919,6 +114665,12 @@ window.catalogData = {
       "reading": "クリアー・ファントム",
       "databaseKey": "Clear Phantom",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You are unaffected by the effects of \"Clear World\". You can discard 2 cards, including this card; add 2 cards from your Deck to your hand, that are \"Clear World\" or Spells/Traps that mention it. You can only use this effect of \"Clear Phantom\" once per turn. If this card is destroyed: You can target 1 monster your opponent controls; destroy it, and if you do, send the top 3 cards of their Deck to the GY.",
@@ -113951,6 +114703,12 @@ window.catalogData = {
       "reading": "クリアー・ヴィシャス・ナイト",
       "databaseKey": "Clear Vicious Knight",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Tribute Summon this card by Tributing 1 monster that mentions \"Clear World\". Gains ATK equal to the highest original ATK among monsters your opponent controls (your choice, if tied). You are unaffected by the effects of \"Clear World\". While this Tribute Summoned card is in the Monster Zone, your opponent cannot activate the effects of Special Summoned monsters on the field with less ATK than this card.",
@@ -113983,6 +114741,12 @@ window.catalogData = {
       "reading": "クリアー・レイジ・ゴーレム",
       "databaseKey": "Clear Rage Golem",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You are unaffected by the effects of \"Clear World\". If this card is Normal or Special Summoned: You can activate this effect; this turn, your monsters that mention \"Clear World\" can attack directly. You can only use this effect of \"Clear Rage Golem\" once per turn. When this card inflicts battle damage to your opponent: You can inflict 300 damage to your opponent for each card in their hand.",
@@ -114014,6 +114778,14 @@ window.catalogData = {
       "japanese": "恋する乙女",
       "reading": "こいするおとめ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Monsters your opponent controls that can attack must attack this card. Cannot be destroyed by battle. At the end of the Damage Step, if this card battled an opponent's monster: You can activate 1 of these effects;\n● Place 1 Maiden Counter on 1 face-up monster your opponent controls.\n● Take control of 1 monster your opponent controls with a Maiden Counter.",
@@ -114039,6 +114811,13 @@ window.catalogData = {
       "name": "Scab Scar Knight",
       "japanese": "スカブ・スカーナイト",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは自分フィールド上に１枚しか表側表示で存在できない。\nこのカードは戦闘によっては破壊されない。\nこのカードが表側守備表示で存在する場合、このカードを破壊する。\n攻撃可能な相手モンスターはこのカードに攻撃しなければならない。\nバトルフェイズ終了時にこのカードと戦闘を行った相手モンスター１体のコントロールを得る事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1309.html",
       "japaneseTextVersion": "TF2",
@@ -114064,6 +114843,12 @@ window.catalogData = {
       "name": "Dark Archtype",
       "japanese": "ダーク・アーキタイプ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードが戦闘によって破壊され墓地へ送られた時、その戦闘で自分が受けた戦闘ダメージの数値以下の攻撃力を持つモンスター１体をデッキから特殊召喚する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1340.html",
       "japaneseTextVersion": "TF3",
@@ -114089,6 +114874,12 @@ window.catalogData = {
       "name": "Dark Psycho Eye",
       "japanese": "ダーク・サイコ・アイ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードが破壊された時、相手フィールド上に表側表示で存在するモンスター１体のコントロールをエンドフェイズ時まで得る。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1445.html",
       "japaneseTextVersion": "TF3",
@@ -114114,6 +114905,13 @@ window.catalogData = {
       "name": "Toy Emperor",
       "japanese": "トイ・エンペラー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードが戦闘によって相手モンスターを破壊した時、デッキから罠カード１枚を手札に加える事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1312.html",
       "japaneseTextVersion": "TF2",
@@ -114146,6 +114944,13 @@ window.catalogData = {
       "reading": "トイ・ソルジャー",
       "databaseKey": "Toy Soldier",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Set this card from your hand to your Spell & Trap Zone as a Spell. You can only use each of the following effects of \"Toy Soldier\" once per turn. If this Set card in the Spell & Trap Zone is sent to the GY: You can Special Summon this card. If this card is Normal or Special Summoned: You can add 1 \"Toy Box\" from your Deck to your hand, or, if you control \"Toy Box\", you can add 1 Level 4 LIGHT monster instead.",
@@ -114185,6 +114990,12 @@ window.catalogData = {
       "japanese": "プラズマ戦士エイトム",
       "reading": "プラズマせんしエイトム",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "(This card is always treated as a \"Magna Warrior\" card.)\nCannot be Normal Summoned/Set. Must be Special Summoned (from your hand or GY) by Tributing 1 Level 7 or higher monster. You can only Special Summon \"Plasma Warrior Eitom\" once per turn this way. Once per turn: You can send 1 \"Magnet Warrior\" or \"Magna Warrior\" monster from your Deck to the GY, except \"Plasma Warrior Eitom\"; for the rest of this turn, this card's original ATK becomes 1500, also it can attack directly.",
@@ -114216,6 +115027,13 @@ window.catalogData = {
       "japanese": "闇の神－ダークゴッド",
       "reading": "やみのかみ－ダークゴッド",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Special Summon this card (from your hand) by Tributing 2 Fiend and/or Fairy monsters. Cannot be destroyed by battle. Once per turn: You can activate this effect; Special Summon as many \"Lord of Darkness Tokens\" (Fiend/DARK/Level 10/ATK 3000/DEF 1000) as possible to your field, but they cannot attack directly or be destroyed by battle, and are destroyed when this card is destroyed, also you cannot Special Summon other monsters for the rest of this turn. If a monster is destroyed by battle: Inflict 700 damage to your opponent.",
@@ -114241,6 +115059,14 @@ window.catalogData = {
       "name": "Dizzy Angel",
       "japanese": "酔いどれエンジェル",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは「ちゃぶ台返し」の効果によっては破壊されない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1368.html",
       "japaneseTextVersion": "TF1",
@@ -114266,6 +115092,14 @@ window.catalogData = {
       "name": "Dizzy Tiger",
       "japanese": "酔いどれタイガー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードが攻撃した裏側守備表示モンスターがリバース効果モンスターだった場合、その効果は無効化される。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1369.html",
       "japaneseTextVersion": "TF1",
@@ -114291,6 +115125,12 @@ window.catalogData = {
       "name": "Amphibian Angel - Frog-Hael",
       "japanese": "両生類天使－ミ・ガエル",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードは自分フィールド上のモンスター２体をリリースし、手札から特殊召喚する事ができる。\nこの方法で特殊召喚に成功した時、自分の墓地に存在する「ガエル」と名のついたモンスターを可能な限り自分フィールド上に特殊召喚する事ができる。\n自分フィールド上に他のモンスターが存在する限り、相手はこのカードを攻撃対象に選択できない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1451.html",
       "japaneseTextVersion": "TF3",
@@ -114323,6 +115163,13 @@ window.catalogData = {
       "reading": "サイバー・エンジェル－いだてん－",
       "databaseKey": "Cyber Angel Idaten",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Ritual Summon this card with \"Machine Angel Ritual\". If this card is Ritual Summoned: You can add 1 Ritual Spell from your Deck or GY to your hand. If this card is Tributed: You can make all Ritual Monsters you control gain 1000 ATK/DEF.",
@@ -114355,6 +115202,13 @@ window.catalogData = {
       "reading": "サイバー・エンジェル－だきに－",
       "databaseKey": "Cyber Angel Dakini",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Ritual Summon this card with \"Machine Angel Ritual\". If this card is Ritual Summoned: You can make your opponent send 1 monster they control to the GY (their choice). If a Ritual Monster you control attacks a Defense Position monster, inflict piercing battle damage to your opponent. Once per turn, during your End Phase: You can target 1 Ritual Monster or 1 \"Machine Angel Ritual\" in your GY; add it to your hand.",
@@ -114387,6 +115241,13 @@ window.catalogData = {
       "reading": "サイバー・エンジェル－べんてん－",
       "databaseKey": "Cyber Angel Benten",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Ritual Summon this card with \"Machine Angel Ritual\". If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to that monster's original DEF in the GY. If this card is Tributed: You can add 1 LIGHT Fairy monster from your Deck to your hand.",
@@ -114418,6 +115279,14 @@ window.catalogData = {
       "japanese": "デーモンズ・マタドール",
       "reading": "デーモンズ・マタドール",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Ritual Summon this card with \"Ritual of the Matador\". If this card is Ritual Summoned: You can add 2 \"Archfiend\" cards from your Deck to your hand, except \"Matador Archfiend\", also this card cannot attack for the rest of this turn. You can only use this effect of \"Matador Archfiend\" once per turn. Cannot be destroyed by battle, also you take no battle damage from battles involving this card. After damage calculation, if this card battled a monster: Destroy that monster, and if you do, inflict 1000 damage to your opponent.",
@@ -114450,6 +115319,14 @@ window.catalogData = {
       "reading": "リトマスのしのけんし",
       "databaseKey": "Litmus Doom Swordsman",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can Ritual Summon this card with \"Litmus Doom Ritual\". It is unaffected by Trap effects and cannot be destroyed by battle. Gains 3000 ATK/DEF while a Trap is on the field. If this Ritual Summoned card in its owner's control is destroyed by your opponent's card: You can target 1 Trap in either GY; Set it to your Spell & Trap Zone.",
@@ -114482,6 +115359,13 @@ window.catalogData = {
       "reading": "こせいだいかせききし　スカルキング",
       "databaseKey": "Fossil Warrior Skull King",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "1 Rock monster + 1 Level 7 or higher monster\nMust first be Special Summoned with \"Fossil Fusion\". This card can make a second attack during each Battle Phase. If this card attacks a Defense Position monster, inflict piercing battle damage. During your opponent's turn (Quick Effect): You can target 1 monster in your opponent's GY; discard 1 card, and if you do, Special Summon that monster to your field. You can only use this effect of \"Fossil Warrior Skull King\" once per turn.",
@@ -114514,6 +115398,13 @@ window.catalogData = {
       "reading": "こせいだいかせきりゅう　スカルギオス",
       "databaseKey": "Fossil Dragon Skullgios",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "1 Rock monster + 1 Level 7 or higher monster in your opponent's GY\nMust first be Special Summoned with \"Fossil Fusion\". Before damage calculation, if this card battles an opponent's monster: You can switch the current ATK and DEF of that opponent's monster until the end of that Damage Step. If this card attacks a Defense Position monster, inflict piercing battle damage. If this Fusion Summoned card battles an opponent's monster, any battle damage it inflicts to your opponent is doubled.",
@@ -114539,6 +115430,12 @@ window.catalogData = {
       "name": "Satellite Laser Balsam",
       "japanese": "サテライト・レーザー Ｘ－０６Ｓ バルサム",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "「サテライト・キャノン」×３\nこのモンスターは融合召喚でしか特殊召喚できない。\n自分のエンドフェイズ毎に、このカードの攻撃力は３０００ポイントアップする。\nこのカードが攻撃を行った場合、このカードの効果によってアップした攻撃力はダメージ計算後０に戻る。\nこのカードが守備表示モンスターを攻撃した時、その守備力を攻撃力が超えていれば、その数値だけ相手ライフに戦闘ダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1336.html",
       "japaneseTextVersion": "TF3",
@@ -114571,6 +115468,13 @@ window.catalogData = {
       "reading": "しんせいだいかせききし　スカルポーン",
       "databaseKey": "Fossil Warrior Skull Bone",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "1 Rock monster + 1 Level 4 or lower monster\nMust first be Special Summoned with \"Fossil Fusion\". This card can make up to 2 attacks on monsters during each Battle Phase. You can banish this card from your GY; add 1 \"Time Stream\" from your Deck to your hand. You can only use this effect of \"Fossil Warrior Skull Bone\" once per turn.",
@@ -114603,6 +115507,13 @@ window.catalogData = {
       "reading": "ちゅうせいだいかせききし　スカルナイト",
       "databaseKey": "Fossil Warrior Skull Knight",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "1 Rock monster + 1 Level 5 or 6 monster\nMust first be Special Summoned with \"Fossil Fusion\". If this card attacks a Defense Position monster, inflict piercing battle damage. When this attacking card destroys a monster by battle: You can activate this effect; this card can make a second attack in a row. You can banish this card from your GY, then target 1 monster on the field; destroy it. You can only use this effect of \"Fossil Warrior Skull Knight\" once per turn.",
@@ -114630,6 +115541,12 @@ window.catalogData = {
       "reading": "アドバンスド・ダーク",
       "databaseKey": "Advanced Dark",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "All \"Crystal Beast\" monsters on the field and in the GY become DARK. If an \"Ultimate Crystal\" monster attacks, negate the effects of the attack target during that Battle Phase. During damage calculation, if a \"Crystal Beast\" monster you control battles and you would take damage: You can send 1 \"Crystal Beast\" monster from your Deck to the GY; you take no battle damage from that battle.",
@@ -114655,6 +115572,12 @@ window.catalogData = {
       "name": "Attribute Bomb",
       "japanese": "アトリビュート・ボム",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "発動時に属性を１つ宣言する。装備モンスターが宣言した属性のモンスターを戦闘によって破壊した場合、相手ライフに１０００ポイントダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1419.html",
       "japaneseTextVersion": "TF3",
@@ -114675,6 +115598,12 @@ window.catalogData = {
       "name": "Attribute Mastery",
       "japanese": "アトリビュート・マスタリー",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "発動時に属性を１つ宣言する。装備モンスターが宣言した属性のモンスターと戦闘を行う場合、ダメージ計算を行わずそのモンスターを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1420.html",
       "japaneseTextVersion": "TF3",
@@ -114695,6 +115624,14 @@ window.catalogData = {
       "name": "Amazoness Arena",
       "japanese": "アマゾネスの死闘場",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードの発動時にお互いは６００ライフポイント回復する。\n攻撃宣言をしたプレイヤーはモンスターで戦闘を行う度に、ダメージステップ終了時に１００ライフポイントを払う事で相手ライフに１００ポイントダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1356.html",
       "japaneseTextVersion": "TF1",
@@ -114717,6 +115654,13 @@ window.catalogData = {
       "reading": "いちげきひっさつ！いあいドロー",
       "databaseKey": "Slash Draw",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Discard 1 card; send cards from the top of your Deck to the GY, equal to the number of cards your opponent controls, then draw 1 card and show it. Then, if it was \"Slash Draw\", send it to the GY, and if you do, destroy as many cards on the field as possible, then inflict 2000 damage to your opponent for each card destroyed and sent to the GY by this effect. If the card you drew was not \"Slash Draw\", shuffle cards from your GY into your Deck, equal to the number of cards sent from your Deck to the GY by this effect. You can only activate 1 \"Slash Draw\" per turn.",
@@ -114744,6 +115688,14 @@ window.catalogData = {
       "reading": "エアーズロック・サンライズ",
       "databaseKey": "Ayers Rock Sunrise",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Target 1 Beast monster in your GY; Special Summon that target, and if you do, all face-up monsters your opponent currently controls lose 200 ATK for each Beast, Plant, and Winged Beast monster currently in your GY, until the end of this turn. You can only activate 1 \"Ayers Rock Sunrise\" per turn.",
@@ -114770,6 +115722,12 @@ window.catalogData = {
       "name": "Ojamandala",
       "japanese": "おジャマンダラ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "artwork": "100000101",
       "jaText": "１０００ライフポイント払って発動する。\n自分の墓地に存在する「おジャマ・グリーン」「おジャマ・イエロー」「おジャマ・ブラック」をそれぞれ１体ずつ自分フィールド上に特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1402.html",
@@ -114786,6 +115744,14 @@ window.catalogData = {
       "name": "Hot Sauce Bottle",
       "japanese": "お銚子一本",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "セットされたこのカードが破壊され墓地に送られた時、相手ライフに５００ポイントダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1357.html",
       "japaneseTextVersion": "TF1",
@@ -114808,6 +115774,13 @@ window.catalogData = {
       "reading": "かせきゆうごう－フォッシル・フュージョン",
       "databaseKey": "Fossil Fusion",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Fusion Summon 1 \"Fossil\" Fusion Monster from your Extra Deck, by banishing Fusion Materials mentioned on it from any GYs (except for materials with a specific GY requirement listed). If you banished monsters from both GYs, neither player can target that Special Summoned monster with monster effects. If a face-up \"Fossil\" Fusion Monster(s) you control is destroyed by battle or card effect, while this card is in your GY: You can add this card from the GY to your hand. You can only use this effect of \"Fossil Fusion\" once per turn.",
@@ -114835,6 +115808,13 @@ window.catalogData = {
       "reading": "きかいてんしのぎしき",
       "databaseKey": "Machine Angel Ritual",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "This card can be used to Ritual Summon any \"Cyber Angel\" Ritual Monster. You must also Tribute monsters from your hand or field whose total Levels equal or exceed the Level of the Ritual Monster you Ritual Summon. If a LIGHT monster(s) you control would be destroyed by battle or card effect while this card is in your GY, you can banish this card instead.",
@@ -114860,6 +115840,14 @@ window.catalogData = {
       "name": "Cupid Kiss",
       "japanese": "キューピッド・キス",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "乙女カウンターが乗っているモンスターを装備モンスターが攻撃し、装備モンスターのコントローラーが戦闘ダメージを受けた場合、ダメージステップ終了時に戦闘ダメージを与えたモンスターのコントロールを得る。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1358.html",
       "japaneseTextVersion": "TF1",
@@ -114880,6 +115868,12 @@ window.catalogData = {
       "name": "Fog Castle",
       "japanese": "霧の王城",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に存在するモンスター１体が破壊され自分の墓地へ送られた時、そのモンスターが使用していたモンスターカードゾーンを使用不可能にし、そのモンスターを自分フィールド上に特殊召喚する。\nこのカードの効果によって自分のモンスターカードゾーンが全て使用不可能になった場合、このカードと自分の手札を全て墓地へ送る事で、自分の墓地からモンスターを４体まで手札に加える。\nこの効果を発動するターン、自分はバトルフェイズを行う事ができない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1421.html",
       "japaneseTextVersion": "TF3",
@@ -114902,6 +115896,12 @@ window.catalogData = {
       "reading": "クリアー・ウォール",
       "databaseKey": "Clear Wall",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If \"Clear World\" is on the field: You can add 1 monster that mentions \"Clear World\" from your Deck to your hand. You can only use this effect of \"Clear Wall\" once per turn. Monsters that mention \"Clear World\" cannot be destroyed by battle, also you take no battle damage from that battle. While you control a Level 7 or higher monster that mentions \"Clear World\", your opponent receives all effects of \"Clear World\", regardless of the monster Attributes they control.",
@@ -114927,6 +115927,14 @@ window.catalogData = {
       "name": "Dark Scorpion - Tragedy of Love",
       "japanese": "黒蠍 愛の悲劇",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に「首領・ザルーグ」「黒蠍－棘のミーネ」が表側表示で存在する時に発動する事ができる。\n自分フィールド上の「黒蠍－棘のミーネ」１体を墓地へ送り、相手モンスターを全て破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1359.html",
       "japaneseTextVersion": "TF1",
@@ -114949,6 +115957,12 @@ window.catalogData = {
       "reading": "けっとうゆうごう－バトル・フュージョン",
       "databaseKey": "Battle Fusion",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When an attack is declared involving a Fusion Monster you control and an opponent's monster: That monster you control gains ATK equal to the ATK of the opponent's monster, until the end of the Damage Step. You can only activate 1 \"Battle Fusion\" per turn.",
@@ -114975,6 +115989,14 @@ window.catalogData = {
       "japanese": "幻魔の扉",
       "reading": "げんまのとびら",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Pay half your LP; destroy as many monsters your opponent controls as possible, then you can Special Summon 1 monster from your opponent's GY to your field, ignoring its Summoning conditions. You can only apply this effect of \"Illusion Gate\" once per Duel.",
@@ -115000,6 +116022,13 @@ window.catalogData = {
       "name": "Crowning of the Emperor",
       "japanese": "皇帝の戴冠式",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に存在する「トイ・ソルジャー」１体をリリースして発動する。\n自分の手札またはデッキから「トイ・エンペラー」１体を特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1293.html",
       "japaneseTextVersion": "TF2",
@@ -115020,6 +116049,13 @@ window.catalogData = {
       "name": "The Sky Lord",
       "japanese": "ザ・ヘブンズ・ロード",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分の墓地にレベル７以上の「アルカナフォース」と名のついたモンスターが１体以上存在する時に発動する事ができる。\n自分フィールド上に表側表示で存在するこのカードと「ザ・マテリアル・ロード」「ザ・スピリチアル・ロード」を１枚ずつ墓地に送り、自分の手札・デッキ・墓地から「アルカナフォースＥＸ－ＴＨＥ　ＬＩＧＨＴ　ＲＵＬＥＲ」１体を召喚条件を無視して特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/3533.html",
       "japaneseTextVersion": "TF2",
@@ -115042,6 +116078,13 @@ window.catalogData = {
       "reading": "しつらくえん",
       "databaseKey": "Fallen Paradise",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Your opponent cannot target \"Uria, Lord of Searing Flames\", \"Hamon, Lord of Striking Thunder\", \"Raviel, Lord of Phantasms\", or \"Armityle the Chaos Phantasm\" in your Monster Zones with card effects, also those monsters cannot be destroyed by your opponent's card effects while you control them. If you control \"Uria, Lord of Searing Flames\", \"Hamon, Lord of Striking Thunder\", \"Raviel, Lord of Phantasms\" or \"Armityle the Chaos Phantasm\" in your Monster Zone: You can draw 2 cards. You can only use this effect of \"Fallen Paradise\" once per turn.",
@@ -115069,6 +116112,13 @@ window.catalogData = {
       "reading": "しろのヴェール",
       "databaseKey": "White Veil",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "While the equipped monster battles, your opponent cannot activate any Spell/Trap Cards until the end of the Damage Step. If an attack is declared involving the equipped monster: Negate the effects of face-up Spells/Traps your opponent controls until the end of the Damage Step (even if this card leaves the field). When the equipped monster destroys an opponent's monster by battle: You can destroy all Spells and Traps your opponent controls. When this face-up card in a Spell & Trap Zone leaves the field, that player takes 3000 damage.",
@@ -115094,6 +116144,13 @@ window.catalogData = {
       "name": "Suit of Sword X",
       "japanese": "スート・オブ・ソード Ｘ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "コイントスを１回行い以下の効果を適用する。\n● 表：相手フィールド上のモンスターを全て破壊する。\n● 裏：自分フィールド上のモンスターを全て破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1308.html",
       "japaneseTextVersion": "TF2",
@@ -115114,6 +116171,12 @@ window.catalogData = {
       "name": "Sacred Defence Barrier",
       "japanese": "聖地の守護結界",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "岩石族モンスターが召喚・反転召喚に成功した時、そのモンスターを守備表示にし守護カウンターを１つ置く。\n守護カウンターが乗っているモンスターが破壊される場合、代わりに守護カウンターを１つ取り除く。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1337.html",
       "japaneseTextVersion": "TF3",
@@ -115134,6 +116197,12 @@ window.catalogData = {
       "name": "The Unselected One",
       "japanese": "選択されなかった者",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手フィールド上にモンスターが２体以上存在する場合に発動する事ができる。\n相手フィールド上に存在するモンスター１体を相手が選択し、それ以外の相手モンスター１体を自分が選択し破壊する。\nその後、この効果で破壊され墓地へ送られたモンスターを自分フィールド上に攻撃表示で特殊召喚する。\nこのカードを発動するターン、自分はバトルフェイズを行う事ができない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1339.html",
       "japaneseTextVersion": "TF3",
@@ -115154,6 +116223,14 @@ window.catalogData = {
       "name": "Dark Arena",
       "japanese": "ダーク・アリーナ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "お互いのモンスターの攻撃対象は相手が選択する。\nまた、攻撃可能なモンスターが存在する場合は必ず攻撃を行わなければならない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1362.html",
       "japaneseTextVersion": "TF1",
@@ -115176,6 +116253,13 @@ window.catalogData = {
       "reading": "タイム・ストリーム",
       "databaseKey": "Time Stream",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Target 1 \"Fossil\" Fusion Monster you control; Tribute it, and if you do, Special Summon 1 \"Fossil\" Fusion Monster from your Extra Deck, whose original Level is 2 higher than that monster's. (This is treated as a Fusion Summon with \"Fossil Fusion\".) During your Main Phase, except the turn this card was sent to the GY: You can banish this card and 1 \"Fossil\" Fusion Monster from your GY, then target 1 \"Fossil\" Fusion Monster in your GY; Special Summon it.",
@@ -115201,6 +116285,14 @@ window.catalogData = {
       "name": "Flipping the Table",
       "japanese": "ちゃぶ台返し",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に「酔いどれ」と名のついたモンスターが表側表示で存在する場合、自分フィールド上に存在するこのカード以外のカードを全て破壊する事ができる。\nこの効果によって破壊し墓地へ送ったカードの枚数分だけ、相手フィールド上のカードを選択して破壊する。\nこの効果を使用する場合、このターン自分は通常召喚をする事ができない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1363.html",
       "japaneseTextVersion": "TF1",
@@ -115221,6 +116313,12 @@ window.catalogData = {
       "name": "Destiny Mind",
       "japanese": "Ｄ－マインド",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に「Ｄ－ＨＥＲＯ」と名のついたモンスターが表側表示で存在しない場合に発動する事ができる。\n自分のデッキからレベル３以下の「Ｄ－ＨＥＲＯ」と名のついたモンスター１体を特殊召喚する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1341.html",
       "japaneseTextVersion": "TF3",
@@ -115243,6 +116341,12 @@ window.catalogData = {
       "reading": "トゥーン・キングダム",
       "databaseKey": "Toon Kingdom",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When this card is activated: Banish 3 cards from the top of your Deck, face-down. This card's name becomes \"Toon World\" while in the Field Zone. Your opponent cannot target Toon monsters you control with card effects. If a Toon monster(s) you control would be destroyed by battle or card effect, you can banish 1 card from the top of your Deck, face-down, for each of those monster(s) instead.",
@@ -115271,6 +116375,12 @@ window.catalogData = {
       "name": "The Rival's Name",
       "japanese": "好敵手の名前",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手の墓地に存在するモンスター１体を選択して発動する。\nこのカードは発動後モンスターカード（魔法使い族・光・星１・攻／守０）となり、自分のモンスターカードゾーンに特殊召喚する。\nこの効果で特殊召喚したこのカードは選択したモンスターと同名カードとして扱い、魔法カードとしても扱う。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1446.html",
       "japaneseTextVersion": "TF3",
@@ -115291,6 +116401,12 @@ window.catalogData = {
       "name": "Burst Impact",
       "japanese": "バースト・インパクト",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に「Ｅ・ＨＥＲＯ　バーストレディ」が表側表示で存在する場合に発動する事ができる。\nフィールド上に存在する「Ｅ・ＨＥＲＯ　バーストレディ」以外のモンスターを全て破壊し、破壊されたモンスターのコントローラーに破壊したモンスターの数×３００ポイントダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1447.html",
       "japaneseTextVersion": "TF3",
@@ -115311,6 +116427,14 @@ window.catalogData = {
       "name": "Happy Marriage",
       "japanese": "ハッピー・マリッジ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手のモンスターが自分フィールド上に表側表示で存在する場合に発動する事ができる。\n装備モンスターの攻撃力は、そのモンスターの攻撃力分アップする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1366.html",
       "japaneseTextVersion": "TF1",
@@ -115331,6 +116455,12 @@ window.catalogData = {
       "name": "Power Zone",
       "japanese": "パワー・ゾーン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に存在するモンスターが戦闘によって破壊された場合、その時のモンスターのコントローラーに破壊されたモンスターの元々の攻撃力分のダメージを与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1448.html",
       "japaneseTextVersion": "TF3",
@@ -115351,6 +116481,12 @@ window.catalogData = {
       "name": "Volcanic Wall",
       "japanese": "ヴォルカニック・ウォール",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "１ターンに１度、自分のデッキの上からカードを３枚墓地へ送る事ができる。\nこの効果で墓地へ送った炎族モンスター１体につき５００ポイントダメージを相手ライフに与える。\nこの効果を発動するターン、自分のモンスターは攻撃する事ができない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1440.html",
       "japaneseTextVersion": "TF3",
@@ -115371,6 +116507,12 @@ window.catalogData = {
       "name": "Flame Wall",
       "japanese": "フレイム・ウォール",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分の墓地に炎族モンスターが存在する限り、相手のカードの効果によって自分が受ける効果ダメージを０にする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1450.html",
       "japaneseTextVersion": "TF3",
@@ -115392,6 +116534,14 @@ window.catalogData = {
       "japanese": "マタドール降臨の儀式 ダーク・パセオ",
       "reading": "マタドールこうりんのぎしき　ダーク・パセオ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "This card can be used to Ritual Summon \"Matador Archfiend\". You must also Tribute monsters from your hand or field whose total Levels equal 6 or more. You can banish this card from your GY; Special Summon 1 non-Ritual \"Archfiend\" monster from your hand. You can only use this effect of \"Ritual of the Matador\" once per turn.",
@@ -115417,6 +116567,13 @@ window.catalogData = {
       "name": "Infinite Fiend Mirror",
       "japanese": "無限の降魔鏡",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "フィールド上に「闇の神－ダークゴッド」が表側表示で存在する場合、そのコントローラーのエンドフェイズ毎に空いているモンスターカードゾーン全てに「闇の神－ダークゴッド」と同じ種族・属性・レベル・攻撃力・守備力・モンスター効果を持つ「ダークゴッド・トークン」を特殊召喚する。\nフィールド上の「闇の神－ダークゴッド」が破壊された時、「ダークゴッド・トークン」を全て破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1315.html",
       "japaneseTextVersion": "TF2",
@@ -115439,6 +116596,14 @@ window.catalogData = {
       "reading": "リトマスのしぎしき",
       "databaseKey": "Litmus Doom Ritual",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "This card is used to Ritual Summon \"Litmus Doom Swordsman\". You must also Tribute monsters from your hand or field, whose total Levels equal 8 or more. If this card is in the GY: You can target 1 \"Litmus Doom Swordsman\" in your GY; shuffle both it and this card from the GY into the Deck, then draw 1 card. You can only use this effect of \"Litmus Doom Ritual\" once per turn.",
@@ -115467,6 +116632,14 @@ window.catalogData = {
       "japanese": "錬金釜－カオス・ディスティル",
       "reading": "れんきんがま－カオス・ディスティル",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "While this card is face-up on the field, any card sent to your GY is banished instead. You can activate 1 of these effects;\n● Add 1 \"Macro Cosmos\", or 1 card that mentions it, from your Deck to your hand, except \"Chaos Distill\".\n● If \"Macro Cosmos\" is on the field: Banish this face-up card from the Spell & Trap Zone; add 1 LIGHT monster with ? ATK from your Deck to your hand.\nYou can only use this effect of \"Chaos Distill\" once per turn.",
@@ -115492,6 +116665,14 @@ window.catalogData = {
       "name": "Dark Scorpion Retreat",
       "japanese": "黒蠍団撤収",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に「首領・ザルーグ」「黒蠍－罠はずしのクリフ」「黒蠍－逃げ足のチック」「黒蠍－強力のゴーグ」「黒蠍－棘のミーネ」が表側表示で存在する時に発動する事ができる。\nこれらのカードを全て持ち主の手札に戻す。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1360.html",
       "japaneseTextVersion": "TF1",
@@ -115514,6 +116695,12 @@ window.catalogData = {
       "reading": "くろまぞくふっかつのひつぎ",
       "databaseKey": "Dark Renewal",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When your opponent Normal or Special Summons a monster(s): Target 1 of those monsters and 1 Spellcaster monster you control; send both monsters to the GY, then you can Special Summon 1 DARK Spellcaster monster from your Deck or GY.",
@@ -115541,6 +116728,12 @@ window.catalogData = {
       "reading": "けっせんゆうごう－ファイナル・フュージョン",
       "databaseKey": "Final Fusion",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "During either player's Battle Step, when a Fusion Monster you control battles an opponent's Fusion Monster: Target both those Fusion Monsters; negate the attack, and if you do, each player takes damage equal to the combined ATK of both those Fusion Monsters.",
@@ -115566,6 +116759,13 @@ window.catalogData = {
       "name": "The Spiritual Lord",
       "japanese": "ザ・スピリチアル・ロード",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分の墓地にレベル５または６の「アルカナフォース」と名のついたモンスターが１体以上存在する時に発動する事ができる。\n手札からレベル７以上の「アルカナフォース」と名のついたモンスター１体を墓地に送る事で、デッキから「ザ・ヘブンズ・ロード」１枚を手札に加える事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1299.html",
       "japaneseTextVersion": "TF2",
@@ -115586,6 +116786,13 @@ window.catalogData = {
       "name": "The Material Lord",
       "japanese": "ザ・マテリアル・ロード",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分の墓地にレベル４以下の「アルカナフォース」と名のついたモンスターが１体以上存在する時に発動する事ができる。\n手札からレベル５または６の「アルカナフォース」と名のついたモンスター１体を墓地に送る事で、デッキから「ザ・スピリチアル・ロード」１枚を手札に加える事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1301.html",
       "japaneseTextVersion": "TF2",
@@ -115606,6 +116813,13 @@ window.catalogData = {
       "name": "Last Machine Acid Virus",
       "japanese": "酸のラスト・マシン・ウィルス",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に存在する水属性モンスター１体をリリースして発動する。\n相手フィールド上に存在するモンスター、相手の手札、相手のターンで数えて３ターンの間に相手がドローしたカードを全て確認し、機械族モンスターを破壊する。\nこの効果で破壊した機械族モンスター１体につき、５００ポイントダメージを相手ライフに与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1302.html",
       "japaneseTextVersion": "TF2",
@@ -115628,6 +116842,13 @@ window.catalogData = {
       "reading": "ジュラシック・インパクト",
       "databaseKey": "Jurassic Impact",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If you control 2 or more Dinosaur monsters and your LP is lower than your opponent's: Destroy as many monsters on the field as possible, and if you do, take 1000 damage for each monster destroyed, then inflict damage to your opponent, equal to the damage you took. Until the end of the next turn after this card is activated, neither player can Normal or Special Summon.",
@@ -115653,6 +116874,12 @@ window.catalogData = {
       "name": "Zero Sprite",
       "japanese": "ゼロ・スプライト",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "発動後このカードは装備カードとなり、自分フィールド上に存在するモンスター１体に装備する。\n装備モンスターの元々の攻撃力を０にする。\n装備モンスターは１度のバトルフェイズ中に２回攻撃する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1338.html",
       "japaneseTextVersion": "TF3",
@@ -115673,6 +116900,12 @@ window.catalogData = {
       "name": "Attribute Gravity",
       "japanese": "属性重力－アトリビュート・グラビティ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "お互いのフィールド上に同じ属性のモンスターが表側表示で存在する場合、攻撃可能なモンスターは同じ属性のモンスターに攻撃しなければならない。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1443.html",
       "japaneseTextVersion": "TF3",
@@ -115693,6 +116926,12 @@ window.catalogData = {
       "name": "Attribute Chameleon",
       "japanese": "属性変化－アトリビュート・カメレオン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "相手フィールド上に表側表示で存在するモンスター１体を選択し、属性を１つ宣言する。\n選択したモンスターの属性はエンドフェイズ時まで宣言した属性になる。\nこの効果は１ターンに１度、相手ターン中のみ使用する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1444.html",
       "japaneseTextVersion": "TF3",
@@ -115713,6 +116952,14 @@ window.catalogData = {
       "name": "Defense Maiden",
       "japanese": "ディフェンス・メイデン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に「恋する乙女」が表側表示で存在する時、相手モンスター１体が自分フィールド上のモンスターに攻撃宣言をした場合、その攻撃対象を自分フィールド上の「恋する乙女」１体に移し替える事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1364.html",
       "japaneseTextVersion": "TF1",
@@ -115733,6 +116980,12 @@ window.catalogData = {
       "name": "Pride Shout",
       "japanese": "プライド・シャウト",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分フィールド上に存在する攻撃力０のモンスターが直接攻撃による戦闘を行った場合、そのダメージステップ終了時に攻撃モンスターの守備力分のダメージを相手ライフに与える。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1449.html",
       "japaneseTextVersion": "TF3",
@@ -115753,6 +117006,12 @@ window.catalogData = {
       "name": "Crystal Slicer",
       "japanese": "宝玉割断",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分のデッキから「宝玉獣」と名のついたモンスター１体を墓地へ送って発動する。\n相手フィールド上に表側表示で存在するモンスター１体の元々の攻撃力を半分にする。\n相手はデッキからカードを１枚ドローする。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/1405.html",
       "japaneseTextVersion": "TF3",
@@ -115775,6 +117034,12 @@ window.catalogData = {
       "reading": "りんねどくだん",
       "databaseKey": "Rebirth Judgment",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Once per turn: You can declare 1 Monster Type; monsters in the GYs become that Type for the rest of this turn (even if this card leaves the field).",
@@ -115806,6 +117071,10 @@ window.catalogData = {
       "japanese": "ガトリング・オーガ",
       "reading": "ガトリング・オーガ",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can send any number of face-down cards from your Spell & Trap Zone to the GY; inflict 800 damage to your opponent for each card sent to the GY, also your opponent takes no effect damage from non-Fiend monsters' effects for the rest of this turn. You can only use this effect of \"Gatling Ogre\" thrice per turn. Once per turn, when this card is targeted for an attack: You can inflict 500 damage to your opponent for each Attack Position monster they control, then end the Battle Phase.",
@@ -115949,6 +117218,10 @@ window.catalogData = {
       "name": "Jester Queen",
       "japanese": "ジェスター・クィーン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf5",
+        "tf6"
+      ],
       "jaText": "このカードが召喚・特殊召喚に成功した時、自分の魔法＆罠カードゾーンに存在するカードを全て破壊する。\n自分フィールド上にこのカード以外のモンスターが存在しない場合、このカードは通常の攻撃に加えて、自分の魔法＆罠カードゾーンに存在するカードの数だけ、１度のバトルフェイズ中に攻撃する事ができる。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2545.html",
       "japaneseTextVersion": "TF5",
@@ -116194,6 +117467,9 @@ window.catalogData = {
       "reading": "てをつなぐまじん",
       "databaseKey": "Hand-Holding Genie",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Monsters your opponent controls cannot target monsters for attacks, except this one. Gains DEF equal to the combined original DEF of all other face-up Defense Position monsters you control.",
@@ -116250,6 +117526,9 @@ window.catalogData = {
       "reading": "ねむれるきょじんズシン",
       "databaseKey": "Zushin the Sleeping Giant",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by Tributing a monster you control with 10 Zushin Counters. Once per turn: You can reveal this card in your hand, then target 1 Level 1 Normal Monster you control (keep this card revealed until the end of this turn); place 1 Zushin Counter on it. Unaffected by other cards' effects. If this card battles a monster, during damage calculation: ATK/DEF of this card become equal to the current ATK of the monster it is battling +1000, during that damage calculation only.",
@@ -116328,7 +117607,11 @@ window.catalogData = {
       "japanese": "オベリスクの巨神兵",
       "reading": "オベリスクのきょしんへい",
       "databaseKey": "Obelisk the Tormentor",
-      "artwork": "10000000"
+      "artwork": "10000000",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3"
+      ]
     },
     {
       "id": "card-4999",
@@ -116348,6 +117631,13 @@ window.catalogData = {
       "reading": "オシリスのてんくうりゅう",
       "databaseKey": "Slifer the Sky Dragon",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Requires 3 Tributes to Normal Summon (cannot be Normal Set). This card's Normal Summon cannot be negated. When Normal Summoned, cards and effects cannot be activated. Once per turn, during the End Phase, if this card was Special Summoned: Send it to the GY. Gains 1000 ATK/DEF for each card in your hand. If a monster(s) is Normal or Special Summoned to your opponent's field in Attack Position: That monster(s) loses 2000 ATK, then if its ATK has been reduced to 0 as a result, destroy it.",
@@ -116381,7 +117671,12 @@ window.catalogData = {
       "japanese": "ラーの翼神竜",
       "reading": "ラーのよくしんりゅう",
       "databaseKey": "The Winged Dragon of Ra",
-      "artwork": "10000010"
+      "artwork": "10000010",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4"
+      ]
     },
     {
       "id": "card-8817",
@@ -116802,6 +118097,11 @@ window.catalogData = {
       "japanese": "ワンハンドレッド・アイ・ドラゴン",
       "reading": "ワンハンドレッド・アイ・ドラゴン",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "version": "Dark Synchro",
       "enText": "1 non-Tuner monster - 1 Dark Tuner\nCan only be Synchro Summoned if the Level of the non-Tuner material minus the Level of the Dark Tuner equals -8.\nWhile this card is face-up on the field, it gains the effects of all \"Infernity\" monsters in your GY. If this card on the field is destroyed: Add 1 card from your Deck to your hand.",
       "jaText": "チューナー以外のモンスター1体－ダークチューナー\nこのカードはシンクロ素材とするチューナー以外のモンスター1体のレベルからダークチューナーのレベルを引き、その数値が－８に等しい場合のみシンクロ召喚する事ができる。\nこのカードがフィールド上に表側表示で存在する限り、自分の墓地に存在する全ての「インフェルニティ」と名のついたモンスターと同じ効果を得る。\nフィールド上に存在するこのカードが破壊された場合、自分のデッキからカード１枚を選択して手札に加える。",
@@ -116848,6 +118148,11 @@ window.catalogData = {
       "reading": "かいうんミラクルストーン",
       "databaseKey": "Miracle Stone",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "You can only control 1 \"Miracle Stone\". All Spellcaster monsters you control gain 500 ATK/DEF for each \"Fortune Fairy\" monster you control with different names. Once per turn, when an attack is declared involving your \"Fortune Fairy\" monster: You can draw 1 card.",
@@ -116877,6 +118182,14 @@ window.catalogData = {
       "reading": "けんじゃのいし－サバティエル",
       "databaseKey": "Sabatiel - The Philosopher's Stone",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf1",
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If you have a \"Winged Kuriboh\" monster in your GY: Pay half your LP; add 1 \"Polymerization\" Spell or \"Fusion\" Spell from your Deck to your hand. If this card is in your GY: You can banish 3 copies of \"Sabatiel - The Philosopher's Stone\" from your GY, then target 1 monster on the field; it gains ATK equal to the ATK of the monster on the field with the highest ATK (your choice, if tied), until the end of this turn.",
@@ -116904,6 +118217,9 @@ window.catalogData = {
       "reading": "していのきずな",
       "databaseKey": "Bond Between Teacher and Student",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If you control \"Dark Magician\": Special Summon 1 \"Dark Magician Girl\" from your hand, Deck, or GY, then, you can Set 1 \"Dark Magic Attack\", \"Dark Burning Attack\", \"Dark Burning Magic\", or \"Dark Magic Twin Burst\" directly from your Deck. You can only activate 1 \"Bond Between Teacher and Student\" per turn.",
@@ -116931,6 +118247,12 @@ window.catalogData = {
       "reading": "バーサーカー・ソウル",
       "databaseKey": "Berserker Soul",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "When a monster you control inflicts 1500 or less damage to your opponent by a direct attack: Discard your entire hand (min. 1); excavate the top card of your Deck, and if it is a Monster Card, send it to the GY, and if you do that, inflict 500 damage to your opponent, then repeat this effect up to 7 more times or until you excavate a non-Monster Card. If a non-Monster Card is excavated, place it on the top of your Deck. You can only activate 1 \"Berserker Soul\" per turn.",
@@ -116958,6 +118280,9 @@ window.catalogData = {
       "reading": "ブラックツインバースト",
       "databaseKey": "Dark Magic Twin Burst",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Target 1 \"Dark Magician\" you control; it gains ATK equal to the combined ATK of all \"Dark Magician Girl\" currently on the field and in the GYs, until the end of this turn. You can only activate 1 \"Dark Magic Twin Burst\" per turn.",
@@ -116985,6 +118310,12 @@ window.catalogData = {
       "reading": "ミラクル・コンタクト",
       "databaseKey": "Miracle Contact",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "Shuffle into the Deck, from your hand, field, or GY, the Fusion Materials that are mentioned on an \"Elemental HERO\" Fusion Monster that mentions \"Elemental HERO Neos\" as material, then Special Summon that Fusion Monster from your Extra Deck, ignoring its Summoning conditions.",
@@ -117010,6 +118341,11 @@ window.catalogData = {
       "name": "Cursed Prison",
       "japanese": "呪縛牢",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "jaText": "自分のエクストラデッキからシンクロモンスター１体を自分フィールド上に表側守備表示で特殊召喚する。\nこの効果で特殊召喚したモンスターは効果を発動する事はできず、効果は無効化される。\nまた、表示形式を変更する事はできない。\nこのカードがフィールド上に存在しなくなった時、そのモンスターを破壊する。\nそのモンスターがフィールド上から離れた時、このカードを破壊する。",
       "japaneseTextSource": "https://w.atwiki.jp/1548908-card/pages/2194.html",
       "japaneseTextVersion": "TF4",
@@ -117034,6 +118370,9 @@ window.catalogData = {
       "reading": "スクラム・フォース",
       "databaseKey": "Scrum Force",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "While you control 2 or more face-up Defense Position monsters, your opponent cannot target Defense Position monsters you control with card effects, and they cannot be destroyed by your opponent's card effects. If this card would be destroyed by card effect, you can destroy 1 card in your Spell & Trap Zone instead.",
@@ -117061,6 +118400,9 @@ window.catalogData = {
       "reading": "つどいしねがい",
       "databaseKey": "Converging Wishes",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "If you have 5 or more Dragon Synchro Monsters with different names in your GY: Special Summon 1 \"Stardust Dragon\" from your Extra Deck (this is treated as a Synchro Summon), and equip it with this card, but banish it during the End Phase. That equipped monster gains ATK equal to the combined ATK of all Dragon Synchro Monsters in your GY. Each time that equipped monster destroys an opponent's monster by battle: You can banish 1 Dragon Synchro Monster from your GY; that equipped monster can attack an opponent's monster again in a row.",
@@ -117086,6 +118428,9 @@ window.catalogData = {
       "name": "Neos Spiral Force",
       "japanese": "ネオス・スパイラル・フォース",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Neos_Spiral_Force",
       "enText": "If you control an \"Elemental HERO Neos\": Target 1 monster you control, except \"Elemental HERO Neos\"; double its ATK until the End Phase. \"Elemental HERO Neos\" cannot attack the turn you activate this card.",
       "jaText": "自分フィールド上に「Ｅ・ＨＥＲＯ　ネオス」が表側表示で存在する場合のみ発動する事ができる。「Ｅ・ＨＥＲＯ　ネオス」以外の自分フィールド上に表側表示で存在するモンスター１体を選択して、エンドフェイズ時までその攻撃力を倍にする。このカードを発動するターン自分の「Ｅ・ＨＥＲＯ　ネオス」は攻撃する事ができない。",
@@ -117107,6 +118452,13 @@ window.catalogData = {
       "reading": "パワー・ウォール",
       "databaseKey": "Power Wall",
       "gameOriginal": "TF",
+      "tfOriginalGames": [
+        "tf2",
+        "tf3",
+        "tf4",
+        "tf5",
+        "tf6"
+      ],
       "publishedReference": true,
       "publishedText": {
         "en": "During damage calculation, when you would take battle damage from an opponent's attacking monster: Send 1 card from the top of your Deck to the GY for every 500 damage (round up) you would take, instead.",
@@ -117132,6 +118484,9 @@ window.catalogData = {
       "name": "Dark Spiral Force",
       "japanese": "ブラック・スパイラル・フォース",
       "gameOriginal": "TF6",
+      "tfOriginalGames": [
+        "tf6"
+      ],
       "gameSource": "https://yugioh.fandom.com/wiki/Dark_Spiral_Force",
       "enText": "If you control a \"Dark Magician\": Target 1 monster you control, except \"Dark Magician\"; double its ATK until the End Phase. \"Dark Magicians\" cannot attack the turn you activate this card.",
       "jaText": "自分フィールド上に「ブラック・マジシャン」が表側表示で存在する場合のみ発動する事ができる。「ブラック・マジシャン」以外の自分フィールド上に表側表示で存在するモンスター１体を選択して、エンドフェイズ時までその攻撃力を倍にする。このカードを発動するターン自分の「ブラック・マジシャン」は攻撃する事ができない。",
@@ -117854,6 +119209,42 @@ window.catalogData = {
           ]
         },
         {
+          "name": "Story Events",
+          "japanese": "ストーリーイベント",
+          "entries": [
+            {
+              "name": "Defeat Gozaburo Kaiba.",
+              "japanese": "海馬剛三郎に勝利。",
+              "cardId": "card-5697"
+            },
+            {
+              "name": "Defeat Gozaburo Kaiba.",
+              "japanese": "海馬剛三郎に勝利。",
+              "cardId": "card-5721"
+            },
+            {
+              "name": "Answer \"Power of Unity\" to Ishizu Ishtar and defeat Seto Kaiba.",
+              "japanese": "イシズ・イシュタールの質問に「結束の力」と答え、海馬瀬人に勝利。",
+              "cardId": "card-4999"
+            },
+            {
+              "name": "Answer \"Overwhelming Power\" to Ishizu Ishtar and defeat Seto Kaiba.",
+              "japanese": "イシズ・イシュタールの質問に「巨大な力」と答え、海馬瀬人に勝利。",
+              "cardId": "card-4998"
+            },
+            {
+              "name": "Gift from Yami Yugi in the city before dueling brainwashed Joey Wheeler.",
+              "japanese": "洗脳された城之内克也との再戦前、都会で闇遊戯から入手。",
+              "cardId": "card-5005"
+            },
+            {
+              "name": "Gift from Yami Yugi in the city before dueling brainwashed Joey Wheeler.",
+              "japanese": "洗脳された城之内克也との再戦前、都会で闇遊戯から入手。",
+              "cardId": "card-5916"
+            }
+          ]
+        },
+        {
           "name": "Duelist Trades",
           "japanese": "カードトレード",
           "entries": [
@@ -117861,6 +119252,21 @@ window.catalogData = {
               "name": "Trade with Yami Yugi.",
               "japanese": "闇遊戯とトレード。",
               "cardId": "monster-reborn"
+            },
+            {
+              "name": "Trade with Yami Yugi or Marik Ishtar.",
+              "japanese": "闇遊戯またはマリク・イシュタールとトレード。",
+              "cardId": "card-4999"
+            },
+            {
+              "name": "Trade with Yami Yugi or Seto Kaiba.",
+              "japanese": "闇遊戯または海馬瀬人とトレード。",
+              "cardId": "card-4998"
+            },
+            {
+              "name": "Trade with Marik Ishtar.",
+              "japanese": "マリク・イシュタールとトレード。",
+              "cardId": "card-5000"
             },
             {
               "name": "Trade with Joey Wheeler.",
